@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T18:39:31.841601+00:00",
+  "updated_at": "2026-11-29T02:11:56.739444+00:00",
   "count": 700,
-  "new_count": 509,
+  "new_count": 510,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,25 @@
   ],
   "items": [
     {
+      "source": "Z.ai Release Notes",
+      "source_type": "rss",
+      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/release-notes/new-released",
+      "summary": "Follow along with updates across Z.AI’s models",
+      "published_at": "2026-11-29T02:12:19.818117+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:a9b069611c41aa909638a122c354ed87da8e1516bbd25d7175a2d1dcbe865cee",
+      "first_seen_at": "2026-11-29T02:11:56.739444+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "AI Is Already Better Than the Median Economist",
+      "url": "https://www.youtube.com/shorts/gN_3rAJqd2E",
+      "summary": "",
+      "published_at": "2026-11-28T20:59:27+00:00",
+      "first_seen_at": "2026-11-29T02:11:56.739444+00:00"
+    },
+    {
       "source": "Latent Space",
       "source_type": "rss",
       "title": "[AINews] Inside the exploding Coding Data Market",
@@ -112,16 +131,6 @@
       "details": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger engagements, and when it makes sense to build a data operation in-house. We also get into what the labs are buying. A good training task should sit just ahead of what a model can do today. Gabe explains how senior engineers design the task, choose the starting data, and build a verifier that can score the result. Thanks to G2i for co-organizing AI Engineer CODE 2026 and sponsoring this episode. Join us April 26–27 at AI Engineer Miami 2027. How G2i went from $15M to a projected ~$100M without VC From 6,000-engineer training-data projects to staff-level specialists “If you make them too hard, they become evals” Why a frontier lab can spend a few million dollars just to pilot a data vendor What frontier labs mean when they ask for taste Why picking a data vendor is like picking a barber Why frontier labs sometimes buy the same datasets as their rivals Why idle GPUs push labs to buy training data off the shelf How average handling time (AHT) prices tasks that take a day or two weeks Could a dying startup sell its data? The next training-data markets in CAD, mechanical engineering, and chip design Show notes G2i builds AI training data and reinforcement learning environments with senior engineers. ORC is the multi-agent coding platform Gabe’s team uses internally. Recorded at AI Engineer CODE in San Francisco. Chapters 0:00 How hard should training tasks be?0:15 What G2i sells to frontier labs2:42 From human labels to expert engineering5:19 From recruiting engineers to building training data6:46 Tasks, seed data, and verifiers8:04 How G2i screens engineers for agentic work12:24 How frontier labs buy training data16:24 How big is the market?18:45 Shared data, exclusivity, and in-house teams22:16 How labs budget and price training data24:54 The market for raw company data27:44 Where demand goes next30:30 G2i and ORC",
       "dedupe_key": "podcast:d8702a26d6e6e8d01a1acb4a285e98382aad0982",
       "first_seen_at": "2026-11-28T03:20:17.253642+00:00"
-    },
-    {
-      "source": "Z.ai Release Notes",
-      "source_type": "rss",
-      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
-      "url": "https://docs.z.ai/release-notes/new-released",
-      "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-11-27T19:47:06.746993+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:ae0be28269e24f5541ed7768f4f765acf9218dde5e5e195ab513745b48cbb286",
-      "first_seen_at": "2026-11-27T19:46:40.501727+00:00"
     },
     {
       "source": "Dwarkesh Podcast YouTube",
@@ -6404,15 +6413,6 @@
       "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
       "summary": "",
       "published_at": "2026-10-21T16:04:43+00:00",
-      "first_seen_at": "2026-10-22T00:01:25.737775+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "The bridge to agent-scale Git infrastructure",
-      "url": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
-      "summary": "Over the past year, while Git traffic grew exponentially, 99.99999% of the Git repositories on GitHub began living in two places at once: our own data centers and Azure. The rest are among the busiest on the platform, and they’re held back by just one thing: a 25ms round trip. In",
-      "published_at": "2026-10-21T16:00:00+00:00",
       "first_seen_at": "2026-10-22T00:01:25.737775+00:00"
     },
     {
