@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T02:44:42.033143+00:00",
+  "updated_at": "2026-11-30T23:54:06.966616+00:00",
   "count": 700,
-  "new_count": 511,
+  "new_count": 496,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -70,9 +70,230 @@
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-11-30T02:45:08.621120+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:b272bea1148b1be9e9a9358eb85ef492e234b1fb36d05f72c22f15fffa988b5e",
-      "first_seen_at": "2026-11-30T02:44:42.033143+00:00"
+      "published_at": "2026-11-30T23:54:35.090739+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:860c4f95c99f25a6342cbc4cf8d701d693efe35a40123e622c96a9f47c9f2e7e",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "summary": "",
+      "published_at": "2026-11-30T22:15:02+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "summary": "On the surface of it, Leopold Aschenbrenner’s Situational Awareness LP (“SALP”) has done very well - five months after Situational Awareness: The Decade Ahead, it launched on Nov. 1, 2024 with just over $100M, and ended Nov 2026 with >$10B. In between, they ran up to over $45B an",
+      "published_at": "2026-11-30T22:02:40+00:00",
+      "details": "On the surface of it, Leopold Aschenbrenner’s Situational Awareness LP (“SALP”) has done very well - five months after Situational Awareness: The Decade Ahead, it launched on Nov. 1, 2024 with just over $100M, and ended Nov 2026 with >$10B. In between, they ran up to over $45B and had a very public blowup this year. SALP is now focusing on 2027 and beyond. The core bet is RSI: that better models help labs build the next generation faster. Agents can already write far more research code than labs have compute to test. SALP thinks that scarcity favors frontier labs, memory suppliers, and companies with powered GPUs they can rent at spot prices. SALP launched on Nov. 1, 2024, five months after Aschenbrenner’s June essay Situational Awareness: The Decade Ahead. What Aschenbrenner got right 2024-2026\":The buildout. He wrote in June 2024 that “many trillions of dollars will go into GPU, datacenter, and power buildout”. Alphabet alone spent $51.4B in Q3 2026, almost what it spent in all of 2024, and kept its full-year guidance at $195–205B. Agents. The same essay predicted a move “from chatbots to agents”. By May 2025, Anthropic had made Claude Code generally available, and OpenAI had released the Codex research preview. Both could work in a repo and run tests. AI helping build AI. Aschenbrenner expected “intense feedback loops” from automating AI research. METR’s independent assessment estimated that by October 2026 Anthropic was improving on well-specified tasks roughly twice as fast as it had between March 2024 and October 2025. METR put a wide range around that estimate. What SALP sees for 2027:Faster research leaves the revenue question open. Models already help labs generate training data and write evals, and all that extra code still needs GPU time to become experiments. Ben Golub’s review found that the letter’s 2027 curve for full R&D automation extrapolates from easier tasks. One path to the $1T lab revenue run rate asks 50,000 people to spend $20M each a year. That means deploying to customers on a very different scale, and Dennis Hong points to budgets, regulation, and workflow changes as reasons the money will take longer to arrive. Pricing power follows what stays scarce. Gavin Baker sees Gemini 4 Neon as a check on the frontier labs’ pricing power. If rival models can handle the same work, competition can leave more of the gains with customers and distributors. Some incumbent advantages are physical. Amazon’s delivery network gets orders to people, and ASML’s installed lithography tools supply machine data that helps it keep improving. More than one kind of supplier can get paid for scarce compute. Only about a quarter of Anthropic’s incremental monthly compute spend from the first half to Q3 went to serving customers, by High Cagr’s reading of SALP’s numbers. The economics that make this a bet on GPU rental prices also favor SpaceX’s leasing business in his view. Cheaper financing and the ability to build at scale give hyperscalers a claim on the same opportunity, and supply can be scarce as far upstream as memory, foundries, and advanced packaging. Relatedly, Anthropic’s IPO is officially a success, and the AI trade is back on. ANT finished its first month as a public company at $105.64, up 8.7% from its Nov. 19 debut close and 27.3% from its $83 offer price. Over the same close-to-close window, Alphabet rose 7.7%, CoreWeave 6.9%, and Nvidia 4.7%, while Broadcom fell 6.5% and AMD 12.6%. QQQ, the Nasdaq-100 ETF, rose 2.0%. Alphabet’s Google, Nvidia, Broadcom, and AMD all bought Anthropic shares alongside the IPO. On Latent Space AI for Science. Viren Jain talks with RJ Honicky and Brandon Anderson about how Google Research and its collaborators mapped a fly brain and what it would take to turn that wiring diagram into a simulation that predicts behavior. AI News for 11/28/2026-11/30/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapAnthropic's Lattice Cryptanalysis Result Is ImminentWhat's known: Anthropic is expected to publish a theoretical cryptanalysis result this week. Reuters, citing three sources, says it concerns the security of post-quantum encryption (@kimmonismus). Paper title: Nadim Kobeissi and Charles Hoskinson posted hashes of the title. These were independently recomputed to match \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\" (@kimmonismus). Another poster says Gemini flagged the title and Fable worked on it (@_mixy1). Provenance: Kobeissi says he has a copy, calls it \"very significant,\" and says it appears to have been found entirely by prompting Claude (@kimmonismus). Practical impact: The Guardian reports the result targets ML-KEM, the NIST post-quantum standard already used by Signal, Amazon and VPNs. The attack still r",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+      "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+      "summary": "The Physical AI Fellowship at the 2026 Robotics Summit & Expo. MassRobotics, together with Amazon Web Services (AWS) and NVIDIA Inception, opened applications for the third cohort of the Physical AI Fellowship, a virtual program running April 5 to June 8, 2027. The program helps ",
+      "published_at": "2026-11-30T21:27:48+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "China imposes export controls on robotics",
+      "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "summary": "Humanoid robots from AGIBOT, a prominent Chinese developer, working in manufacturing. | Source: AGIBOT Chinese authorities today announced new export controls on certain high-performance robots and related hardware, software, and technologies. The restrictions will apply to certa",
+      "published_at": "2026-11-30T21:04:29+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Go",
+      "published_at": "2026-11-30T20:42:14+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Google Research Blog",
+      "source_type": "rss",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "summary": "Climate & Sustainability",
+      "published_at": "2026-11-30T19:25:53+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://www.latent.space/podcast",
+      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Go",
+      "published_at": "2026-11-30T18:51:36+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3",
+      "details": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work. In this episode From eight-nanometer layers of fly brain to a searchable wiring diagram Why reconstructing a brain takes machine learning and human proofreading How flies turn head direction into a flight path What wiring diagrams can reveal about synapses and neurotransmitters Expanding tissue to see molecular details with light microscopy Browsing petabytes of brain imagery with Neuroglancer What zebrafish activity recordings can tell us about the limits of a connectome What a mouse brain map could reveal about how drugs act on neural circuits What it would take to test a brain simulation Chapters0:00 Cold open0:54 The viral fly brain5:58 How a fly brain is mapped13:35 What the map reveals25:07 What a synapse tells you30:06 Expansion microscopy33:53 Neuroglancer demo40:14 Scaling from flies to mice46:29 What brain maps could be used for54:01 Tracking activity in a zebrafish1:00:56 Modeling individual neurons1:08:50 What a mouse connectome could unlock1:15:32 Brain uploading and the limits of simulation Further reading Google Research’s male fruit fly connectome Google Research’s neural mapping work and the H01 human tissue dataset",
+      "dedupe_key": "podcast:e6f4dda02fe7455e89227d1f0a82ea70ffeafda5",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Will AI Prove the Human Mind Isn't Special? – Ege Erdil",
+      "url": "https://www.youtube.com/shorts/k_T--WzwLic",
+      "summary": "",
+      "published_at": "2026-11-30T18:39:26+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Why humanoids need more than position feedback",
+      "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+      "summary": "Typical torque and force sensor placement in a humanoid robot. | Source: Texas Instruments When a humanoid lifts an unfamiliar object, steps onto uneven terrain, or physically interacts with a human, knowing the position of its joints isn’t enough. The robot also needs to underst",
+      "published_at": "2026-11-30T18:22:07+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Can robots help America build nuclear reactors faster?",
+      "url": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+      "summary": "Everstar’s Titan project aims to build an AI and robotic-powered forge for building nuclear reactors. | Source: Everstar In the U.S., it can take longer than a decade to build a new nuclear reactor. In China, the same work can be done in just five or six years. The disparity in c",
+      "published_at": "2026-11-30T17:35:20+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help. An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody",
+      "published_at": "2026-11-30T17:30:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "summary": "",
+      "published_at": "2026-11-30T16:17:39+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "summary": "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number an",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "summary": "",
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva/",
+      "summary": "How does Canva compete in the AI era? Judging by recent developments, by releasing two new image generation and editing models, running constant user feedback evals on those models, and connecting its range of Canva AI products to AI assistants via MCP. To learn more about Canva’",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "details": "How does Canva compete in the AI era? Judging by recent developments, by releasing two new image generation and editing models, running constant user feedback evals on those models, and connecting its range of Canva AI products to AI assistants via MCP. To learn more about Canva’s AI strategy shift, we spoke with Stef Corazza, Canva’s Head of AI Research. To set the context, Canva is a widely used graphics design platform that had 260 million monthly active users at the end of 2025 and is worth roughly $33 billion currently. It’s over 3 times more valuable than Figma, primarily because Canva’s platform has a more mainstream user base. But in the AI era, Canva is under considerable competitive pressure from the frontier labs. Using myself as a humble example: last year I was a paid user of Canva (admittedly just for a short time). But this year, I do much of my graphic design work in Claude Design, and the rest of it in free apps like GIMP and Shottr. I haven’t opened Canva in quite a while. Craft and how it performs on benchmarks To compete in AI, Canva started an in-house research lab last year and has now begun releasing models. Canva Craft, its first release, is an image generation and editing model. View post on X ↗ When Craft was launched last month, DesignArena rated it fourth on its Image leaderboard, behind three OpenAI image models. Since that time, Craft has fallen back into the pack and is now rated 12th — behind two more OpenAI models, three image models from Microsoft, new models from SenseNova and Reve, and a Grok image model from XAI. DesignArena lists the cost of Canva Craft as 3 cents per image, which is cheaper than OpenAI’s leading image models ($0.053) and Microsoft’s top image model, MAI-Image-2.7 ($0.035). So it does well on cost, although OpenAI otherwise dominates this field. Corazza argues that “the variability in the top five or top 10 models now is smaller than the variability in human taste, even for a category.” In terms of where Canva might have an advantage, Corazza suggests it’s in the level of detail it can get about user preferences while they’re working in Canva AI’s editor — compared to the simple thumbs up or down feedback in other products. Craft’s training set When Canva set up its lab last year, it already had model research talent in-house after its 2024 acquisition of fellow Australian company Leonardo AI, which it reportedly paid $US250 million for. Leonardo AI had released a foundation model in 2024 called Phoenix, which specialized in image generation. Leonardo AI’s Phoenix model circa 2024; via Wayback Machine But Craft is a new foundation model built and trained from scratch, with the project starting at the end of 2025. Corazza said the training data came from a variety of sources. “We basically tried to leverage every possible source of data that we could leverage. So some of the data set we purchased. Some of it is Canva created content. Some part also comes from users [who] give us permission to use their data.” How Craft generates and evaluates images One of the keys to Craft is that it plans before it renders an image. It starts by planning the layout, which Corazza said is what’s called a “scene graph” in 3D design, “where there are relationships between both hierarchical relationships and spatial relationships between the elements.” Reve and Ideogram, two companies that launched image models on the same day back in June, also do layout planning. So this isn’t unique to Canva Craft. The next step is diffusion, to turn the plan into pixels. Corazza described a nine-part design rubric that is used to evaluate an image, and which then feeds back into the model’s training. These nine evaluation criteria include design readability and contrast. From DesignArena’s “Creations from the Community” “So sometimes people think you build the model and then you build the evals,” he explained. “But actually the evals are an integral part in building the model, because it's a constant feedback loop where you're trying to improve what the model is seeing and provide data that is more useful to the model.” Corazza said it is focusing on making Craft as editable and fast as possible, and to “surface even more capabilities of editing.” “We think AI only delivers 70, 80% of what the user's intent is,” he added, talking about AI image generation. “And so we have to be editable.” How Canva’s AI differs from Claude Design I mentioned that in Claude Design, I’m able to set up a “design system” to guide the images I generate. Corazza noted that you can create a brand kit and other brand templates within Craft, but otherwise he said its approach is different to Claude. “Claude doesn't have an image model of its own. And so either it's using HTML to compose some visual elements, but if it has to do generation, then you have to pull from stock [images] or use another image model.” Comparison table (disclosure: I made this with Claude Design) Canva’s approach is to integrate its own ",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "summary": "",
+      "published_at": "2026-11-30T13:56:10+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "summary": "",
+      "published_at": "2026-11-30T11:16:32+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Would an AI Proof of the Riemann Hypothesis Teach Us Anything? - Grant Sanderson",
+      "url": "https://www.youtube.com/shorts/jo_o7Z5_GWs",
+      "summary": "When I interviewed Grant Sanderson in June, I asked him, if an AI (hypothetically) solves the Riemann hypothesis, how likely is it that this feat extends the human understanding of mathematics.",
+      "published_at": "2026-11-30T07:47:15+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed m",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
     },
     {
       "source": "Dwarkesh Podcast YouTube",
@@ -88,7 +309,7 @@
       "source_type": "youtube",
       "title": "⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital",
       "url": "https://www.youtube.com/watch?v=FE8To1gW1Jw",
-      "summary": "Divyansh Agrawal compiled a RISC-V CPU into Qwen. Vixhal Baraiya built a filesystem in the weights. BabyAGI creator Yohei Nakajima saw those two projects and tried to put an agent loop in there too. We walk through the BabyAGI Inside demo, where Qwen writes a task list and works ",
+      "summary": "Divyansh Agrawal compiled a RISC-V CPU into Qwen. https://x.com/divagr1925/status/2115394340357116169 https://divagr.com/blog/qwenputer Vixhal Baraiya built a filesystem in the weights. BabyAGI creator Yohei Nakajima saw those two projects and tried to put an agent loop in there ",
       "published_at": "2026-11-29T20:20:59+00:00",
       "first_seen_at": "2026-11-30T02:44:42.033143+00:00"
     },
@@ -400,7 +621,7 @@
       "source_type": "rss",
       "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
       "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
-      "summary": "On 5 November, 10 teams descended upon a 52-acre mock town in College Station, Texas called Disaster City. They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado and a nightti",
+      "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City. They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nigh",
       "published_at": "2026-11-25T15:00:03+00:00",
       "first_seen_at": "2026-11-25T20:21:06.228179+00:00"
     },
@@ -449,6 +670,15 @@
       "published_at": "2026-11-25T04:29:07+00:00",
       "details": "Three months ago, shortly after the Demis/Dean/etc departures, and with disappointing progress on Gemini 3 models, people had publicly given up on Google DeepMind as a frontier lab. Today, apologies are being issued, and Neon is the talk of the town! View post on X ↗ Despite giving Gemini 4 Argon (RIP), Carbon and Neon the title story (with Hydrogen a near miss), we are exercising yet another rare double-feature choice to highlight the unusually strong breakout trend in Neon’s adoption: View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗ If this seems like a coordinated hype campaign, it very probably isn’t, mostly because the names we feature can’t be bought, especially coming up to the end. View post on X ↗AI News for 11/23/2026-11/24/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapFrontier Models as Research Engines: VP ≠ VNP, Protein Design and 948 Kernel BugsVP ≠ VNP, posted by two labs: An Anthropic GitHub repo reportedly contains a proof by an internal Claude research model that VP ≠ VNP. This is the algebraic analogue of P vs NP, posed by Valiant in 1979, and implies that polynomials such as the permanent lack small circuits over every field (@kimmonismus, repo pointer). OpenAI's counter-release: OpenAI then posted its own proof and says it was \"obtained on November 6, 2026.\" Neither lab named a model or published an announcement (@AndrewCurran_). Scope: The result does not imply P ≠ NP, which still requires general Boolean circuit lower bounds (@ZhihuFrontier). Speculation: Curran argues that both labs are sitting on unreleased results and repeats unconfirmed rumors of cryptography breakthroughs. Treat this as opinion. Riemann proof clarifications: Levent Alpöge says the \"250,000+ pages\" claim was a joke. He released only the Lean code because he could not produce a readable writeup, and called it \"full of garbage obviously, but compiles\" (@kimmonismus, @simonw). Lineage claim: A Zhihu analysis traces Alpöge's key method to a short OpenAI proof excluding Landau–Siegel zeros. This is an attributed inference (@ZhihuFrontier). GPT-6 protein design, wet-lab validated: OpenAI released a preprint showing GPT-6 models designing new protein shapes and sequences through reasoning and code, without specialized bio models (@OpenAI). Results: 14 of 107 resequenced proteins showed binding. 128 of 182 redesigned small antibodies and 179 of 272 antibody fragments retained binding (details). Cost caveat: On a prior DNA task, GPT-6.1 Sol was about 2,000x more expensive per task than a specialized model (@_lewtun). GPT-6 Cyber and the Linux kernel: In one run, GPT-6 Cyber helped validate 948 Linux kernel bugs that could grant local root and generated patches for maintainer review (@OpenAI). Discovery beyond verifiable domains: A historian says GPT-6.2 Astra identified the vicomte de Chabot as the artist of an anonymous 1808 Yale sketchbook in 22 minutes. It also surfaced an obscure microfilmed diary whose handwriting and itinerary matched the sketches (@HistoryGPT). Exoplanet candidates: Amateurs using Codex and Astra searched Kepler and TESS data. One 13.8-day signal was independently confirmed by a SETI astronomer, and 49 TESS candidates were flagged (@OpenAI). Robotics saturation: GPT-6.2 Astra on Codex scored 97% on RoboDojo-RC Tier 1 across 120 real-robot trials, and RoboDojo is being retired (@robocurve). New environments: Einsia released RoboUniverse-10K, a set of 10,807 verifiable Isaac Sim tasks built from real manipulation videos. The top frontier score on held-out tasks is 85.8%, while 7 of 11 models score ≤10% (@EinsiaAI). Gemini 4 Neon Rollout and Frontier Model MovesGemini 4 Neon adoption: Neon set a Day-1 usage record on Google's paid APIs. Antigravity tokens/day are up 82% since Argon launched six weeks ago (@sundarpichai). Availability: Neon is now available to Google Workspace customers through the Gemini app (@OfficialLoganK). Third-party volume: Perplexity has passed 120B Neon tokens, doubling daily volume in 3 days with 36B on Monday. Arav Srinivas places Neon \"between Opus and Fable\" in intelligence but best on response style (@AravSrinivas). Developer tooling: Google shipped an experimental anti-slop frontend-design skill for Neon (@_philschmid) and made eight Workspace MCP servers plus gwscli generally available, with 5,000 requests/day free per product (@_philschmid). Price-performance (attributed estimate): One estimate puts Neon xhigh roughly equal to Opus Max, at $6.44 vs $10.04 per Artificial Analysis task (@teortaxesTex). Sycophancy concerns: Several users report heavy \"glazing\" and overcorrection when Neon is critiqued (@teortaxesTex, @johnowhitaker). Claude Opus 5.6 sightings (unconfirmed): Users report Opus 5.6 b",
       "first_seen_at": "2026-11-25T20:21:06.228179+00:00"
+    },
+    {
+      "source": "NVIDIA Robotics YouTube",
+      "source_type": "youtube",
+      "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
+      "url": "https://www.youtube.com/watch?v=RqZM1E16sDc",
+      "summary": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI. Join us for four Spotlight Sessions exploring the NVIDIA AI platform and ecosystem, building trust in agents, and reindustria",
+      "published_at": "2026-11-25T01:00:39+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
     },
     {
       "source": "Anthropic Research",
@@ -6184,236 +6414,6 @@
       "summary": "Adversaries are already running AI agents, and the fastest attacks now play out in seconds. Sarah Guo and Elad Gil sit down with CrowdStrike president and CEO George Kurtz on what AI-equipped attackers mean for enterprise security. George explains how agents are flattening the ad",
       "published_at": "2026-10-22T10:00:04+00:00",
       "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "No Priors Podcast",
-      "source_type": "rss",
-      "title": "The New Apex Predator: CrowdStrike CEO George Kurtz on Adversaries Armed With AI Agents",
-      "url": "https://no-priors.com/",
-      "summary": "Adversaries are already running AI agents, and the fastest attacks now play out in seconds. Sarah Guo and Elad Gil sit down with CrowdStrike president and CEO George Kurtz on what AI-equipped attackers mean for enterprise security. George explains how agents are flattening the ad",
-      "published_at": "2026-10-22T10:00:00+00:00",
-      "audio_url": "https://traffic.megaphone.fm/PDP8573582914.mp3",
-      "details": "Adversaries are already running AI agents, and the fastest attacks now play out in seconds. Sarah Guo and Elad Gil sit down with CrowdStrike president and CEO George Kurtz on what AI-equipped attackers mean for enterprise security. George explains how agents are flattening the adversary pyramid by putting advanced tradecraft in the hands of low-skill attackers, and why CrowdStrike and Nvidia are building a frontier-style lab of their own to train security models. They also get into how open-weight and closed models compare on security, where CrowdStrike is directing its platform investment, lessons from the recent Hugging Face incident, and why George sees AI, like every platform shift before it, as a net creator of opportunity. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @CrowdStrike | @George_Kurtz Chapters: 00:00 – Trailer 00:59 – George Kurtz Introduction 01:24 – Agentic Landscape 02:45 – AI and Adversaries 04:51 – Open Weight Models and Adversarial Attacks 06:37 – Adversary Geography 08:34 – Attacker Capability in Context 11:24 – Hugging Face Takeaways 13:59 – CrowdStrike Frontier Security Models 16:32 – CrowdStrike Key Offerings 19:51 – What Differentiates CrowdStrike’s Models 23:57 – Near Term State of Security World 25:46 – State of Model Distillation 27:53 – Open Weight Model Importance and Cost 29:59 – Assessing Real Agent Threat 32:40 – Areas to Watch in AI 35:02 – Case for Defense Dominance 39:15 – Executive Advice 43:16 – Shifts Create Opportunity 45:27 – Conclusion",
-      "dedupe_key": "podcast:8af657244f1ee3decca26600be7fbb7fc4fe3af7",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Ensemble forecasting with IBM Granite time-series models",
-      "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
-      "summary": "",
-      "published_at": "2026-10-22T07:51:31+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] OpenAI’s Patch the Planet program is 1 of 2 parties to discover PHP2Shell vulnerabilities in core PHP affecting 70% of the web, using GPT-5.6 Sol; coordinated response over 2 months",
-      "url": "https://www.latent.space/p/ainews-openais-patch-the-planet-program",
-      "summary": "Almost 2 months ago, OpenAI introduced Daybreak for Frontline Defenders, a $1B subsidy for access to Daybreak cyber models and products. That funding came into use almost immediately, as major vulnerabilities in PHP were independently discovered by two parties: Ryan Austin, a res",
-      "published_at": "2026-10-22T07:42:44+00:00",
-      "details": "Almost 2 months ago, OpenAI introduced Daybreak for Frontline Defenders, a $1B subsidy for access to Daybreak cyber models and products. That funding came into use almost immediately, as major vulnerabilities in PHP were independently discovered by two parties: Ryan Austin, a researcher at the security firm Calif, as part of the OpenAI “Patch the Planet” project in August 2026 using GPT 5.6 Sol:… as well as Wiz, recently acquired into Google Cloud (using Gemini 4 Argon and GPT-5.6 Sol, as well as their own tool, Wiz Atlas).All high profile cyber disclosures are at least a little bit of marketing, and the degree to which this was a severely alarming vulnerability on the order of famous ones like log4shell and Heartbleed is up to some debate, but surely the coordinated response across the PHP Ecosystem is the developer community responding in its most ideal form.We should expect to be in for at least a year of finding such critical vulnerabilities; but it is the wrong move to blame the messenger for finding them; rather it is good to know that our critical software is generally getting the biggest security audit it has ever had in human history.AI News for 10/20/2026-10/21/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews’ website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapTop Story: PHP2Shell—chronology, core claims, and the complications behind the emergency responseWhat happenedResearchers disclosed two PHP-engine memory-corruption vulnerabilities, with demonstrated unauthenticated exploitation against major CMSs and an unusually broad coordinated response.The researchers named the vulnerabilities PHP2Shell and identified them as CVE-2026-109618 and CVE-2026-109619. Their technical description places the defects in PHP’s internal handling of out-of-memory conditions and fatal errors—not in a WordPress plugin or an application’s authentication logic. They report demonstrations of full remote code execution and “Heartbleed-style” memory disclosure. @sagitz_The disclosed demonstrations included pre-authentication RCE against WordPress, Drupal, and Joomla. The researcher’s announcement separately claims remote memory disclosure against any PHP application. These are researcher-reported exploit results; they should not be silently expanded into a claim that every deployment has an identical, immediately exploitable RCE path. @sagitz_OpenAI says Calif researchers used its models to discover the flaws, while secondary reporting says Wiz independently found the same bugs. Posts identify GPT-5.6 Sol on the Calif/OpenAI side; a Wiz-affiliated account credits Gemini 4 Argon with discovery, exploit-chain development, detector creation, and patch validation. This is a multi-party discovery story, not evidence that one vendor alone found and fixed the issue. @TheRundownAI, @steipete, @ralucaadapopaOpenAI describes approximately two months of coordinated remediation before disclosure. It says the patch required a major PHP-engine change and coordination among maintainers, researchers, security providers, and governments. A participating researcher confirms work with the PHP Foundation to support and harden the patch. @OpenAI, @itszn13Cloudflare deployed initial WAF mitigations before the scheduled patch release. Its CTO said rules covered known exploit vectors, were available to all customers including the free tier, and were being updated as early attacks emerged. He explicitly called the rules a stopgap and directed operators to patch at 14:00 UTC. @dok2001The supplied NSA account advised preparation for an immediate update—and taking systems offline if timely mitigation was not possible. Later OpenAI messaging said upgrades were available; secondary reporting says details leaked before the patch. The supplied material does not establish precisely what leaked, when, or whether the release schedule changed. @NSACyber, @OpenAI, @TheRundownAIReconstructing the chronology1. Discovery and private coordination: approximately two months before public disclosure.OpenAI places the work under Patch the Planet and says it led a coalition preparing fixes and protections. Its security researcher Eric Wallace adds that internal teams worked on patching and detection rather than merely disclosing the bug, with confidential advance notification to governments and outside agencies. Greg Brockman reiterates the two-month coordination period. These are participant accounts, not an independently audited incident timeline. @Eric_Wallace_, @gdbThe distinction between program names matters: the posts associate the vulnerability with Patch the Planet, while researchers credit Daybreak model access for enabling security work. Those are related roles—remediation initiative versus access mechanism—not interchangeable descriptions of the same program. @OpenAI, @S1r1u5_2. Advance public warnings and a scheduled patch win",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] OpenAI’s Patch the Planet program is 1 of 2 parties to discover PHP2Shell vulnerabilities in core PHP affecting 70% of the web, using GPT-5.6 Sol; coordinated response over 2 months",
-      "url": "https://latent.space/p/ainews-openais-patch-the-planet-program/",
-      "summary": "Almost 2 months ago, OpenAI introduced Daybreak for Frontline Defenders, a $1B subsidy for access to Daybreak cyber models and products. That funding came into use almost immediately, as major vulnerabilities in PHP were independently discovered by two parties: Ryan Austin, a res",
-      "published_at": "2026-10-22T07:42:44+00:00",
-      "details": "Almost 2 months ago, OpenAI introduced Daybreak for Frontline Defenders, a $1B subsidy for access to Daybreak cyber models and products. That funding came into use almost immediately, as major vulnerabilities in PHP were independently discovered by two parties: Ryan Austin, a researcher at the security firm Calif, as part of the OpenAI “Patch the Planet” project in August 2026 using GPT 5.6 Sol: View post on X … as well as Wiz, recently acquired into Google Cloud (using Gemini 4 Argon and GPT-5.6 Sol, as well as their own tool, Wiz Atlas). All high profile cyber disclosures are at least a little bit of marketing, and the degree to which this was a severely alarming vulnerability on the order of famous ones like log4shell and Heartbleed is up to some debate, but surely the coordinated response across the PHP Ecosystem is the developer community responding in its most ideal form. We should expect to be in for at least a year of finding such critical vulnerabilities; but it is the wrong move to blame the messenger for finding them; rather it is good to know that our critical software is generally getting the biggest security audit it has ever had in human history. AI News for 10/20/2026-10/21/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews’ website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapTop Story: PHP2Shell—chronology, core claims, and the complications behind the emergency responseWhat happenedResearchers disclosed two PHP-engine memory-corruption vulnerabilities, with demonstrated unauthenticated exploitation against major CMSs and an unusually broad coordinated response.The researchers named the vulnerabilities PHP2Shell and identified them as CVE-2026-109618 and CVE-2026-109619. Their technical description places the defects in PHP’s internal handling of out-of-memory conditions and fatal errors—not in a WordPress plugin or an application’s authentication logic. They report demonstrations of full remote code execution and “Heartbleed-style” memory disclosure. @sagitz_The disclosed demonstrations included pre-authentication RCE against WordPress, Drupal, and Joomla. The researcher’s announcement separately claims remote memory disclosure against any PHP application. These are researcher-reported exploit results; they should not be silently expanded into a claim that every deployment has an identical, immediately exploitable RCE path. @sagitz_OpenAI says Calif researchers used its models to discover the flaws, while secondary reporting says Wiz independently found the same bugs. Posts identify GPT-5.6 Sol on the Calif/OpenAI side; a Wiz-affiliated account credits Gemini 4 Argon with discovery, exploit-chain development, detector creation, and patch validation. This is a multi-party discovery story, not evidence that one vendor alone found and fixed the issue. @TheRundownAI, @steipete, @ralucaadapopaOpenAI describes approximately two months of coordinated remediation before disclosure. It says the patch required a major PHP-engine change and coordination among maintainers, researchers, security providers, and governments. A participating researcher confirms work with the PHP Foundation to support and harden the patch. @OpenAI, @itszn13Cloudflare deployed initial WAF mitigations before the scheduled patch release. Its CTO said rules covered known exploit vectors, were available to all customers including the free tier, and were being updated as early attacks emerged. He explicitly called the rules a stopgap and directed operators to patch at 14:00 UTC. @dok2001The supplied NSA account advised preparation for an immediate update—and taking systems offline if timely mitigation was not possible. Later OpenAI messaging said upgrades were available; secondary reporting says details leaked before the patch. The supplied material does not establish precisely what leaked, when, or whether the release schedule changed. @NSACyber, @OpenAI, @TheRundownAIReconstructing the chronology1. Discovery and private coordination: approximately two months before public disclosure.OpenAI places the work under Patch the Planet and says it led a coalition preparing fixes and protections. Its security researcher Eric Wallace adds that internal teams worked on patching and detection rather than merely disclosing the bug, with confidential advance notification to governments and outside agencies. Greg Brockman reiterates the two-month coordination period. These are participant accounts, not an independently audited incident timeline. @Eric_Wallace_, @gdb The distinction between program names matters: the posts associate the vulnerability with Patch the Planet, while researchers credit Daybreak model access for enabling security work. Those are related roles—remediation initiative versus access mechanism—not interchangeable descriptions of the same program. @OpenAI, @S1r1u5_2. Advance public warnings and a",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "MiniMax Blog",
-      "source_type": "rss",
-      "title": "Introducing MiniMax Code Mini App",
-      "url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-      "summary": "A Mini App is a long-running application with a frontend and a backend. It installs as a plugin, calls and is called by the Agent, and keeps the Agent’s work on a page that stays live.",
-      "published_at": "2026-10-22T06:32:09+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "What FDE means at OpenAI",
-      "url": "https://openai.com/index/forward-deployed-engineering-means",
-      "summary": "What forward deployed engineering means at OpenAI",
-      "published_at": "2026-10-22T06:00:00+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "Leading European Financial Services Organizations Embrace Open Models to Build Proprietary Intelligence",
-      "url": "https://blogs.nvidia.com/blog/european-financial-services-organizations-open-models-proprietary-intelligence/",
-      "summary": "At GTC Berlin, banks, payment companies and financial data providers are showing what production-scale intelligence looks like — built on NVIDIA accelerated computing, powered by open weight models and running on their own infrastructure. Revolut is rebuilding its technology stac",
-      "published_at": "2026-10-22T05:00:56+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "NVIDIA Cosmos Opens New Tools to Train, Evaluate and Deploy World Models",
-      "url": "https://blogs.nvidia.com/blog/cosmos-open-train-evaluate-deploy-world-models/",
-      "summary": "To help developers rapidly build world models, which help physical AI systems understand and simulate the real world, NVIDIA has expanded the Cosmos platform with new training tools, simulation checkpoints and Cosmos Data Factory blueprints. Ranking top five on six different open",
-      "published_at": "2026-10-22T05:00:27+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "How Companies Are Using NVIDIA DSX to Break the Power Bottleneck",
-      "url": "https://blogs.nvidia.com/blog/dsx-power/",
-      "summary": "Companies around the world are building on the NVIDIA DSX AI Factory Platform to plan, simulate and run the grid and the AI factory as one system, from the substation to the rack. Their adoption of the platform responds to an acute problem. Power is now the biggest bottleneck in ",
-      "published_at": "2026-10-22T05:00:25+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "NVIDIA Transforms European Retail, From Digital Discovery to Physical Operations",
-      "url": "https://blogs.nvidia.com/blog/european-retail-open-models-robotics/",
-      "summary": "European retailers are using open models and physical intelligence across use cases — from a commerce platform cutting inference costs by 90% to to a fulfillment center where collaboration of different robotic fleets is simulated inside a digital twin. Frontier Results With Open ",
-      "published_at": "2026-10-22T05:00:23+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "Pioneers Across Europe Deploy NVIDIA Earth-2 Open Models to Power Real-World Weather and Climate Prediction",
-      "url": "https://blogs.nvidia.com/blog/europe-earth-2-open-models-weather-climate-prediction/",
-      "summary": "Weather forecasts shape more than daily plans; timely weather information is crucial for energy producers, insurers and transport operators to plan around changing conditions. A global forecast can show a storm taking shape, but decisions about solar farms, shipping routes or ins",
-      "published_at": "2026-10-22T05:00:19+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "NVIDIA Open Models Power a New Wave of European Public Sector Projects",
-      "url": "https://blogs.nvidia.com/blog/european-public-sector-open-models/",
-      "summary": "Governments need modern solutions to serve the public while keeping sensitive information under their control. Open models provide a path forward, letting governments evaluate them, adapt them to local languages and public services, run them on infrastructure they control, apply ",
-      "published_at": "2026-10-22T05:00:02+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "How to Stay Ahead in Chips",
-      "url": "https://www.youtube.com/shorts/6-vxPi4KiJM",
-      "summary": "NVIDIA packs six to nine custom chips into one powerful system. Fractile CEO Walter Goodwin on how chip companies can catch up: keep a rolling frontier of bets ready to ramp.",
-      "published_at": "2026-10-22T00:21:19+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "AgiBot News",
-      "source_type": "rss",
-      "title": "AGIBOT Open-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
-      "url": "https://www.agibot.com/article/231/detail/129.html",
-      "summary": "",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "Anthropic News",
-      "source_type": "rss",
-      "title": "Open call for guest investigators in the life sciences",
-      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-      "summary": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "url": "https://www.anthropic.com/research/formal-verification",
-      "summary": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Uber brings ChatGPT Work to all employees with OpenAI",
-      "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-      "summary": "Uber is rolling out ChatGPT Work to more than 30,000 employees, helping teams research, analyze data, create presentations, and complete complex workflows.",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "Anthropic News",
-      "source_type": "rss",
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "summary": "",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "AgiBot News",
-      "source_type": "rss",
-      "title": "AGIBOT Open-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
-      "url": "https://agibot.com/article/231/detail/129.html",
-      "summary": "",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "first_seen_at": "2026-10-24T14:13:47.315574+00:00"
-    },
-    {
-      "source": "Agility Robotics",
-      "source_type": "rss",
-      "title": "Agility Robotics Expands NVIDIA Collaboration as It Prepares Digit 5 for Commercial Scale | Agility",
-      "url": "https://www.agilityrobotics.com/content/agility-robotics-expands-nvidia-collaboration-as-it-prepares-digit-5-for-commercial-scale",
-      "summary": "",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Broad access through consistent standards",
-      "url": "https://openai.com/index/broad-access-through-consistent-standards",
-      "summary": "How OpenAI works with distribution partners to uphold consistent safeguards, support responsible access, and clarify expectations in our Usage Policies.",
-      "published_at": "2026-10-21T21:00:00+00:00",
-      "first_seen_at": "2026-10-22T00:01:25.737775+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required",
-      "url": "https://huggingface.co/blog/nvidia/kumo-relational",
-      "summary": "",
-      "published_at": "2026-10-21T18:26:30+00:00",
-      "first_seen_at": "2026-10-22T00:01:25.737775+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "Why Britain Gave Up America - Sarah Paine",
-      "url": "https://www.youtube.com/shorts/Hph1Bwzdk_4",
-      "summary": "",
-      "published_at": "2026-10-21T18:15:24+00:00",
-      "first_seen_at": "2026-10-22T00:01:25.737775+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-      "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-      "summary": "",
-      "published_at": "2026-10-21T17:35:36+00:00",
-      "first_seen_at": "2026-10-22T00:01:25.737775+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "How AT&T is rethinking in-house legal work with OpenAI",
-      "url": "https://openai.com/index/att-legal",
-      "summary": "AT&T is working with OpenAI to make legal knowledge easier to access. Learn how its LegalEdge team is rethinking intake and scaling legal judgment.",
-      "published_at": "2026-10-21T17:00:00+00:00",
-      "first_seen_at": "2026-10-22T00:01:25.737775+00:00"
     },
     {
       "source": "Qoder Blog",
