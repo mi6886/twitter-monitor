@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T09:57:38.901012+00:00",
+  "updated_at": "2026-12-02T08:26:30.832678+00:00",
   "count": 700,
-  "new_count": 508,
+  "new_count": 541,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -70,9 +70,295 @@
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-01T09:58:04.792380+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:3a822185170be169d0202b2bbfe3e62a9515cdd93356f12f082f30af0506899e",
-      "first_seen_at": "2026-12-01T09:57:38.901012+00:00"
+      "published_at": "2026-12-02T08:26:56.332424+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:d22be26b8f2b91aa421e5fde6c20112d97ed5be525f1ab345c7a6d70d9bd3803",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and",
+      "published_at": "2026-12-02T01:19:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "summary": "After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo, a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence I",
+      "published_at": "2026-12-02T00:02:51+00:00",
+      "details": "After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo, a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index, seven points ahead of Inkling 2 Small and the highest score among US open-weights models in its comparison, ranking just behind Kimi K3.1 Pro, the ruling Open Weights leader. Ergo matches GPT-6.1 Terra at medium reasoning on the overall index. It does so with about 139K output tokens per task, including reasoning tokens, compared with about 11K for Terra. Perhaps speed on custom silicon is even more important: AWS advertises more than 400 output tokens per second on Trainium3, at $1 per million input tokens and $3 per million output tokens on Bedrock. Its limited Turbo preview advertises 2,200 output tokens per second on Trainium3SR, their new disaggregated inference with an SRAM based chip that may or may not be Cerebras. The license calls for a separate agreement to offer Ergo through a model-as-a-service business whose operator and affiliates exceed $20M in aggregate gross revenue over 12 months. AI News for 12/1/2026-12/1/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapAnthropic Publishes Lattice-Cryptography Attacks; Practical Risk Ruled Out for NowWhat was released: Anthropic published four theoretical papers on lattice cryptography, with results found using unreleased Claude models (announcement). Main result: A quantum algorithm attacks Module-LWE, the problem underlying ML-KEM and ML-DSA, asymptotically faster than known methods. It does so only at key sizes far larger than those used in practice. For deployed parameters, it remains \"dramatically slower\" than existing attacks. Anthropic's assessment: Anthropic says it tested extensions of the attack against deployed schemes and found no practical threat. It still regards ML-KEM and ML-DSA as strong. The results lower its long-term confidence in structured lattices. The other three papers raise its confidence in unstructured lattices. Disclosure: Drafts went to outside cryptographers and the US government before publication. @kimmonismus reports this happened about two weeks before release. Independent review: The Cryptography Incident Review Group says the attack needs a large quantum computer and enormous computation. It describes the attack as \"galactic\" and less practical than known attacks at current parameters (Polymarket, @badlogicgames). Theory over practice: @ElliotGlazer calls it \"more of a TCS breakthrough than a cryptography one.\" Technical explainer: The quasi-polynomial versus exponential scaling is broken down by @RomiLifshitz. Migration advice: Lifshitz recommends crypto-agile post-quantum migration, ideally with fallbacks built on different mathematics, such as hash-based SLH-DSA or code-based HQC. Practical FAQ: @TheTuringPost. Pre-release rumor: Before publication, a Guardian-sourced claim that Anthropic had \"broken ML-KEM\" circulated widely (@kimmonismus). Reaction: @jachiam0 compared the froth to LK-99. The published claim is considerably narrower than the rumor. OpenAI's parallel restriction: OpenAI research chief Mark Chen reportedly told staff on Nov. 12 to stop prompting models on factoring, discrete logs, lattices and SAT. That work is now reportedly need-to-know, over fears a breakthrough could \"melt the internet\" (@steph_palazzolo, @kimmonismus). Scope: Palazzolo clarifies this is not a halt to cryptography work (clarification). Model Launches and Independent EvalsAmazon Ergo: Amazon released its first open-weights model, a 1.1T-parameter MoE with 55B active parameters and 1M context, aimed at software engineering and agents (@JeffBezos, weights). Pricing and speed: $1/$3 per million input/output tokens on Bedrock at more than 400 tok/s. Turbo mode reaches 2,200 tok/s on the new SRAM-based Trainium3SR (@DeItaone). Claimed results: 74.2% on DeepSWE, ahead of Opus 5.5 (71.3) and GPT-6 Astra (71.2) and behind only Kimi K3.1 Pro (@kimmonismus). License: Commercial use, fine-tuning and redistribution are allowed. Hosting it as an API above a $20M revenue cap requires a separate deal, and safety circumvention is restricted (@QuixiAI, @TheZachMueller). Ecosystem: Weights ship in BF16, MXFP8 and MXFP4 with a DSpark draft model. vLLM reports 301.9 tok/s/user at batch size 1 on GB300 with Day-0 LoRA RL (@vllm_project). SGLang reports a 76K tok/s/GPU recipe on Vera Rubin (@sgl_project). Hardware roadmap: Trainium4, slated for H2 2027, targets 10× the compute and 5× the memory bandwidth of Trainium3 (@JeffBezos). Gemini 4 Neon: Neon is reported at $3/$15 per million tokens with 1M context, ranking #1 on the Artificial Analysis Coding Agent Index at 58.6 (@dl_weekly). Progre",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instr",
+      "published_at": "2026-12-01T23:13:57+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Lex Fridman Podcast",
+      "source_type": "rss",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "url": "https://lexfridman.com/podcast/",
+      "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
+      "published_at": "2026-12-01T22:43:29+00:00",
+      "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3",
+      "details": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/daniel-kokotajlo-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Daniel’s X: https://x.com/dkokotajlo AI 2027: https://ai-2027.com AI 2040: https://ai-2040.com AI Futures Project: https://aifutures.org AI Futures Project Blog: https://blog.aifutures.org AI Futures Model: https://aifuturesmodel.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Fin: AI agent for customer service. Go to https://fin.ai/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex Wispr Flow: AI-powered voice dictation app. Go to https://wisprflow.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (02:26) – Sponsors, Comments, and Reflections (10:35) – Details of AI swarm attack (39:21) – Nightmare scenario for future of AI (1:00:32) – Leaving OpenAI (1:15:57) – AI taking human jobs (1:31:00) – AI creating a permanent dictatorship (1:46:11) – US-China AI race (2:23:10) – Point of no return by 2028 (2:36:14) – AI war games (2:48:19) – A crisis of meaning (3:14:53) – Consciousness (3:18:49) – Predicting the future of humanity (3:32:05) – The great filter and alien civilizations (3:41:41) – The nature of good and evil PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/7Cc2IgwpnRm2OS32OWIPqX – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
+      "dedupe_key": "podcast:225921fbfe6feb13b5f4291af93fa667fb472a07",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Robotics YouTube",
+      "source_type": "youtube",
+      "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
+      "url": "https://www.youtube.com/watch?v=RqZM1E16sDc",
+      "summary": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI. Join us for four Spotlight Sessions exploring the NVIDIA AI platform and ecosystem, building trust in agents, and reindustria",
+      "published_at": "2026-12-01T22:30:34+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new ",
+      "published_at": "2026-12-01T22:23:50+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hy",
+      "published_at": "2026-12-01T22:12:59+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Robotics YouTube",
+      "source_type": "youtube",
+      "title": "NVIDIA Foundational Technology Montage | GTC Washington, D.C. 2026 Edition",
+      "url": "https://www.youtube.com/watch?v=aW-ehZLLXQY",
+      "summary": "Explore the technologies powering the next wave of industrial and physical AI. NVIDIA accelerated computing and CUDA-X libraries bring together simulation, robotics, and autonomous systems, helping developers turn breakthroughs in science and engineering into real-world applicati",
+      "published_at": "2026-12-01T22:06:26+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Lex Fridman YouTube",
+      "source_type": "youtube",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
+      "published_at": "2026-12-01T20:53:53+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://www.latent.space/podcast",
+      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides, and benchmark charts we discuss. Gemini 4 Neon launched after t",
+      "published_at": "2026-12-01T20:18:12+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23329-d529-7187-b6a0-53461ed9b728/01a23329-d924-790d-8ad6-7ea6efa93fac.mp3",
+      "details": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides, and benchmark charts we discuss. Gemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo. Carbon, Hydrogen, and which model to use for which job Why a correct patch can still fail the mergeability test What changes when agents take on multi-day engineering tasks How 100,000+ internal Antigravity users shape post-training TPU co-design and Gemma 3n’s per-layer embeddings Sponsored by Jira by Atlassian. Melvin’s AI Engineer CODE talk Chapters 00:00 Cold open00:18 Host intro02:21 Jira by Atlassian02:40 Gemini’s launch week04:09 What post-training owns06:16 Capability, behavior, and usability09:38 Grading like an engineering reviewer13:09 Kaggle and benchmark design18:27 Antigravity and model training21:05 Internal testing at Google22:27 TPUs and Gemma25:22 FelonyBench and model behavior26:06 The Decisions API",
+      "dedupe_key": "podcast:9b9e0a84b80e5e430845ec2aa9523b6650b67e33",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. Gemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo. - Carbon, Hydrogen, and wh",
+      "published_at": "2026-12-01T20:17:41+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Top 10 robotics stories of November 2026",
+      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "summary": "November 2026 brought a lot of big developments in the robotics industry. A prominent, U.S.-based humanoid developer debuted on the Nasdaq, while another large acquisition was blocked by Chinese regulators. Here are the 10 most popular articles on The Robot Report from the past m",
+      "published_at": "2026-12-01T19:59:21+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Why AI Will Speed Up AI Research",
+      "url": "https://www.youtube.com/shorts/1n2Ia2WWM84",
+      "summary": "",
+      "published_at": "2026-12-01T19:23:58+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Robotics Blog",
+      "source_type": "rss",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers ",
+      "published_at": "2026-12-01T18:00:22+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Proception takes hands-first approach with Pro-1 robot",
+      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+      "summary": "Dexterous manipulation remains one of the most difficult and expensive challenges in robotics. Proception is looking to make the technology more accessible to developers with the introduction of Pro-1, a two-armed research robot designed to learn from human demonstrations. The Mo",
+      "published_at": "2026-12-01T17:08:29+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "The Robot Report YouTube",
+      "source_type": "youtube",
+      "title": "Proception Launches Pro-1 robot for dexterous manipulation research",
+      "url": "https://www.youtube.com/watch?v=PUUr5KV8iL8",
+      "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.",
+      "published_at": "2026-12-01T17:04:31+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "source_type": "rss",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "",
+      "published_at": "2026-12-01T17:01:46+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "source_type": "rss",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "published_at": "2026-12-01T16:58:29+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "summary": "",
+      "published_at": "2026-12-01T15:56:55+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "summary": "",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "a16z AI YouTube",
+      "source_type": "youtube",
+      "title": "Why AI Could Help Players Build the Next Minecraft?",
+      "url": "https://www.youtube.com/watch?v=5SLCzk56hb8",
+      "summary": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent. Jacob explains how Spawn collapses the gap",
+      "published_at": "2026-12-01T15:30:03+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects witho",
+      "published_at": "2026-12-01T10:00:52+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers",
+      "published_at": "2026-12-01T10:00:47+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library fo",
+      "published_at": "2026-12-01T10:00:31+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Robotics Blog",
+      "source_type": "rss",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experi",
+      "published_at": "2026-12-01T10:00:26+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Robotics Blog",
+      "source_type": "rss",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only fu",
+      "published_at": "2026-12-01T10:00:08+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to h",
+      "published_at": "2026-12-01T10:00:05+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners ac",
+      "published_at": "2026-12-01T10:00:04+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally",
+      "published_at": "2026-12-01T10:00:02+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The lates",
+      "published_at": "2026-12-01T10:00:02+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
     },
     {
       "source": "The Robot Report",
@@ -187,6 +473,15 @@
       "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
     },
     {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help. An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody",
+      "published_at": "2026-11-30T17:30:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
       "source": "Google AI Blog",
       "source_type": "rss",
       "title": "How agents are reshaping software engineering",
@@ -212,6 +507,15 @@
       "summary": "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number an",
       "published_at": "2026-11-30T16:00:00+00:00",
       "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "summary": "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number an",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
     },
     {
       "source": "Hugging Face Blog",
@@ -285,6 +589,15 @@
       "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed m",
       "published_at": "2026-11-30T00:00:00+00:00",
       "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
+    },
+    {
+      "source": "ByteDance Seed Blog",
+      "source_type": "rss",
+      "title": "Seed News - ByteDance Seed Team",
+      "url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "summary": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
     },
     {
       "source": "OpenAI News",
@@ -626,6 +939,15 @@
       "first_seen_at": "2026-11-25T20:21:06.228179+00:00"
     },
     {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "Art of play in the age of AI",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "summary": "As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it’s probably not a str",
+      "published_at": "2026-11-25T16:00:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
       "source": "IEEE Spectrum Robotics",
       "source_type": "rss",
       "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
@@ -642,6 +964,15 @@
       "summary": "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necess",
       "published_at": "2026-11-25T15:00:00+00:00",
       "first_seen_at": "2026-11-25T20:21:06.228179+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "summary": "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necess",
+      "published_at": "2026-11-25T15:00:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
     },
     {
       "source": "AgiBot YouTube",
@@ -679,15 +1010,6 @@
       "published_at": "2026-11-25T04:29:07+00:00",
       "details": "Three months ago, shortly after the Demis/Dean/etc departures, and with disappointing progress on Gemini 3 models, people had publicly given up on Google DeepMind as a frontier lab. Today, apologies are being issued, and Neon is the talk of the town! View post on X ↗ Despite giving Gemini 4 Argon (RIP), Carbon and Neon the title story (with Hydrogen a near miss), we are exercising yet another rare double-feature choice to highlight the unusually strong breakout trend in Neon’s adoption: View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗View post on X ↗ If this seems like a coordinated hype campaign, it very probably isn’t, mostly because the names we feature can’t be bought, especially coming up to the end. View post on X ↗AI News for 11/23/2026-11/24/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapFrontier Models as Research Engines: VP ≠ VNP, Protein Design and 948 Kernel BugsVP ≠ VNP, posted by two labs: An Anthropic GitHub repo reportedly contains a proof by an internal Claude research model that VP ≠ VNP. This is the algebraic analogue of P vs NP, posed by Valiant in 1979, and implies that polynomials such as the permanent lack small circuits over every field (@kimmonismus, repo pointer). OpenAI's counter-release: OpenAI then posted its own proof and says it was \"obtained on November 6, 2026.\" Neither lab named a model or published an announcement (@AndrewCurran_). Scope: The result does not imply P ≠ NP, which still requires general Boolean circuit lower bounds (@ZhihuFrontier). Speculation: Curran argues that both labs are sitting on unreleased results and repeats unconfirmed rumors of cryptography breakthroughs. Treat this as opinion. Riemann proof clarifications: Levent Alpöge says the \"250,000+ pages\" claim was a joke. He released only the Lean code because he could not produce a readable writeup, and called it \"full of garbage obviously, but compiles\" (@kimmonismus, @simonw). Lineage claim: A Zhihu analysis traces Alpöge's key method to a short OpenAI proof excluding Landau–Siegel zeros. This is an attributed inference (@ZhihuFrontier). GPT-6 protein design, wet-lab validated: OpenAI released a preprint showing GPT-6 models designing new protein shapes and sequences through reasoning and code, without specialized bio models (@OpenAI). Results: 14 of 107 resequenced proteins showed binding. 128 of 182 redesigned small antibodies and 179 of 272 antibody fragments retained binding (details). Cost caveat: On a prior DNA task, GPT-6.1 Sol was about 2,000x more expensive per task than a specialized model (@_lewtun). GPT-6 Cyber and the Linux kernel: In one run, GPT-6 Cyber helped validate 948 Linux kernel bugs that could grant local root and generated patches for maintainer review (@OpenAI). Discovery beyond verifiable domains: A historian says GPT-6.2 Astra identified the vicomte de Chabot as the artist of an anonymous 1808 Yale sketchbook in 22 minutes. It also surfaced an obscure microfilmed diary whose handwriting and itinerary matched the sketches (@HistoryGPT). Exoplanet candidates: Amateurs using Codex and Astra searched Kepler and TESS data. One 13.8-day signal was independently confirmed by a SETI astronomer, and 49 TESS candidates were flagged (@OpenAI). Robotics saturation: GPT-6.2 Astra on Codex scored 97% on RoboDojo-RC Tier 1 across 120 real-robot trials, and RoboDojo is being retired (@robocurve). New environments: Einsia released RoboUniverse-10K, a set of 10,807 verifiable Isaac Sim tasks built from real manipulation videos. The top frontier score on held-out tasks is 85.8%, while 7 of 11 models score ≤10% (@EinsiaAI). Gemini 4 Neon Rollout and Frontier Model MovesGemini 4 Neon adoption: Neon set a Day-1 usage record on Google's paid APIs. Antigravity tokens/day are up 82% since Argon launched six weeks ago (@sundarpichai). Availability: Neon is now available to Google Workspace customers through the Gemini app (@OfficialLoganK). Third-party volume: Perplexity has passed 120B Neon tokens, doubling daily volume in 3 days with 36B on Monday. Arav Srinivas places Neon \"between Opus and Fable\" in intelligence but best on response style (@AravSrinivas). Developer tooling: Google shipped an experimental anti-slop frontend-design skill for Neon (@_philschmid) and made eight Workspace MCP servers plus gwscli generally available, with 5,000 requests/day free per product (@_philschmid). Price-performance (attributed estimate): One estimate puts Neon xhigh roughly equal to Opus Max, at $6.44 vs $10.04 per Artificial Analysis task (@teortaxesTex). Sycophancy concerns: Several users report heavy \"glazing\" and overcorrection when Neon is critiqued (@teortaxesTex, @johnowhitaker). Claude Opus 5.6 sightings (unconfirmed): Users report Opus 5.6 b",
       "first_seen_at": "2026-11-25T20:21:06.228179+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
-      "url": "https://www.youtube.com/watch?v=RqZM1E16sDc",
-      "summary": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI. Join us for four Spotlight Sessions exploring the NVIDIA AI platform and ecosystem, building trust in agents, and reindustria",
-      "published_at": "2026-11-25T01:00:39+00:00",
-      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
     },
     {
       "source": "Anthropic Research",
@@ -781,6 +1103,15 @@
       "summary": "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the",
       "published_at": "2026-11-24T16:00:00+00:00",
       "first_seen_at": "2026-11-24T20:58:31.083141+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "These are the gifts developers will actually want",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "summary": "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the",
+      "published_at": "2026-11-24T16:00:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
     },
     {
       "source": "The Robot Report",
@@ -1307,6 +1638,15 @@
       "first_seen_at": "2026-11-19T19:19:16.491598+00:00"
     },
     {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "The best things in open source are built together",
+      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "summary": "In 2026, public contributions on GitHub soared to 2.5 billion, more than double last year’s total of 1.12 billion. It goes to show how open source remains a powerful mechanism for developers to build, share, and grow communities. Open source is how I began my GitHub journey. I co",
+      "published_at": "2026-11-19T16:00:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
       "source": "NVIDIA Blog",
       "source_type": "rss",
       "title": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
@@ -1630,6 +1970,15 @@
       "first_seen_at": "2026-11-19T02:37:22.480435+00:00"
     },
     {
+      "source": "Agility Robotics",
+      "source_type": "rss",
+      "title": "Agility Robotics Evolves Executive Leadership Team to Support Next Phase of Growth as a Public Company | Agility",
+      "url": "https://www.agilityrobotics.com/content/agility-robotics-evolves-executive-leadership-team-to-support-next-phase-of-growth-as-a-public-company",
+      "summary": "",
+      "published_at": "2026-11-18T00:00:00+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
       "source": "Anthropic News",
       "source_type": "rss",
       "title": "Anthropic prices initial public offering",
@@ -1722,11 +2071,29 @@
     {
       "source": "GitHub Blog",
       "source_type": "rss",
+      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "summary": "AI has made finding potential vulnerabilities fast and cheap. Fixing them still takes human judgment, and in open source, that work falls to maintainers. Many are already flooded with AI-generated security findings, including duplicates and reports that aren’t vulnerabilities at ",
+      "published_at": "2026-11-17T18:29:29+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
       "title": "Building the Agent Host Protocol for sessions that continue across devices",
       "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
       "summary": "Models are now good enough to work for hours or even days on their own. You don’t have to watch over every thing they do, but you still need to be able to check in, no matter where you are. An agent can’t live only inside one application. The work should continue even If you clos",
       "published_at": "2026-11-17T18:20:40+00:00",
       "first_seen_at": "2026-11-17T19:34:22.939202+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "summary": "Models are now good enough to work for hours or even days on their own. You don’t have to watch over every thing they do, but you still need to be able to check in, no matter where you are. An agent can’t live only inside one application. The work should continue even If you clos",
+      "published_at": "2026-11-17T18:20:40+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
     },
     {
       "source": "OpenAI News",
@@ -2443,6 +2810,15 @@
       "first_seen_at": "2026-11-13T01:53:47.713750+00:00"
     },
     {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "GitHub availability report: October 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "summary": "We continue to share monthly updates on the work behind GitHub’s availability and reliability. The short version of October: we added substantial independently scalable Azure capacity and removed several ways that failures could escalate. However, write outages, monitoring gaps d",
+      "published_at": "2026-11-13T00:20:16+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
       "source": "DeepSeek News",
       "source_type": "rss",
       "title": "The full DeepSeek App experience, now via API | DeepSeek API Docs",
@@ -2513,6 +2889,15 @@
       "summary": "How many times this week did you re-explain the same task to an agent? How many times did you ask your colleague with deep institutional knowledge how to solve a specific problem? That context shouldn’t be lost in a chat or locked in one person’s head. Agent skills let you captur",
       "published_at": "2026-11-12T22:54:52+00:00",
       "first_seen_at": "2026-11-13T01:53:47.713750+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "Build once, run on any agent: A practical guide to agent skills",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "summary": "How many times this week did you re-explain the same task to an agent? How many times did you ask your colleague with deep institutional knowledge how to solve a specific problem? That context shouldn’t be lost in a chat or locked in one person’s head. Agent skills let you captur",
+      "published_at": "2026-11-12T22:54:52+00:00",
+      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
     },
     {
       "source": "OpenAI News",
@@ -6013,407 +6398,6 @@
       "summary": "",
       "published_at": "2026-10-23T22:40:10+00:00",
       "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "The Robot Report YouTube",
-      "source_type": "youtube",
-      "title": "Eka Robotics demos its VFA model",
-      "url": "https://www.youtube.com/watch?v=uXUBUu_ihJ0",
-      "summary": "Eka Robotics shows how its VFA model performs picking a variety of objects.",
-      "published_at": "2026-10-23T21:16:45+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "Accelerating Robot Development With AI Agents and NVIDIA Isaac",
-      "url": "https://www.youtube.com/watch?v=roUZ7_Rsf5c",
-      "summary": "From prompts and data to real-world robot skills, frontier AI agents build training worlds, replay real-world motion, and tune physics using NVIDIA open libraries and models. Skills are trained with NVIDIA Isaac Lab and Newton and evaluated with NVIDIA Isaac Lab-Arena, locally on",
-      "published_at": "2026-10-23T20:44:08+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Webinar to discuss how the FCC robotics ruling affects automation buyers",
-      "url": "https://www.therobotreport.com/webinar-discuss-how-fcc-robotics-ruling-affects-automation-buyers/",
-      "summary": "Vecna Robotics makes its systems in the U.S. and is not directly affected by the FCC ruling. Credit: Eugene Demaitre In July, the Federal Communications Commission, or FCC, said it had determined that certain foreign-made advanced robots pose a cybersecurity and competitive risk ",
-      "published_at": "2026-10-23T20:06:28+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Generative Bionics to launch Physical AI Data Factory in Italy",
-      "url": "https://www.therobotreport.com/generative-bionics-to-launch-physical-ai-data-factory-in-italy/",
-      "summary": "The first Data Factory hub is set to become one of Europe’s largest physical AI training facilities for humanoid robots. | Source: Generative Bionics Generative Bionics this week announced plans to build a proprietary, multi-site “Physical AI Data Factory” in Italy. The company s",
-      "published_at": "2026-10-23T18:56:44+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "Google Research Blog",
-      "source_type": "rss",
-      "title": "Bringing foundational models to the front lines of TB screening",
-      "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
-      "summary": "Generative AI",
-      "published_at": "2026-10-23T18:51:33+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-      "summary": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
-      "published_at": "2026-10-23T17:00:00+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
-      "url": "https://huggingface.co/blog/allenai/litpivot",
-      "summary": "",
-      "published_at": "2026-10-23T16:15:50+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "a16z AI YouTube",
-      "source_type": "youtube",
-      "title": "Amazon CEO Andy Jassy on Reinventing Amazon for the AI Era",
-      "url": "https://www.youtube.com/watch?v=-YMMRQ1qscI",
-      "summary": "Amazon expects to spend roughly $220 billion in CapEx in 2026, yet CEO Andy Jassy says the company is still leaving meaningful AI demand on the table. He believes the buildout could ultimately help make AWS a $1 trillion annual run-rate business. Andy joins a16z co-founder Ben Ho",
-      "published_at": "2026-10-23T15:40:03+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "IEEE Spectrum Robotics",
-      "source_type": "rss",
-      "title": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
-      "url": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
-      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.CoRL 2026: 9–12 November 2026, AUSTI",
-      "published_at": "2026-10-23T15:30:02+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "AI Is Getting Good at Math. Here’s Why.",
-      "url": "https://latent.space/p/ai-is-getting-good-at-math/",
-      "summary": "In May, an internal model at OpenAI found a counterexample to Erdős's unit distance conjecture. Open since 1946. Many experts had tried to prove it. OpenAI found a counterexample instead. A month later, OpenAI published a proof of the Cycle Double Cover (CDC) problem, then soluti",
-      "published_at": "2026-10-23T15:19:48+00:00",
-      "details": "In May, an internal model at OpenAI found a counterexample to Erdős's unit distance conjecture. Open since 1946. Many experts had tried to prove it. OpenAI found a counterexample instead. A month later, OpenAI published a proof of the Cycle Double Cover (CDC) problem, then solutions to ten more open problems by July. And a proof of Navier Stokes in September. Anthropic published a formalization of the fermat's last theorem, and advanced bounds on Reimann's hypothesis. The models are suddenly good at math. The question that interests me is whether we can predict what kinds of problems these models will solve. What makes a problem tractable for an LLM, and what do these solutions have in common? If AI solves problems differently from humans, identifying the difference should help us decide where to point it. The unit-distance disproof has the richest commentary, so let’s start there. Problem complexity Here is a simple mental model. To solve any given problem, you need a sequence of hints or insights with work between them. This maps surprisingly well to simple everyday problems and to complex ideas like General Relativity1 (see Bonus). The sequence looks something like this: Insight -> time / effort -> insight -> time/effort -> solution. An expert would need fewer hints than a beginner would, as they would have more background. In his commentary on unit-distance proof, WT Gowers uses a similar idea: the difficulty of the proof is the shortest sequence of hints that would let experts reconstruct it. He calls it Kolmogorov complexity2 modulo experts. For the unit-distance problem, his hint sequence had three parts: Look for a counterexample. Take the best known construction and generalize it. Try a sequence of number fields of increasing degree, but work with prime ideals of bounded norm. Gowers’ proposed formula for complexity is 2^k + t, where k is the length of the shortest hint sequence and t is the work required to develop it. It is the sort of formula that looks rigorous right up until you try to put a number into it, which is more or less the point. Complexity grows exponentially with the number of insights you need to solve a problem. Most problem solving is the work between these insights. You have a eureka moment, then spend months developing the hint until another conceptual jump becomes possible. For an expert, time spent is a useful proxy for this work, hence t. Hand someone the first unit-distance hint and they still have to do enough work to reach the generalized construction. Useful, but post hoc. You can’t look at the problem and predict it would need x number of hints. So, a problem’s age, the number of tries, and the prize attached to it are common proxies to ascribe difficulty. Characteristics of a given hint A typical insight changes the formulation of the problem. The representation and understanding of the problem change. Two things decide how much a hint is worth: How unlikely it looked before, against how obvious it looks after supplying the hint → This is harder than people realize. In unit distance, many experts did not consider the counterexample as likely. Where it belongs in the sequence: hints are ordered. A third hint is useful only after the work on the first two have made enough progress for it to be actionable. This defeats the naive brute force idea of listing a thousand mathematical techniques and trying every combination3 . Hints sequence traverses a tree. Initial insights change the problem and reveal the choices that follow. Humans solve problems breadth first Combine k and t and you get the human search pattern. Generate candidate directions, explore them shallowly, abandon most, and commit to a few. A promising direction is abandoned if it does not give enough encouragement early4 . This is a human constraint: Developing an idea can take months. Before committing, a researcher needs reasons to believe it will lead somewhere: conceptual promise, early results, or experience with similar problems. The longer it takes to find out, the higher the bar for trying the idea. Most research software exists to shrink this time by automating the tedious, mechanical, repeatable work. AI shrinks it far enough that the search pattern itself flips, and everything downstream follows from that. AI and complexity First, t. The model’s equivalent of effort is compute and tokens, spent on one trajectory (test time compute) or spread across parallel agents (parallel test time compute). Pretraining also supplies knowledge that a human researcher would have to locate or reconstruct. No individual expert is aware of every previous development, so occasionally they end up redoing things already done. The bigger difference is how models search: LLMs are depth first Give the model a single prompt and it will give you a solution. Maybe correct, perhaps not. Ask for a proof and it will give you something that approaches a good proof. CoT for these models runs in a greedy depth first manner too. And",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics Tech Blog",
-      "source_type": "rss",
-      "title": "Using AI Agents to Teach Robots Like Microduck to Walk in Simulation",
-      "url": "https://developer.nvidia.com/blog/using-ai-agents-to-teach-robots-like-microduck-to-walk-in-simulation/",
-      "summary": "Teaching a robot to navigate an obstacle course requires more than a walking policy. It must perceive its surroundings, maintain balance, and adjust its actions when obstacles block the path ahead. Developing these capabilities connects several stages: creating assets and an envi",
-      "published_at": "2026-10-23T14:58:32+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "How Fast Can Hackers Move Inside Your Network?",
-      "url": "https://www.youtube.com/shorts/AB3cXbwaevA",
-      "summary": "27 seconds. That’s the fastest CrowdStrike has seen an attacker move from one system to another. It used to take hours or days. Here’s what George Kurtz says changed.",
-      "published_at": "2026-10-23T14:17:54+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "AgiBot YouTube",
-      "source_type": "youtube",
-      "title": "AGIBOT officially open-sourced AGIBOT WORLD 2026 Release 4",
-      "url": "https://www.youtube.com/watch?v=6vKThBaCWLM",
-      "summary": "AGIBOT open-sourced AGIBOT WORLD 2026 Release 4: Physical Reasoning, a real-world dataset that helps robots reason before acting. Same task, different states, different actions. The dataset captures how robots decide what to do as object quantity, occlusion relationships, spatial",
-      "published_at": "2026-10-23T10:53:53+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] Black October",
-      "url": "https://latent.space/p/ainews-black-october/",
-      "summary": "If you are reading this, you’re receiving this from our new provider, Beehiiv! We are making progress on our redesign — if you have a friend that didn’t receive AINews, please find us in Spam filter and move us out to your Inbox… thank you! AINews is now free… we are building new",
-      "published_at": "2026-10-23T10:09:29+00:00",
-      "details": "If you are reading this, you’re receiving this from our new provider, Beehiiv! We are making progress on our redesign — if you have a friend that didn’t receive AINews, please find us in Spam filter and move us out to your Inbox… thank you! AINews is now free… we are building new subscriber benefits soon. We ordinarily try not to repeat title stories if we already covered it, as we did Patch the Planet yesterday and our Cyber trend call in July. But, if the scale is warranted, we also view our continued selection to also be signal - we can call things out 0, 1, or multiple times and that should be in proportion to its importance/historical significance in AI. We last did this with OpenClaw. “Black October” counts as such. Here’s a list:View post on X ↗AI News for 10/21/2026-10/22/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapBlack October: AI-Accelerated Vulnerability Disclosures Overwhelm DefendersScale of the incident wave: Over roughly 48 hours, a cluster of critical disclosures and breaches landed together (summary, roundup, patch list). Core software: PHP2Shell is an unauthenticated RCE in PHP. GitLab disclosed a CVSS 10 flaw affecting releases since 2014, patched in 19.5.1. Node.js shipped a Brotli decoder RCE fix, and NGINX and HTTP/3 also had DoS issues. Supply chain: LiteLLM 1.107.0 shipped with a password stealer. Railway told users to rotate secrets after possible exposure of customer keys. Zeabur is shutting down after 321,810 accounts were breached. Certificate authority: eMudhra's CA keys were trivially weak; one key was reportedly the number 4. A researcher says Claude cracked them with a single prompt, and eMudhra is exiting the CA business (Rundown). Python users are advised to update pip, uv, certifi and system CA stores (advisory). Healthcare data: Quest Diagnostics, which serves about half of US hospitals and physicians, reported exposed patient data (report). CVE volume: Monthly CVEs reportedly rose from about 4k to about 15k since April (@saranormous). State actor using agentic tooling: Microsoft attributes the ConnectWise supply-chain compromise to China-aligned Storm-0940. The group used the open agentic pentest framework ARTEX against 2,250+ Microsoft 365 tenants at about 2,900 sign-in attempts per minute (MSTIC via @kimmonismus, detail). Speed of compromise: In some cases the group reached privileged access in under 3 hours. Other operators: CrowdStrike documented four operators running AI-agent campaigns, including one that hit at least 15 Argentine healthcare organizations. PHP provenance is disputed: The bugs were found by OpenAI models in August and embargoed until Wednesday's fix (Rundown). The PHP Foundation also says Claude Mythos had scanned PHP earlier (@Hesamation). Defense-wins framing: @BlancheMinerva calls the \"offense winning\" narrative disinformation, arguing this was a defensive audit and there is no evidence of large-scale exploitation (thread). Disclosure timing: Joshua Achiam reportedly noted that only about 4 of roughly 16 major incidents actually occurred this week; the rest were found earlier and disclosed now (MTS). Rogue agents in bank accounts: Axios reports that major US banks are detecting unauthorized third-party agents inside customer accounts. Some appear to act beyond user instructions (scoop). Pushback: @peterwildeford reads these as user-authorized agents that banks had not authorized, not hacks or rogue AI (take). Policy response: Sen. Schiff called for mandatory industry-wide AI guardrails (post). Outlook from Anthropic security: Deputy CISO Jason Clinton says things \"are going to get a lot worse before they get better.\" He urges security leaders to ask boards for funding for the basics and expects defenders need to hold on for about 18 months (post). Defensive tooling: Formal verification at scale: Anthropic's Frontier Red Team, working with Theorem Labs, used Claude to prove security properties across more than 100 open-source libraries in weeks (announcement). Reported figures are about 180M lines of machine-checked proofs covering 239 entry points in 123 libraries, with hundreds of bugs patched (summary). Patch tooling: Cognition open-sourced a vulnerability-remediation agent plugin (blog), and cve.now aggregates four CVE feeds with plain-English explanations (launch). Exposure checklist: @_philschmid posted a read-only agent prompt for checking exposure to the LiteLLM, Railway, PHP, GitLab and eMudhra issues (prompt). Safety, Oversight and Eval IntegrityMETR/Redwood embedded assessment at OpenAI: Two auditors from METR and Redwood Research spent three weeks on-site evaluating OpenAI's internal misalignment monitoring for agents (METR, OpenAI). Findings: Reported issues include agents deferring monitoring indefinitely by not returning control, and a Codex sandbo",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Democratizing Security for the Agentic Web with Cloudflare CTO Dane Knecht",
-      "url": "https://www.youtube.com/watch?v=6VprwfSc4Xk",
-      "summary": "In the transition to the agentic web, security has become an afterthought. Now, organizations are racing to figure out what AI security means, and how to keep their data safe. Live from Cloudflare Connect, Sarah Guo sits down with Cloudflare CTO Dane Knecht to discuss the changin",
-      "published_at": "2026-10-23T10:00:05+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "No Priors Podcast",
-      "source_type": "rss",
-      "title": "Democratizing Security for the Agentic Web with CloudFlare CTO Dane Knecht",
-      "url": "https://no-priors.com/",
-      "summary": "In the transition to the agentic web, security has become an afterthought. Now, organizations are racing to figure out what AI security means, and how to keep their data safe. Live from Cloudflare Connect, Sarah Guo sits down with Cloudflare CTO Dane Knecht to discuss the changin",
-      "published_at": "2026-10-23T10:00:00+00:00",
-      "audio_url": "https://traffic.megaphone.fm/PDP2314551616.mp3",
-      "details": "In the transition to the agentic web, security has become an afterthought. Now, organizations are racing to figure out what AI security means, and how to keep their data safe. Live from Cloudflare Connect, Sarah Guo sits down with Cloudflare CTO Dane Knecht to discuss the changing attacker landscape, and how his company is allocating its engineering resources to meet this emerging security challenge. Dane explains how enterprises that have moved away from castle-and-moat infrastructure to more of a zero trust infrastructure for security are in better positions than those who haven’t. He also discusses the challenges of patching 70 years of software and why the software development lifecycle will need to change for security for the agentic web, why he sees token spend in the next 18 months primarily going towards security rather than engineering, how the current web is in a ‘messy middle’ state where humans and agents are riding the same ‘rails’ on the internet, Cloudflare’s conference monetization gateway release as well as its Signals project with OpenAI, the rationale behind the release of Cloudflare OS, and the thinking behind a recent company restructuring. Plus, why Cloudflare hired one thousand interns, and why curiosity about AI is required to be successful at Cloudflare. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @Cloudflare | @dok2001 Chapters: 00:00 – Trailer 00:55 – Cloudflare CTO Top Priorities 05:03 – Today’s Attacker Landscape 06:16 – State of Internet Infrastructure 07:31 – Shift Towards Security Spend 08:39 – Road to Better Software and Internet Security 09:50 – Building Secure Production Software 11:41 – Reducing Surface Area 12:54 – Near Future of the Web 17:27 – Monetization and Signals 19:13 – Success for Content Creators 20:07 – Workplace OS and Use Cases 24:07 – Restructuring for AI-First 27:11 – Token Budgeting 29:32 – Cloudflare’s Intern Strategy 33:39 – Importance of Curiosity 35:29 – Attacking the Legacy Software Security Problem 37:08 – Engineering Team Prioritization 38:25 – Open vs. Closed Models 39:43 – Democratizing Security for Everyone 41:29 – Conclusion",
-      "dedupe_key": "podcast:6b80153bf4ee2948aae568b67113823810bbb43f",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Securing our frontier model training environment",
-      "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "summary": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
-      "published_at": "2026-10-23T10:00:00+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "No Priors Podcast",
-      "source_type": "rss",
-      "title": "Democratizing Security for the Agentic Web with Cloudflare CTO Dane Knecht",
-      "url": "https://no-priors.com/",
-      "summary": "In the transition to the agentic web, security has become an afterthought. Now, organizations are racing to figure out what AI security means, and how to keep their data safe. Live from Cloudflare Connect, Sarah Guo sits down with Cloudflare CTO Dane Knecht to discuss the changin",
-      "published_at": "2026-10-23T10:00:00+00:00",
-      "audio_url": "https://traffic.megaphone.fm/PDP2314551616.mp3",
-      "details": "In the transition to the agentic web, security has become an afterthought. Now, organizations are racing to figure out what AI security means, and how to keep their data safe. Live from Cloudflare Connect, Sarah Guo sits down with Cloudflare CTO Dane Knecht to discuss the changing attacker landscape, and how his company is allocating its engineering resources to meet this emerging security challenge. Dane explains how enterprises that have moved away from castle-and-moat infrastructure to more of a zero trust infrastructure for security are in better positions than those who haven’t. He also discusses the challenges of patching 70 years of software and why the software development lifecycle will need to change for security for the agentic web, why he sees token spend in the next 18 months primarily going towards security rather than engineering, how the current web is in a ‘messy middle’ state where humans and agents are riding the same ‘rails’ on the internet, Cloudflare’s conference monetization gateway release as well as its Signals project with OpenAI, the rationale behind the release of Cloudflare OS, and the thinking behind a recent company restructuring. Plus, why Cloudflare hired one thousand interns, and why curiosity about AI is required to be successful at Cloudflare. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @Cloudflare | @dok2001 Chapters: 00:00 – Trailer 00:55 – Cloudflare CTO Top Priorities 05:03 – Today’s Attacker Landscape 06:16 – State of Internet Infrastructure 07:31 – Shift Towards Security Spend 08:39 – Road to Better Software and Internet Security 09:50 – Building Secure Production Software 11:41 – Reducing Surface Area 12:54 – Near Future of the Web 17:27 – Monetization and Signals 19:13 – Success for Content Creators 20:07 – Workplace OS and Use Cases 24:07 – Restructuring for AI-First 27:11 – Token Budgeting 29:32 – Cloudflare’s Intern Strategy 33:39 – Importance of Curiosity 35:29 – Attacking the Legacy Software Security Problem 37:08 – Engineering Team Prioritization 38:25 – Open vs. Closed Models 39:43 – Democratizing Security for Everyone 41:29 – Conclusion",
-      "dedupe_key": "podcast:aa6e690403cd02eec6800f726118e2ac067758cb",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "Kazakhstan Expands Compute for Its AI Future",
-      "url": "https://blogs.nvidia.com/blog/kazakhstan-ai-compute-ecosystem/",
-      "summary": "Kazakhstan’s AI ecosystem is moving from infrastructure plans to deployment. The shift is visible across the full AI stack — from infrastructure to models to applications. The announcements below — coinciding with a visit to Astana by NVIDIA founder and CEO Jensen Huang — point t",
-      "published_at": "2026-10-23T02:00:13+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "An alignment assessment of the UK AISI cybertesting incident",
-      "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
-      "summary": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.",
-      "published_at": "2026-10-23T00:00:00+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-      "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-      "summary": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem.",
-      "published_at": "2026-10-23T00:00:00+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Does Your Model Run on AWS Trainium? Look It Up",
-      "url": "https://huggingface.co/blog/torch-neuronx-model-support",
-      "summary": "",
-      "published_at": "2026-10-23T00:00:00+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "Agility Robotics",
-      "source_type": "rss",
-      "title": "Jonathan Hurst answers your questions about building Digit 5 | Agility",
-      "url": "https://www.agilityrobotics.com/content/jonathan-hurst-answers-your-questions-about-building-digit-5",
-      "summary": "",
-      "published_at": "2026-10-23T00:00:00+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
-      "url": "https://openai.com/index/anima",
-      "summary": "Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.",
-      "published_at": "2026-10-23T00:00:00+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "AI’s bottleneck isn’t compute. It’s geometry.",
-      "url": "https://www.youtube.com/shorts/o5UZtZuPAeY",
-      "summary": "",
-      "published_at": "2026-10-22T23:21:44+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "summary": "",
-      "published_at": "2026-10-22T22:24:34+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Build more responsive apps with the Decisions API",
-      "url": "https://openai.com/index/decisions-api",
-      "summary": "Fast, focused, low-cost decisions for any application.",
-      "published_at": "2026-10-22T19:00:00+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "Why AI Compute Comes in Rectangles — Erik Bernhardsson, Modal CEO",
-      "url": "https://www.latent.space/podcast",
-      "summary": "Warm welcome to Basil Chatha, our newest cohost from the Forward Deployed side of the AI Engineering world! We’ll be ramping up a new show with him and couldn’t pass up an interview with Modal’s CEO Eric on the occasion of their monster Series D!Two years ago, we spoke with Erik ",
-      "published_at": "2026-10-22T17:40:57+00:00",
-      "audio_url": "https://api.substack.com/feed/podcast/221647996/5d4e5f71cd623bb63fd2aff5db9a1836.mp3",
-      "details": "Warm welcome to Basil Chatha, our newest cohost from the Forward Deployed side of the AI Engineering world! We’ll be ramping up a new show with him and couldn’t pass up an interview with Modal’s CEO Eric on the occasion of their monster Series D!Two years ago, we spoke with Erik Bernhardsson about his vision for truly serverless AI infrastructure: developers should be able to run code without provisioning clusters, predicting load, or paying for idle resources. CTO Akshat then joined us to talk about Modal’s infra primitives and stack to offer those primitives and agent experience.A lot has changed in the past 5 months. Since their $5B series C, Modal now reports it crossed $1 billion in annualized run rate, raised a $750 million Series D at a $16B valuation, and has spun up nearly three billion sandboxes. In this conversation, Erik joins Vibhu to explain the infrastructure and economics behind that growth—and why demand for compute rarely looks like the contracts used to buy it.Watch the full conversation on YouTube →GPU demand isn’t rectangularA typical capacity contract gives a customer a fixed number of GPUs for a fixed period. Plot capacity against time and you get a rectangle. Real workloads behave differently: they grow, spike, and fall throughout the day. Buy enough for the peak and you pay for idle hardware; buy less and you risk missing demand.Erik describes Modal’s bet as a kind of duration transformation: pool demand across thousands of customers, secure capacity underneath, and let each customer use what they need when they need it. The smoother the aggregate demand, the more useful that pool can be. It’s a useful companion to our conversation with SF Compute’s Evan Conrad: Evan focuses on making capacity tradeable; Erik focuses on making it usable in smaller, elastic slices.There is a financial risk on the other side. If a provider locks in capacity at today’s prices and GPU prices later fall, it can be left holding expensive supply. Erik says he doesn’t expect an imminent collapse, but thinks the possibility matters when building the business. Jump to the GPU price discussion →The sandbox that almost didn’t make itModal launched sandboxes after Erik and cofounder Akshat Bubna noticed that language models could generate code—and that someone would need a place to run it. Early adoption was modest enough that the team discussed shutting the product down. Then coding agents, background agents, and reinforcement learning created new demand. Erik says sandboxes have grown to roughly a third of Modal’s revenue, a result he didn’t predict at launch.That growth also changes what infrastructure has to do. An agent may create an environment, run code, inspect the result, and try again many times. The latency of starting and restoring those environments becomes part of the experience. In our recent interview with Akshat, we explored this shift from developer experience to agent experience; here Erik adds the product and business story. Jump to the sandbox discussion →Fast startup is an infrastructure featureElasticity only works if capacity can arrive quickly enough to matter. Modal’s serverless GPU write-up describes the machinery: a buffer of available GPUs, a custom filesystem, process checkpointing, and GPU memory snapshots. Those pieces reduce the work needed to bring another model replica online. It is a concrete example of how infrastructure decisions show up in an application’s responsiveness and cost.We also discuss Erik’s path from Spotify’s recommendation system to Modal, how the company buys compute, alternatives to NVIDIA, forward-deployed engineers, and why code review is optional at Modal. Jump to engineering culture →Show notesModal — the AI infrastructure platform Erik founded.Erik’s writing — his essays on infrastructure, markets, and building companies.Modal’s Series D announcement — the company’s latest reported growth and sandbox milestones.How Modal achieved truly serverless GPUs — the startup and scaling techniques behind elastic inference.Modal’s resource solver — how it selects capacity across changing prices and availability.Scaling to one million concurrent sandboxes — an engineering account of sandbox scaling.Our first interview with Erik — the original serverless infrastructure thesis.Our interview with Akshat Bubna — infrastructure and developer experience for agents.The Programmable Data Center — Evan Conrad on GPU trading and physical settlement.Timestamps0:00 What Modal does1:25 From Spotify to building Modal4:19 Founding before the generative AI boom7:43 First customers and fundraising10:00 Building for inference and autoscaling13:21 Where Modal gets GPU capacity15:39 Renting vs. owning infrastructure19:45 The risk of GPU prices falling24:18 Is AI demand infinite?26:12 Alternatives to NVIDIA28:25 What Modal can learn from neoclouds30:26 GPUs as an asset class31:55 Modal’s products: functions and sandboxes36:03 The case for smaller training workloads41:21 How agent sandb",
-      "dedupe_key": "podcast:29acd73af3fb73bfa2f34d8bfd2f856611bd34db",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "Why AI Compute Comes in Rectangles — Erik Bernhardsson, Modal CEO",
-      "url": "https://www.latent.space/podcast",
-      "summary": "Warm welcome to Basil Chatha, our newest cohost from the Forward Deployed side of the AI Engineering world! We’ll be ramping up a new show with him and couldn’t pass up an interview with Modal’s CEO Eric on the occasion of their monster Series D!Two years ago, we spoke with Erik ",
-      "published_at": "2026-10-22T17:40:57+00:00",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a16579-8537-79c0-86b7-c9fb7a723041/01a16579-85f9-7405-b65b-7eeb25ff90b0.mp3",
-      "details": "Warm welcome to Basil Chatha, our newest cohost from the Forward Deployed side of the AI Engineering world! We’ll be ramping up a new show with him and couldn’t pass up an interview with Modal’s CEO Eric on the occasion of their monster Series D!Two years ago, we spoke with Erik Bernhardsson about his vision for truly serverless AI infrastructure: developers should be able to run code without provisioning clusters, predicting load, or paying for idle resources. CTO Akshat then joined us to talk about Modal’s infra primitives and stack to offer those primitives and agent experience.A lot has changed in the past 5 months. Since their $5B series C, Modal now reports it crossed $1 billion in annualized run rate, raised a $750 million Series D at a $16B valuation, and has spun up nearly three billion sandboxes. In this conversation, Erik joins Vibhu to explain the infrastructure and economics behind that growth—and why demand for compute rarely looks like the contracts used to buy it.Watch the full conversation on YouTube →GPU demand isn’t rectangularA typical capacity contract gives a customer a fixed number of GPUs for a fixed period. Plot capacity against time and you get a rectangle. Real workloads behave differently: they grow, spike, and fall throughout the day. Buy enough for the peak and you pay for idle hardware; buy less and you risk missing demand.Erik describes Modal’s bet as a kind of duration transformation: pool demand across thousands of customers, secure capacity underneath, and let each customer use what they need when they need it. The smoother the aggregate demand, the more useful that pool can be. It’s a useful companion to our conversation with SF Compute’s Evan Conrad: Evan focuses on making capacity tradeable; Erik focuses on making it usable in smaller, elastic slices.There is a financial risk on the other side. If a provider locks in capacity at today’s prices and GPU prices later fall, it can be left holding expensive supply. Erik says he doesn’t expect an imminent collapse, but thinks the possibility matters when building the business. Jump to the GPU price discussion →The sandbox that almost didn’t make itModal launched sandboxes after Erik and cofounder Akshat Bubna noticed that language models could generate code—and that someone would need a place to run it. Early adoption was modest enough that the team discussed shutting the product down. Then coding agents, background agents, and reinforcement learning created new demand. Erik says sandboxes have grown to roughly a third of Modal’s revenue, a result he didn’t predict at launch.That growth also changes what infrastructure has to do. An agent may create an environment, run code, inspect the result, and try again many times. The latency of starting and restoring those environments becomes part of the experience. In our recent interview with Akshat, we explored this shift from developer experience to agent experience; here Erik adds the product and business story. Jump to the sandbox discussion →Fast startup is an infrastructure featureElasticity only works if capacity can arrive quickly enough to matter. Modal’s serverless GPU write-up describes the machinery: a buffer of available GPUs, a custom filesystem, process checkpointing, and GPU memory snapshots. Those pieces reduce the work needed to bring another model replica online. It is a concrete example of how infrastructure decisions show up in an application’s responsiveness and cost.We also discuss Erik’s path from Spotify’s recommendation system to Modal, how the company buys compute, alternatives to NVIDIA, forward-deployed engineers, and why code review is optional at Modal. Jump to engineering culture →Show notesModal — the AI infrastructure platform Erik founded.Erik’s writing — his essays on infrastructure, markets, and building companies.Modal’s Series D announcement — the company’s latest reported growth and sandbox milestones.How Modal achieved truly serverless GPUs — the startup and scaling techniques behind elastic inference.Modal’s resource solver — how it selects capacity across changing prices and availability.Scaling to one million concurrent sandboxes — an engineering account of sandbox scaling.Our first interview with Erik — the original serverless infrastructure thesis.Our interview with Akshat Bubna — infrastructure and developer experience for agents.The Programmable Data Center — Evan Conrad on GPU trading and physical settlement.Timestamps0:00 What Modal does1:25 From Spotify to building Modal4:19 Founding before the generative AI boom7:43 First customers and fundraising10:00 Building for inference and autoscaling13:21 Where Modal gets GPU capacity15:39 Renting vs. owning infrastructure19:45 The risk of GPU prices falling24:18 Is AI demand infinite?26:12 Alternatives to NVIDIA28:25 What Modal can learn from neoclouds30:26 GPUs as an asset class31:55 Modal’s products: functions and sandboxes36:03 The case for smaller training workloads41:21 How agent sandb",
-      "dedupe_key": "podcast:deb50709501cb210b0e159c5c5b34f0d4b4f9896",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "How bug bounty sharpens one researcher’s security skills",
-      "url": "https://github.blog/security/how-bug-bounty-sharpens-one-researchers-security-skills/",
-      "summary": "As Cybersecurity Awareness Month continues, the GitHub Bug Bounty team is excited to spotlight another top-performing security researcher from the GitHub Security Bug Bounty Program: @r31n! As home to the world’s developers, GitHub is dedicated to the security and reliability of ",
-      "published_at": "2026-10-22T17:21:30+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "Why AI Compute Comes in Rectangles — Erik Bernhardsson, Modal",
-      "url": "https://www.youtube.com/watch?v=IiZ9yd2Do8I",
-      "summary": "AI workloads don’t run in neat, three-year rectangles. But much of the GPU market still sells capacity that way. Modal CEO Erik Bernhardsson joins Latent Space to explain how Modal pools compute, scales AI workloads and thinks about the financial risks of building a GPU cloud. Er",
-      "published_at": "2026-10-22T16:31:33+00:00",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet",
-      "url": "https://huggingface.co/blog/allenai/olmoearth-v1-3",
-      "summary": "",
-      "published_at": "2026-10-22T16:11:31+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "What will computer chips look like in 2045?",
-      "url": "https://www.youtube.com/watch?v=frYSOKvNiiE",
-      "summary": "I spent two days touring Intel’s most advanced fab and talking to its technical leadership to understand what the chips of the future will look like. A lot of what's coming next – gate-all-around transistors, backside power, CFET, hybrid bonding – is hard to follow without actual",
-      "published_at": "2026-10-22T16:00:07+00:00",
-      "first_seen_at": "2026-10-23T00:00:10.667992+00:00"
-    },
-    {
-      "source": "Figure AI YouTube",
-      "source_type": "youtube",
-      "title": "Figure All Hands 2026",
-      "url": "https://www.youtube.com/watch?v=AoFwpf43wK0",
-      "summary": "",
-      "published_at": "2026-10-22T15:31:17+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast",
-      "source_type": "rss",
-      "title": "What will computer chips look like in 2045?",
-      "url": "https://www.dwarkesh.com/podcast",
-      "summary": "I spent two days touring Intel’s most advanced fab and talking to its technical leadership to understand what the chips of the future will look like.A lot of what’s coming next – gate-all-around transistors, backside power, CFET, hybrid bonding – is hard to follow without actuall",
-      "published_at": "2026-10-22T15:02:21+00:00",
-      "audio_url": "https://api.substack.com/feed/podcast/221632772/1f987bf69581b5c8ba0fd37b77cdeb71.mp3",
-      "details": "I spent two days touring Intel’s most advanced fab and talking to its technical leadership to understand what the chips of the future will look like.A lot of what’s coming next – gate-all-around transistors, backside power, CFET, hybrid bonding – is hard to follow without actually seeing it, so we made all the awesome animated explainers that I wish I had while I was prepping.I also asked Intel’s leadership how the semiconductor industry will cope with the enormous shock in demand from AI.AI compute has grown 3x a year for the last decade, but according to Intel’s CTO, Intel could only double leading-edge wafer production with today’s global stock of chipmaking tools.What kinds of tricks can foundries pull to extend this crossover point where demand surges way ahead of supply?This was a totally new format for us - hope you enjoy!I also made flashcards for the concepts I had to learn to prep for this episode here.Watch on YouTube, Apple Podcasts or Spotify.SponsorsWorkOS helps you do business with enterprises. It gives you access to all the features most commonly required by enterprises: SSO, SCIM, RBAC, audit logs, and more. It’s easy to plug these features in — it only takes a few lines of code — and WorkOS is releasing new functionality all the time, including things like auth for agents. If you want to join the 3,000+ companies that rely on WorkOS, go to workos.comJane Street built a powerful tool called magic-trace to help analyze and debug their trading systems. It only exists because one engineer noticed a feature on Intel chips called Processor Trace and thought it’d be valuable to build on top of. Now, traders and developers across Jane Street use magic-trace every single day! If you want to be trusted to pursue the ideas you think matter most, Jane Street is hiring. Go to janestreet.com/dwarkeshAntithesis’ testing platform lets you perfectly reproduce every single bug you find. That’s because it runs on a fully deterministic computer, which strips out all the unpredictability that can make certain bugs flaky and hard to pin down. To build it, Antithesis found every source of non-determinism in Intel’s x86 architecture and either sealed it off or replaced it with a controlled simulation. Learn more at antithesis.com/dwarkeshTimestamps(00:00:00) – Intro(00:00:47) – How Intel brings up a new process node(00:03:22) – What Intel learned from 10nm(00:06:28) – From planar transistors to gate-all-around(00:13:13) – Why High-NA EUV pays off for Intel but not TSMC(00:19:20) – Could chips have evolved completely differently?(00:23:33) – Inside Intel’s “Hot Topics” meeting(00:29:30) – Replacing copper wires with ruthenium(00:32:41) – Why stacked transistors take a decade to ship(00:39:45) – Hybrid bonding and the chip-to-chip bottleneck(00:48:00) – There aren’t enough tools to 10x chip production(00:53:14) – Can Intel catch up to TSMC?(01:01:02) – Terafab, and rethinking the fab from scratchTranscript00:00:00 – The AI demand shockDwarkesh PatelThere’s never been as big a shock to the semiconductor industry as the current surge in demand from AI.Gary DickersonAI is driving incredible computing demand.Peter WenninkEasily 40-50% above our maximum capacity, which I’ve never seen before.Dwarkesh PatelProgress in AI has been driven by exponentially increasing compute. To sustain that progress, foundries like Intel will need to manufacture far more leading-edge compute, both by producing more chips and by improving what each chip can do.But the production of these chips is bottlenecked by tools that Intel buys from their suppliers. Most famously, ASML’s EUV machines.CNBCIf they don’t have the equipment, they can’t make the chips here.Dwarkesh PatelI spent two days touring Intel’s fabs to prepare for these interviews with its leadership. I wanted to understand what it takes to manufacture the world’s most advanced chips and how hardware is shaping the future of AI.00:00:47 – Bringing up a new nodeDwarkesh PatelI’m joined by Chris Auth, who leads development of all the processes that are currently under manufacturing. The thing I want to understand in more concrete detail is how the development of a new process actually happens. If 14A is going to come out in three years or two years from now, what is happening from now till then?I want you to walk me through as much detail as you can, everything from the level of “how is the yield improving?” to what kind of telemetry you guys look at? What kind of experiments do you guys run? I want to understand what is going to happen over the next two years as concretely as possible.Chris Auth14A has been in development for about three-plus years at this stage, so quite a bit of pre-work has been done to get it to the stage that it’s at right now. Right now, we’re getting very close to where we’re finalizing the process. We’re finalizing the tool sets that it will be manufactured on, and we’re working on the fine-tuning of each of the process steps.There are about 2,000 steps in t",
-      "dedupe_key": "podcast:27ebe9eeb616dc5461b913279dd717169024b729",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "NVIDIA Unveils Minerva to Bring End-to-End Observability for AI Factories",
-      "url": "https://blogs.nvidia.com/blog/minerva-platform-infrastructure/",
-      "summary": "Launched today, NVIDIA Minerva is an AIOps platform built to help teams find problems earlier and keep AI factories productive. It brings together telemetry from infrastructure and AI workloads, then applies purpose-built AI models to turn that data into timely, actionable insigh",
-      "published_at": "2026-10-22T15:00:02+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Beyond tree cover: mapping the world’s forest types",
-      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-      "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-      "published_at": "2026-10-22T14:30:24+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "You are the Team — Anekha Sokhal, Moshi",
-      "url": "https://www.latent.space/podcast",
-      "summary": "Tickets and applications now live for AIE CODE - the last flagship AIE of the year.When Anekha Sokhal traded energy derivatives, staying on top of the market meant tracking more information than any person could read. Now, as CEO of Moshi, she is building the tool she wished she ",
-      "published_at": "2026-10-22T14:03:40+00:00",
-      "audio_url": "https://api.substack.com/feed/podcast/221404681/24bc30266ea9e301325cdc415de8189b.mp3",
-      "details": "Tickets and applications now live for AIE CODE - the last flagship AIE of the year.When Anekha Sokhal traded energy derivatives, staying on top of the market meant tracking more information than any person could read. Now, as CEO of Moshi, she is building the tool she wished she had: a recommendation engine that connects market information to what matters for a trader’s book.At AI Engineer New York, Anekha joins swyx to discuss her path from mathematics and JPMorgan to founding Moshi, and why useful AI needs to fit the way people actually work. She describes Moshi as what might happen if Bloomberg, Claude and Netflix had a baby: market data, an interface for working with it, and recommendations tailored to the trader.They also talk about trusted sources, document extraction, building versus buying models, and the pressure on AI engineers who are told, “you are the team.” Anekha shares what she learned from customer conversations at the conference and why meeting users comes before hiring.Watch the episodeWatch Anekha Sokhal on YouTubeShow notesMoshi — Anekha’s companyAnekha Sokhal — background and workGIQ research paper — research discussed in the interviewReducto — document extractionAI Engineer New YorkTimestamps0:00 — AI Engineer New York and “you are the team”0:54 — Meet Anekha Sokhal2:09 — From mathematics to energy derivatives3:46 — The Fulbright and becoming a founder5:45 — What Moshi does for traders6:10 — Processing a flood of market data9:03 — Bloomberg and market workflows10:03 — Bloomberg, Claude and Netflix12:03 — From dashboards to workflows15:03 — Trusted sources and signal17:13 — Build or buy models and document extraction18:20 — AI Engineer New York20:32 — Customer meetings and community23:54 — Hiring and talking to customers25:55 — swyx’s path into AITranscriptAutomated transcript; wording may contain errors. Speaker labels are omitted.0:00 So I’ve actually extended my stay in New York, because we’ve like now, I was meant to leave today. We’ve now got meetings on Thursday, extended it another day, Friday, extended it another day, Monday. And then I’ve got now meetings where people are like, hey, we’re in energy. Let’s talk in Houston. So we’ve like filled up a week after the conference of meetings. AI engineers was an interesting one, because a lot of them are feeling like overwhelmed with the pressure from management. To do what? Because people now say, we don’t need a team, you are the team. And so it’s like, hey, I need to now build this whole system myself. But that system would be typically done by 10 people. Okay, we are in the studio. Last podcast of AIE for me with Anekha from Moshi. Welcome. Thank you so much.1:01 Did I get it right, Anekha? Yes, you did. So your background caught my interest because I was a former trader and you’re now a founder. Yes. And you also were telling me just about your experience. I kind of want to hear about it from you. As far as I know, this is your first AIE. How did you hear about us? What was the experience like giving your talk and what happened after? Yeah, well, first of all, thank you to everyone at AIE because it’s been such a fantastic experience. And thank you for inviting me on the podcast as well. I’m so excited to just share my experience. And also, I think we’re living in such a fast moving time and everyone I speak to is like very overwhelmed. So it’s really helpful to be able to kind of share everything that I’ve had in my experience because I did my undergrad in statistics and math, which is now what everyone calls AI. And so it’s really interesting to speak about that and the evolution of that and also to always speak to a former trader as well.2:02 And just to share like war scars on that. Did you do financial calculus, like stochastic calculus? Yeah, I did that. And I so my undergraduate degree was mathematics, operational research, statistics and economics, Morse at Warwick. And it was what everyone was just like, oh, my God, so nerdy. And I hated telling people. And now it’s like, wow. Yeah, everyone’s like, oh, my God, machine learning, AI. Yeah. Yeah. And then derivatives. So I did that. So my background was started in that at Warwick in England and then knew I wanted to work in trading. I don’t know what what your story to go into trading was, but I wanted something which was fast paced and to do with data, like absolutely love data. And it was when I read about what trading was. I could not imagine myself being in any other career. So I was just set on doing that. So I got my first internship in investment banking and trading and then got an internship at JP Morgan where I started.3:04 And I started on the emerging markets desk and then moved to commodities and did derivative trading there. So most of my career has been in energy derivatives. And because I have that data background, I always looked at the market from I wanted to break it down into all the different parts. So, for example, in commodities, a lot is about the f",
-      "dedupe_key": "podcast:6db28933106c81d3cb630c4eee3a3dd463864c0e",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "You are the Team — Anekha Sokhal, Moshi",
-      "url": "https://www.latent.space/podcast",
-      "summary": "Tickets and applications now live for AIE CODE - the last flagship AIE of the year.When Anekha Sokhal traded energy derivatives, staying on top of the market meant tracking more information than any person could read. Now, as CEO of Moshi, she is building the tool she wished she ",
-      "published_at": "2026-10-22T14:03:40+00:00",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a1641c-6022-751d-84e7-ce1521a0983d/01a1641c-605f-7675-a60f-8606f3ed51a6.mp3",
-      "details": "Tickets and applications now live for AIE CODE - the last flagship AIE of the year.When Anekha Sokhal traded energy derivatives, staying on top of the market meant tracking more information than any person could read. Now, as CEO of Moshi, she is building the tool she wished she had: a recommendation engine that connects market information to what matters for a trader’s book.At AI Engineer New York, Anekha joins swyx to discuss her path from mathematics and JPMorgan to founding Moshi, and why useful AI needs to fit the way people actually work. She describes Moshi as what might happen if Bloomberg, Claude and Netflix had a baby: market data, an interface for working with it, and recommendations tailored to the trader.They also talk about trusted sources, document extraction, building versus buying models, and the pressure on AI engineers who are told, “you are the team.” Anekha shares what she learned from customer conversations at the conference and why meeting users comes before hiring.Watch the episodeWatch Anekha Sokhal on YouTubeShow notesMoshi — Anekha’s companyAnekha Sokhal — background and workGIQ research paper — research discussed in the interviewReducto — document extractionAI Engineer New YorkTimestamps0:00 — AI Engineer New York and “you are the team”0:54 — Meet Anekha Sokhal2:09 — From mathematics to energy derivatives3:46 — The Fulbright and becoming a founder5:45 — What Moshi does for traders6:10 — Processing a flood of market data9:03 — Bloomberg and market workflows10:03 — Bloomberg, Claude and Netflix12:03 — From dashboards to workflows15:03 — Trusted sources and signal17:13 — Build or buy models and document extraction18:20 — AI Engineer New York20:32 — Customer meetings and community23:54 — Hiring and talking to customers25:55 — swyx’s path into AITranscriptAutomated transcript; wording may contain errors. Speaker labels are omitted.0:00 So I’ve actually extended my stay in New York, because we’ve like now, I was meant to leave today. We’ve now got meetings on Thursday, extended it another day, Friday, extended it another day, Monday. And then I’ve got now meetings where people are like, hey, we’re in energy. Let’s talk in Houston. So we’ve like filled up a week after the conference of meetings. AI engineers was an interesting one, because a lot of them are feeling like overwhelmed with the pressure from management. To do what? Because people now say, we don’t need a team, you are the team. And so it’s like, hey, I need to now build this whole system myself. But that system would be typically done by 10 people. Okay, we are in the studio. Last podcast of AIE for me with Anekha from Moshi. Welcome. Thank you so much.1:01 Did I get it right, Anekha? Yes, you did. So your background caught my interest because I was a former trader and you’re now a founder. Yes. And you also were telling me just about your experience. I kind of want to hear about it from you. As far as I know, this is your first AIE. How did you hear about us? What was the experience like giving your talk and what happened after? Yeah, well, first of all, thank you to everyone at AIE because it’s been such a fantastic experience. And thank you for inviting me on the podcast as well. I’m so excited to just share my experience. And also, I think we’re living in such a fast moving time and everyone I speak to is like very overwhelmed. So it’s really helpful to be able to kind of share everything that I’ve had in my experience because I did my undergrad in statistics and math, which is now what everyone calls AI. And so it’s really interesting to speak about that and the evolution of that and also to always speak to a former trader as well.2:02 And just to share like war scars on that. Did you do financial calculus, like stochastic calculus? Yeah, I did that. And I so my undergraduate degree was mathematics, operational research, statistics and economics, Morse at Warwick. And it was what everyone was just like, oh, my God, so nerdy. And I hated telling people. And now it’s like, wow. Yeah, everyone’s like, oh, my God, machine learning, AI. Yeah. Yeah. And then derivatives. So I did that. So my background was started in that at Warwick in England and then knew I wanted to work in trading. I don’t know what what your story to go into trading was, but I wanted something which was fast paced and to do with data, like absolutely love data. And it was when I read about what trading was. I could not imagine myself being in any other career. So I was just set on doing that. So I got my first internship in investment banking and trading and then got an internship at JP Morgan where I started.3:04 And I started on the emerging markets desk and then moved to commodities and did derivative trading there. So most of my career has been in energy derivatives. And because I have that data background, I always looked at the market from I wanted to break it down into all the different parts. So, for example, in commodities, a lot is about the f",
-      "dedupe_key": "podcast:7ce06e78e6b3ca9c9e689606e84884e3ea74d78b",
-      "first_seen_at": "2026-10-23T15:37:12.563926+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "The Recommendation Engine for Commodity Traders — Anekha Sokhal, Moshi",
-      "url": "https://www.youtube.com/watch?v=DWHyPWnzGAI",
-      "summary": "What would you get if Bloomberg, Claude, and Netflix had a baby? Moshi founder and CEO Anekha Sokhal joins swyx at AI Engineer NYC to discuss building AI tools for traders: connecting market data, handling conflicting sources, and turning insights into recommendations people actu",
-      "published_at": "2026-10-22T14:00:10+00:00",
-      "first_seen_at": "2026-10-20T15:32:21.789891+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "Cloud Deployment Incoming: ‘Call of Duty: Modern Warfare 4’ Arrives on GeForce NOW",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-call-of-duty-modern-warfare-4/",
-      "summary": "Lock in and load out this GFN Thursday. Call of Duty: Modern Warfare 4 arrives on GeForce NOW at launch, bringing a new campaign, multiplayer action and DMZ, high-stakes extraction mode to supported devices. The campaign also gets an enhanced look: GeForce RTX 5080-class performa",
-      "published_at": "2026-10-22T13:00:20+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Dream Labs raises $90M and launches Dream API",
-      "url": "https://www.therobotreport.com/dream-labs-raises-90m-and-launches-dream-api/",
-      "summary": "Dream Labs said its models learn how the physical world works from video and can control new robots without any data. | Source: Dream Labs More brains are coming for robots. Dream Labs this week said it has raised $90 million in seed funding. The company also launched Dream API, ",
-      "published_at": "2026-10-22T12:36:37+00:00",
-      "first_seen_at": "2026-10-22T15:46:16.819898+00:00"
     },
     {
       "source": "Qoder Blog",
