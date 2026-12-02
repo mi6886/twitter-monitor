@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T08:26:30.832678+00:00",
+  "updated_at": "2026-12-02T16:49:47.063528+00:00",
   "count": 700,
-  "new_count": 541,
+  "new_count": 482,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -70,9 +70,54 @@
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-02T08:26:56.332424+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:d22be26b8f2b91aa421e5fde6c20112d97ed5be525f1ab345c7a6d70d9bd3803",
-      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+      "published_at": "2026-12-02T16:50:28.951988+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:92b5fc2277e443a633e334e96dd261fbe108d6fc60ee55af5c47ec449e28c062",
+      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "summary": "",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "summary": "",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
+    },
+    {
+      "source": "Boston Dynamics YouTube",
+      "source_type": "youtube",
+      "title": "Stretch Celebrates 50 Million | Boston Dynamics",
+      "url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
+      "summary": "50 million boxes unloaded. 485 kilotons moved. 100,000+ hours in commercial service. Making a robot perform reliably day in and day out takes years of hard work and an incredible team at every step from our R&D lab to a customer’s warehouse. To celebrate, we let Stretch show off ",
+      "published_at": "2026-12-02T15:00:20+00:00",
+      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
+    },
+    {
+      "source": "Boston Dynamics Blog",
+      "source_type": "rss",
+      "title": "50 Million Boxes Unloaded and Counting | Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+      "summary": "Stretch was the first robot to unload trailers at commercial scale. Here’s what 100k+ hours on real docks and years of customer feedback taught us.",
+      "published_at": "2026-12-02T14:43:57+00:00",
+      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "RealSense left one big company. Why is it joining another?",
+      "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+      "summary": "When RealSense spun out of Intel in July 2025, one of the benefits was getting to make its own decisions. The depth-camera team had spent years inside a chipmaker whose biggest bets were elsewhere. As an independent company, RealSense could set its own priorities and move at the ",
+      "published_at": "2026-12-02T13:00:33+00:00",
+      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
     },
     {
       "source": "NVIDIA Blog",
@@ -92,6 +137,15 @@
       "published_at": "2026-12-02T00:02:51+00:00",
       "details": "After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo, a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index, seven points ahead of Inkling 2 Small and the highest score among US open-weights models in its comparison, ranking just behind Kimi K3.1 Pro, the ruling Open Weights leader. Ergo matches GPT-6.1 Terra at medium reasoning on the overall index. It does so with about 139K output tokens per task, including reasoning tokens, compared with about 11K for Terra. Perhaps speed on custom silicon is even more important: AWS advertises more than 400 output tokens per second on Trainium3, at $1 per million input tokens and $3 per million output tokens on Bedrock. Its limited Turbo preview advertises 2,200 output tokens per second on Trainium3SR, their new disaggregated inference with an SRAM based chip that may or may not be Cerebras. The license calls for a separate agreement to offer Ergo through a model-as-a-service business whose operator and affiliates exceed $20M in aggregate gross revenue over 12 months. AI News for 12/1/2026-12/1/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapAnthropic Publishes Lattice-Cryptography Attacks; Practical Risk Ruled Out for NowWhat was released: Anthropic published four theoretical papers on lattice cryptography, with results found using unreleased Claude models (announcement). Main result: A quantum algorithm attacks Module-LWE, the problem underlying ML-KEM and ML-DSA, asymptotically faster than known methods. It does so only at key sizes far larger than those used in practice. For deployed parameters, it remains \"dramatically slower\" than existing attacks. Anthropic's assessment: Anthropic says it tested extensions of the attack against deployed schemes and found no practical threat. It still regards ML-KEM and ML-DSA as strong. The results lower its long-term confidence in structured lattices. The other three papers raise its confidence in unstructured lattices. Disclosure: Drafts went to outside cryptographers and the US government before publication. @kimmonismus reports this happened about two weeks before release. Independent review: The Cryptography Incident Review Group says the attack needs a large quantum computer and enormous computation. It describes the attack as \"galactic\" and less practical than known attacks at current parameters (Polymarket, @badlogicgames). Theory over practice: @ElliotGlazer calls it \"more of a TCS breakthrough than a cryptography one.\" Technical explainer: The quasi-polynomial versus exponential scaling is broken down by @RomiLifshitz. Migration advice: Lifshitz recommends crypto-agile post-quantum migration, ideally with fallbacks built on different mathematics, such as hash-based SLH-DSA or code-based HQC. Practical FAQ: @TheTuringPost. Pre-release rumor: Before publication, a Guardian-sourced claim that Anthropic had \"broken ML-KEM\" circulated widely (@kimmonismus). Reaction: @jachiam0 compared the froth to LK-99. The published claim is considerably narrower than the rumor. OpenAI's parallel restriction: OpenAI research chief Mark Chen reportedly told staff on Nov. 12 to stop prompting models on factoring, discrete logs, lattices and SAT. That work is now reportedly need-to-know, over fears a breakthrough could \"melt the internet\" (@steph_palazzolo, @kimmonismus). Scope: Palazzolo clarifies this is not a halt to cryptography work (clarification). Model Launches and Independent EvalsAmazon Ergo: Amazon released its first open-weights model, a 1.1T-parameter MoE with 55B active parameters and 1M context, aimed at software engineering and agents (@JeffBezos, weights). Pricing and speed: $1/$3 per million input/output tokens on Bedrock at more than 400 tok/s. Turbo mode reaches 2,200 tok/s on the new SRAM-based Trainium3SR (@DeItaone). Claimed results: 74.2% on DeepSWE, ahead of Opus 5.5 (71.3) and GPT-6 Astra (71.2) and behind only Kimi K3.1 Pro (@kimmonismus). License: Commercial use, fine-tuning and redistribution are allowed. Hosting it as an API above a $20M revenue cap requires a separate deal, and safety circumvention is restricted (@QuixiAI, @TheZachMueller). Ecosystem: Weights ship in BF16, MXFP8 and MXFP4 with a DSpark draft model. vLLM reports 301.9 tok/s/user at batch size 1 on GB300 with Day-0 LoRA RL (@vllm_project). SGLang reports a 76K tok/s/GPU recipe on Vera Rubin (@sgl_project). Hardware roadmap: Trainium4, slated for H2 2027, targets 10× the compute and 5× the memory bandwidth of Trainium3 (@JeffBezos). Gemini 4 Neon: Neon is reported at $3/$15 per million tokens with 1M context, ranking #1 on the Artificial Analysis Coding Agent Index at 58.6 (@dl_weekly). Progre",
       "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
     },
     {
       "source": "NVIDIA Blog",
@@ -153,7 +207,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Danger of AI Superintelligence | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -634,6 +688,15 @@
       "summary": "Divyansh Agrawal compiled a RISC-V CPU into Qwen. https://x.com/divagr1925/status/2115394340357116169 https://divagr.com/blog/qwenputer Vixhal Baraiya built a filesystem in the weights. BabyAGI creator Yohei Nakajima saw those two projects and tried to put an agent loop in there ",
       "published_at": "2026-11-29T20:20:59+00:00",
       "first_seen_at": "2026-11-30T02:44:42.033143+00:00"
+    },
+    {
+      "source": "Google DeepMind Research",
+      "source_type": "rss",
+      "title": "Video models are in-context learners",
+      "url": "https://deepmind.google/research/publications/285811/",
+      "summary": "",
+      "published_at": "2026-11-29T00:00:00+00:00",
+      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
     },
     {
       "source": "Dwarkesh Podcast YouTube",
@@ -6334,70 +6397,6 @@
       "summary": "Little ducks. Big conference. 🦆",
       "published_at": "2026-10-25T23:00:08+00:00",
       "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "Favorite Robot at GTC Berlin #nvidiagtc #robots #robotics",
-      "url": "https://www.youtube.com/shorts/nSjyyZEtYEg",
-      "summary": "Helpful robots, sleepy ducks. 🦆🤖 Everyone had a favorite.",
-      "published_at": "2026-10-25T19:37:57+00:00",
-      "first_seen_at": "2026-10-25T23:19:06.233876+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "Jensen Huang’s Keynote Highlights at NVIDIA GTC Berlin 2026",
-      "url": "https://www.youtube.com/watch?v=rF1EsryCAwc",
-      "summary": "Europe is building its AI economy. NVIDIA founder and CEO Jensen Huang explains how AI factories are evolving to run agents and why physical AI is the next frontier. Catch the highlights from his NVIDIA GTC Berlin keynote, including announcements across AI infrastructure, safe ag",
-      "published_at": "2026-10-25T17:10:16+00:00",
-      "first_seen_at": "2026-10-25T23:19:06.233876+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Teradyne Robotics partners with Sereact to scale physical AI in retail and logistics",
-      "url": "https://www.therobotreport.com/teradyne-robotics-partners-sereact-scale-physical-ai-retail-logistics/",
-      "summary": "At Zalando’s fulfillment centers in Germany and Poland, Sereact and Universal Robots now autonomously processes returned fashion items. | Source: Teradyne Robotics Teradyne Robotics, the company behind Universal Robots and Mobile Industrial Robots, last week partnered with Sereac",
-      "published_at": "2026-10-25T12:35:33+00:00",
-      "first_seen_at": "2026-10-25T14:46:09.065088+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "Why Hunter-Gatherers Lost to Farmers - Kyle Harper",
-      "url": "https://www.youtube.com/shorts/Uo297BJeNvQ",
-      "summary": "",
-      "published_at": "2026-10-24T19:43:51+00:00",
-      "first_seen_at": "2026-10-24T23:20:11.535273+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Eka Robotics raises $150M to scale its vision-force-action model for robots",
-      "url": "https://www.therobotreport.com/eka-robotics-raises-150m-scale-vision-force-action-model-robots/",
-      "summary": "Eka says its model can generalize across objects, tasks, and environments. | Source: Eka Robotics Eka Robotics this week said it has raised $150 million in Series A funding. The startup said the new funding will help it scale its technology and customer deployments. Founded in 20",
-      "published_at": "2026-10-24T12:34:27+00:00",
-      "first_seen_at": "2026-10-24T14:13:47.315574+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] Kimi 3.1 Pro 104BA-2.8T: Fable-5.1-Class Open Weights narrows Closed-AI lead to 1 month... and Pro Highspeed API with 2-3× speed",
-      "url": "https://latent.space/p/ainews-kimi-31/",
-      "summary": "2 months ago we covered Z.ai CEO Prof Jie Tang’s prediction that we’d get a Fable-class open weights model by year end. 2 weeks ago Meta achieved a Fable-class model in closed source, but, with 2.5 months left to go, we finally got it - a 2.8T open weights model beating Fable 5.1",
-      "published_at": "2026-10-24T07:18:29+00:00",
-      "details": "2 months ago we covered Z.ai CEO Prof Jie Tang’s prediction that we’d get a Fable-class open weights model by year end. 2 weeks ago Meta achieved a Fable-class model in closed source, but, with 2.5 months left to go, we finally got it - a 2.8T open weights model beating Fable 5.1, not just Fable 5, at that: View post on X ↗ with even better efficiency: View post on X ↗ You can tell Kimi is proud of their latest model by how fancy their landing page is: As usual we don’t get much research detail - the update is somewhat similar to Z.ai’s 5.2-5.3 bump - a minor version bump for a lot more post-training: Kimi K3.1 Pro is a post-trained version of Kimi K3, with substantially larger post-training compute. To enable large-scale joint RL across hundreds of downstream domains, we optimized every layer of the stack — the RL framework, long-context inference, training efficiency, sandbox infrastructure, rollout scheduling, and a shared platform for environment quality checks — so that each increment of RL compute delivers stable, predictable returns. As a result, K3.1 Pro achieves consistent gains in every domain.AI News for 10/22/2026-10/23/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapTop Story: Kimi K3.1 Pro launch and reactionsWhat happenedMoonshot launched Kimi K3.1 Pro with near-frontier independent benchmark results, a substantial increase in model size, and an open-weight release promised for November 4, 2026.The model: Moonshot describes K3.1 Pro as a multimodal, “3T-class” mixture-of-experts model with 2.8 trillion total parameters, 104 billion active parameters, and a 1-million-token context window. Its advertised strengths include full-project coding, Blender/CAD work, financial modeling, and long-running agents. @Kimi_MoonshotAvailability: Standard and Highspeed versions launched across Kimi’s website/app, Kimi Work, Kimi Code, and API. Moonshot claims Highspeed preserves intelligence while generating output 2–3× faster; the official-account summary says it costs twice as much. The launch also includes Kimi Hosted Agents, a managed harness with a 24/7 execution environment for long-running work and multi-agent collaboration. @ZhihuFrontier, @ZhihuFrontierIndependent general-capability result: Artificial Analysis placed K3.1 Pro fourth on its Intelligence Index, scoring 55, behind Opus 5.5 at 58 and Sonnet 5.5 and Muse Wonder Full at 56. Its strongest improvements were agentic rather than uniformly distributed across knowledge and science tests. @ArtificialAnlysIndependent coding result: Arena placed it #8 in Code Arena: WebDev, at 1,692 points, up nine places and 37 points over Kimi K3. Moonshot returned to Arena’s top four labs. @arenaIndependent cyber result: Despite deliberately reducing cyber-related training, it subsequently scored 64% on Artificial Analysis’ Cyber Index—the highest publicly accessible result and second overall, behind trusted-access GPT-6 Sol Daybreak Blue at 69%. @ArtificialAnlysThe reaction split: Enthusiasm about a prospective open-weight frontier contender was followed by concerns about inference economics, weaker results on some interactive tasks, benchmark presentation, and allegations of undisclosed paid promotion. These are distinct issues: benchmark quality does not establish deployment economics, and promotional misconduct allegations do not establish model capability. @simonw, @maxbittker, @kimmonismusRelease status, architecture, and what “open” means here At launch, the API was available; the weights were not. Moonshot’s announcement promises weights by November 4, 2026. The supplied tweets do not establish the eventual license, redistribution conditions, commercial-use restrictions, checkpoint precision, or complete inference requirements. Consequently, “soon-to-be open-weight” is more precise than the “OSS” or “open source” language used in several reactions. Artificial Analysis explicitly recorded the weights as unpublished. @Kimi_Moonshot, @ArtificialAnlys The release sequence generated confusion: Early reports predicted a release “today” and potentially the strongest open-weight model, explicitly on rumors/leaks; a follow-up reiterated positive hearsay. Neither was an evaluation. @kimmonismus, @kimmonismus Teasers triggered speculation about November 5, including whether Moonshot would monetize website access before publishing weights. The official announcement subsequently specified November 4. @scaling01, @scaling01, @bigeagle_xd Initial users reported availability on kimi.com before kimi.ai; another later reported obtaining access. These are rollout observations, not evidence of a lasting regional restriction. @teortaxesTex, @teortaxesTex Repeated complaints about suspense and guesses about a symbolic launch time reflected the launch atmosphere, not confirmed scheduling informati",
-      "first_seen_at": "2026-10-24T14:13:47.315574+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "Why transistors stopped being flat",
-      "url": "https://www.youtube.com/shorts/cy1yoHVX2IQ",
-      "summary": "",
-      "published_at": "2026-10-23T22:40:10+00:00",
-      "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
     },
     {
       "source": "Qoder Blog",
