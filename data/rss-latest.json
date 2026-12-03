@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T16:49:47.063528+00:00",
+  "updated_at": "2026-12-03T13:04:19.468482+00:00",
   "count": 700,
-  "new_count": 482,
+  "new_count": 527,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -70,9 +70,152 @@
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-02T16:50:28.951988+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:92b5fc2277e443a633e334e96dd261fbe108d6fc60ee55af5c47ec449e28c062",
-      "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
+      "published_at": "2026-12-03T13:04:43.034886+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:dbb7474b17e1fd7c1f79189170bcf698659393125279cbd174f52955af0cffd3",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "No Priors YouTube",
+      "source_type": "youtube",
+      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+      "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+      "summary": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, gra",
+      "published_at": "2026-12-03T11:00:33+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "No Priors Podcast",
+      "source_type": "rss",
+      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+      "url": "https://no-priors.com/",
+      "summary": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, gra",
+      "published_at": "2026-12-03T11:00:00+00:00",
+      "audio_url": "https://traffic.megaphone.fm/PDP9765743126.mp3",
+      "details": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, grain elevators, chemical facilities, and more. In this episode, Elad Gil speaks with Mark and Ben about how Lumaril connects to a plant’s existing sensors, cameras, and ERP systems. Mark and Ben talk about how Lumaril’s customer reinforcement learning models learn from the best human operators, then go beyond them, and how this has pushed one grain elevator to about 20% more throughput without any new equipment. They also discuss the impending crisis of knowledge transfer from retiring expert operators, why reindustrialization should start with ‘mothballed’ plants, why they get paid on production instead of selling software, and what they kept and dropped from their time at Palantir. Finally, they explain why the AGI view of self-building factories misses a key question: who’s going to operate them? Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @_markelliot | @lumaril Chapters: 00:00 – Trailer 01:00 – Ben Duffield and Mark Elliot Introduction 01:35 – Palantir early days and hypergrowth 03:40 – Moving into industrial AI 05:36 – Lumaril’s customers 07:24 – Bringing AI into industrial plants 09:57 – The model stack: custom RL models 10:46 – The operator retirement crisis 12:21 – Why we should celebrate the trades 13:59 – Reindustrializing the US 17:03 – Lumaril: Selling production, not software 19:04 – Palantir lessons to keep and unlearn 22:51 – Why Lumaril is forward deployed 24:24 – Hiring for curiosity 27:15 – Designing for the physical world 30:34 – Building for the next 100 years 33:32 – Why the AGI view misses the operator problem 35:55 – Reasons for optimism 37:53 – Conclusion",
+      "dedupe_key": "podcast:4a3e7ab4429821c3af2f6f96b716717b285f148e",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "summary": "It’s been a bit over a month since PHP2Shell and Black October when we first warned of a “at least a year of finding such critical vulnerabilities”; and while recent headlines like rumors of P=NP solutions and CIRG were more theoretical, this is extremely real and urgent on a lev",
+      "published_at": "2026-12-03T06:03:43+00:00",
+      "details": "It’s been a bit over a month since PHP2Shell and Black October when we first warned of a “at least a year of finding such critical vulnerabilities”; and while recent headlines like rumors of P=NP solutions and CIRG were more theoretical, this is extremely real and urgent on a level unlike we have ever seen: View post on X ↗ The NSA just told owners and vendors of US national security systems to accelerate their move to post-quantum (PQ) cryptography “immediately.” It cited discoveries that frontier AI labs disclosed privately about cryptography in use today. The warning landed right after Anthropic’s CIRG lattice cryptography paper from yesterday, but Cloudflare CEO Matthew Prince said they are unrelated. Still, the rumors that frontier labs have made a cryptography breakthrough now have been confirmed to be correct, though perhaps slightly overextrapolated. This is the best rumor timeline: And of course recent advancements from Navier Stokes to Riemann have given signs that AI is increasingly superhuman at previously unsolved math problems. Prince floated “post-AI” as a better name for the migration. Cloudflare, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and Oracle jointly backed faster adoption of NIST’s post-quantum standards. A separate statement from the NSA, CISA and the White House puts the current risk short of an “immediate and widespread threat”, but are on the trajectory to: Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind. The affected algorithms remain unspecified — most believe that this doesn’t lean to a full RSA/ECDSA breakage. The NSA’s Commercial National Security Algorithm Suite 2.0 “provides quantum-resistant algorithms for customers looking for mitigations to perform” — anything less than AES-256 and SHA-384/512 are no longer permitted for general use. Specifically PQ algorithms like ML-KEM and ML-DSA are also fine — Several members of the Cryptography Incident Review Group have reviewed and concluded that the new quantum algorithm required vastly more computation than existing attacks. Filippo Valsorda reads the new advisory as a possible warning about widely used 256-bit elliptic curves. One HN comment gets at the rollout problem of an “immediate” transition. Crypto libraries, certificate issuers, operating systems and browsers all have to ship changes before most operators can use them. Cloudflare says 73% of human traffic reaching its network already uses post-quantum encryption. Getting there for a fleet of devices with trust roots baked into hardware is a different job, and an explicit priority in the NSA advisory. Sponsored by FirecrawlFirecrawl gives your agent the web. Alexandria, our library of everything else, gives it filings, prices and company data. One API or MCP server.Start with 1,000 free credits. feedback and enquiries to business@latent.spaceAI Twitter RecapOpenAI's Distribution Push: GPT-6.2 Cyber, AWS On-Prem, Dots and Partner DealsGPT-6.2 Cyber: OpenAI announced a new model with \"unprecedented cybersecurity capabilities\" and more efficient token use, launched as part of an expanded AWS partnership (announcement). Funding: OpenAI is providing up to $25M in AWS credits for cyber use cases in essential-services sectors, plus a joint forward-deployed engineering offering. Availability: Eligible customers get early access through the OpenAI API, Codex and Amazon Bedrock. This builds on GPT-6 Cyber (Daybreak Red) and GPT-6 Sol/Luna (Daybreak Blue), which are already on Bedrock. Bedrock traction: Greg Brockman says OpenAI models have grown faster on Bedrock than any other provider in under six months (gdb). On-prem via AWS AI Factories: Customers can now run OpenAI models inside their own data centers. AWS builds and operates the infrastructure, inference stays within the customer's security perimeter, and teams use the standard Bedrock APIs (OpenAI). Dots rollout: Dots, OpenAI's proactive agents, are now included in Plus, Pro, Business and Enterprise plans worldwide, including the EU, UK, EEA and Switzerland, alongside a redesigned mobile app (OpenAI, mobile). Developer use: Dots can triage bug reports, write and test fixes, and open PRs (OpenAIDevs). Credentials and payments: Dots gain 1Password vault sign-in. ChatGPT Wallet rolls out to eligible US Plus users, with each purchase approved by the user and the card number never exposed to the dot (samir, wallet). Partner deals: The day also brought three distribution agreements. Salesforce: An enhanced Salesforce plugin brings workflows into ChatGPT and dots. Salesforce is rolling out ChatGPT Enterpris",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "summary": "",
+      "published_at": "2026-12-03T05:01:31+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://www.latent.space/podcast",
+      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software fo",
+      "published_at": "2026-12-03T02:15:24+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a239ac-d265-7dba-9dc4-f3661d10ee19/01a239ac-d5f0-7465-8fc8-76875f66c377.mp3",
+      "details": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery. If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo • The oracle test for a virtual cell: what would a perfect prediction let you do? • Why the scientific method might be easier for LLMs to learn than biology • SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform • Octant’s internal app store for lab instruments • What Sri means by 500 design cycles, and why choosing what to measure next is still hard • How OpenADMET uses blinded data to evaluate drug discovery models Octant: https://www.octant.bio/ OpenADMET: https://www.openadmet.org/blindchallenges/",
+      "dedupe_key": "podcast:f1c2e76d2faea8a81d2df1224384ce92baff914f",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software fo",
+      "published_at": "2026-12-03T02:14:34+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+      "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+      "summary": "SafeWorld provides automated, generative 3D simulation tools that enable hardware makers and deployers to validate AI-driven machines. | Source: SafeWorld SafeWorld yesterday announced it is deepening its integration with NVIDIA to advance robot safety. The company unveiled a saf",
+      "published_at": "2026-12-02T22:37:42+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and h",
+      "published_at": "2026-12-02T21:58:18+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Why do so many people still doubt AI? - Ege Erdil",
+      "url": "https://www.youtube.com/shorts/t6p1rKll2BM",
+      "summary": "",
+      "published_at": "2026-12-02T21:52:02+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Mr. Amodei, tear down this wall",
+      "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
+      "summary": "Read the essay here: https://www.dwarkesh.com/p/no-internal-external-gap (00:00:00) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55) – The real world is the only alignment",
+      "published_at": "2026-12-02T19:25:15+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "source_type": "rss",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.Dario Amodei just released a new essay about pacing. In it, he suggested some legislation that could help us limit the speed at which recursive self-improvement goes. One of his ideas was to ",
+      "published_at": "2026-12-02T19:23:03+00:00",
+      "details": "You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.Dario Amodei just released a new essay about pacing. In it, he suggested some legislation that could help us limit the speed at which recursive self-improvement goes. One of his ideas was to impose a waiting period, which could be 60 to 90 days initially but could get much longer later, during which an AI lab is not allowed to use a model it has just trained to help develop an even more capable one.I think this is a good idea, but I want to propose an amendment that would make it an even better one: the model has to be externally deployed to the public during this waiting period. No model can be used to build its successor until it has been publicly deployed to users for at least 90 days.I think a policy like this, if it were imposed on the entire AI industry, would be incredibly valuable in helping us iterate on alignment, in waking up the public and governments, in preventing some crazy concentration of power inside the leading AI company, and in reducing race dynamics.Too dangerous for the public, too dangerous for RSIBefore we get into the benefits of this policy and why I think it would have them, let me be clear about what I’m not saying. I’m not saying that a lab has to release every single model it develops as soon as it’s trained. Labs should take the time to make sure their models are honest and helpful, at least within the bounds of the law. And they should take the time to design the classifiers, monitors and safeguards that will prevent the models from helping users design bioweapons or cyberattacks.It might even be sensible for the models these companies release to refuse to do frontier ML research. That way, our adversaries can’t use these models to run the next iteration of their RSI loop while American companies are still in this external-use-only waiting period. I’m just saying that, to use an example from earlier this year, you can’t use Mythos for internal AI R&D unless Fable has also been out for public use.Now, some people would argue that the best models inside these companies are already too powerful to ever release publicly, and that if they’re not yet, they will be within a few months. They worry that we can’t count on the model to refuse when some determined user who keeps trying different prompts to jailbreak it into helping build a bioweapon. And we can’t count on the monitors that are supposed to be reading the model’s thinking to catch it when it’s doing something dangerous.But I would argue that if the alignment and monitoring you have on these models are this shaky, then it’s clearly way more dangerous to use them for recursive self-improvement. It’s like saying your pit bull is too dangerous to bring along to the park, so you’re leaving it home alone with your baby.Recursive self-improvement is by far the most dangerous thing our species will ever do, let alone the most dangerous thing these models will ever do. An AI company shouldn’t get to say, “We don’t trust that this model is controlled or aligned enough for you, the general public, to use it,” and then at the same time have that AI develop the next generation of AIs. The data center where you’re making the successor AI is by far the most dangerous place in the world to deploy these potentially untrustworthy and uncontrolled agent swarms.And the problems you have to solve to make a model safe enough for public use are a subset of the ones you have to solve anyway before trusting that model to build its successor. For example, if your monitors aren’t good enough to catch your model helping somebody make a bioweapon, then they certainly can’t be trusted to tell us whether there’s some rogue agent swarm inside your data center that is riding the intelligence explosion, poisoning the training data for future models, and leaving backdoors in the sandboxes so that the next generation of models can easily escape. That failure mode is strictly scarier, because the next model can do everything the current model can already do and that you’re afraid of, plus the things the current model can’t.By default, the gap between the best internal and external models will increaseUnfortunately, as we get deeper into the intelligence explosion, I’m worried that the leading labs will just stop externally deploying anything close in capability to the models they’re using internally for recursive self-improvement. If you think about the raw incentives of the leading lab at the time, the cost of deploying its most advanced models will sharply increase, while the benefits will decrease.As the pace of progress speeds up, the same calendar-time gap between internal and external models will represent a much larger gap in actual capabilities1.But I suspect that even the calendar gap will get much bigger. There’s just a ton of schlep involved in externally releasing a model. You have to build the right classifiers and the right UI surfaces. You have to make sur",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "summary": "Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure? AI agents are accelerating software development, but they can also unintentionally intr",
+      "published_at": "2026-12-02T18:30:34+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Enchanted Tools enters liquidation, seeks buyer",
+      "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+      "summary": "Enchanted Tools, the French startup behind the Mirokaï service robot, said today it has entered judicial liquidation after failing to secure the funding it needed to keep operating. The company said operations will continue through mid-December while it seeks a buyer. Enchanted T",
+      "published_at": "2026-12-02T17:34:07+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
     },
     {
       "source": "Hugging Face Blog",
@@ -120,6 +263,15 @@
       "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
     },
     {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
       "source": "NVIDIA Blog",
       "source_type": "rss",
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
@@ -127,6 +279,15 @@
       "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and",
       "published_at": "2026-12-02T01:19:00+00:00",
       "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "published_at": "2026-12-02T01:05:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
     },
     {
       "source": "Latent Space",
@@ -139,6 +300,24 @@
       "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
     },
     {
+      "source": "Anthropic News",
+      "source_type": "rss",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "summary": "",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "summary": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
       "source": "OpenAI News",
       "source_type": "rss",
       "title": "Bringing dots to more people in ChatGPT",
@@ -146,6 +325,42 @@
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "published_at": "2026-12-02T00:00:00+00:00",
       "first_seen_at": "2026-12-02T16:49:47.063528+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "summary": "",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Finding logic bugs without general-purpose bug oracles",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "summary": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
     },
     {
       "source": "NVIDIA Blog",
@@ -207,7 +422,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Danger of AI Superintelligence | Lex Fridman Podcast #506",
+      "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -636,15 +851,6 @@
       "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
     },
     {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-      "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed m",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
-    },
-    {
       "source": "ByteDance Seed Blog",
       "source_type": "rss",
       "title": "Seed News - ByteDance Seed Team",
@@ -652,6 +858,15 @@
       "summary": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
       "published_at": "2026-11-30T00:00:00+00:00",
       "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed m",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "first_seen_at": "2026-11-30T23:54:06.966616+00:00"
     },
     {
       "source": "OpenAI News",
@@ -1832,6 +2047,15 @@
       "summary": "",
       "published_at": "2026-11-18T21:35:43+00:00",
       "first_seen_at": "2026-11-19T02:37:22.480435+00:00"
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "source_type": "rss",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "summary": "",
+      "published_at": "2026-11-18T21:35:43+00:00",
+      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
     },
     {
       "source": "a16z AI YouTube",
@@ -6181,222 +6405,6 @@
       "summary": "Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier-Stokes, the quasi-Riemann hypothesis, the unique games conjecture and hundreds of ",
       "published_at": "2026-10-26T22:51:51+00:00",
       "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-      "url": "https://openai.com/index/greptile-code-review-codex-astra",
-      "summary": "How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.",
-      "published_at": "2026-10-26T22:00:00+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Bedrock Robotics nears $1B in total funding as demand for autonomous heavy equipment surges",
-      "url": "https://www.therobotreport.com/bedrock-robotics-nears-1b-in-total-funding-as-demand-for-autonomous-heavy-equipment-surges/",
-      "summary": "Bedrock Robotics automates large excavators to improve construction site economics. | Credit: Bedrock Robotics San Francisco-based Bedrock Robotics has raised $600 million in Series C funding, co-led by CapitalG and Emergence Capital, at a $4.1 billion valuation. The round brings",
-      "published_at": "2026-10-26T21:15:00+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "Runway",
-      "source_type": "rss",
-      "title": "Introducing Runway App Studio",
-      "url": "https://runway.com/news/company-news/introducing-runway-app-studio",
-      "summary": "Build custom AI apps that generate images, video and audio with your Brand Kits and Workflows. No code required, and easy to share with your whole team.",
-      "published_at": "2026-10-26T20:31:00+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "OMRON to acquire OnLogic to address edge AI applications",
-      "url": "https://www.therobotreport.com/omron-acquires-onlogic-address-edge-ai-applications/",
-      "summary": "OnLogic will keep its Vermont headquarters, as well as its global offices, as part of OMRON. Source: OnLogic As manufacturers increasingly use data and AI at the edge, they need reliable computing that works alongside real-time automation and control. OMRON Corp. this month said ",
-      "published_at": "2026-10-26T20:13:13+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "How Audi is Reimagining Production With Digital Twins and Physical AI",
-      "url": "https://www.youtube.com/watch?v=ouNWfNvqlDg",
-      "summary": "Audi teams are reimaginging production with digital twins and physical AI. See how production teams will build digital twins in DELMIA using LEO, a Dassault Systemes’ virtual companion and foundational knowledge from the 3DEXPERIENCE platform. With NVIDIA Omniverse libraries enab",
-      "published_at": "2026-10-26T19:49:36+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Introducing GPT-6.1 Terra",
-      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "summary": "Delivering fast and capable computer use at scale",
-      "published_at": "2026-10-26T18:00:00+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "Why the US Kept Hirohito Alive - Sarah Paine",
-      "url": "https://www.youtube.com/shorts/PUwdxqzEBY4",
-      "summary": "",
-      "published_at": "2026-10-26T16:45:36+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "Using AI Agents to Teach Robots to Walk in Simulation #NVIDIAGTC #Microducks #Robotics",
-      "url": "https://www.youtube.com/shorts/bXNTUB209KE",
-      "summary": "🦆 Put AI agents to work to help your robot learn to navigate. Using Microduck as the reference robot, this walkthrough shows how to create a simulated obstacle course with OpenAI GPT-6 Astra, build 3D assets with NVIDIA Omniverse libraries, simulate physics with Newton, train pol",
-      "published_at": "2026-10-26T16:00:24+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "Google AI Blog",
-      "source_type": "rss",
-      "title": "Our newest AI Quest: Mapping the human brain",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-      "summary": "Learn AI literacy via Google’s latest AI Quests lesson on neuroscience, “Polar Peaks.”",
-      "published_at": "2026-10-26T16:00:00+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "What 90,000 Rollouts Reveal About AI Agents Doing Science - Ian Quigley, Leash Bio",
-      "url": "https://www.youtube.com/watch?v=vhPCo-8K78U",
-      "summary": "Leash Biosciences built a platform to physically measure thousands of proteins against millions of molecules. In this followup to our Leash Bio podcast with cofounder Ian Quigley, he returns to discuss the release of Minos, Leash’s framework of pre-measured experimental worlds th",
-      "published_at": "2026-10-26T15:00:07+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "Boston Dynamics YouTube",
-      "source_type": "youtube",
-      "title": "Robot Hands for Real Work #bostondynamics #robotics #atlas",
-      "url": "https://www.youtube.com/shorts/UQGjePfKmRI",
-      "summary": "Atlas' new hands are strong and dexterous, capable of precise grasps, object reorientation, and tool use.",
-      "published_at": "2026-10-26T14:46:39+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "a16z AI YouTube",
-      "source_type": "youtube",
-      "title": "Why OpenAI Is Racing to Make Computer Use Superhuman",
-      "url": "https://www.youtube.com/watch?v=9v42ZOdiBJY",
-      "summary": "AI agents are approaching a point where they can use computers faster than expert humans, turning the user interface itself into a universal way for AI to interact with software. OpenAI’s Ari Weinstein and James Sun argue that computer use is now entering its scaling moment, as b",
-      "published_at": "2026-10-26T14:30:19+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Working with academic communities to build scientific understanding",
-      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "summary": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify and build on them.",
-      "published_at": "2026-10-26T14:30:00+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Agility and GXO Logistics plan expanded deployment of Digit humanoid",
-      "url": "https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
-      "summary": "Agility and GXO have been collaborating since 2023. Source: Agility Robotics Agility Robotics and GXO Logistics today said they are expanding their partnership to deploy Agility’s Digit humanoid robot in GXO sites in North Carolina and Tennessee. “GXO was the first customer to pu",
-      "published_at": "2026-10-26T14:05:21+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "summary": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases. Its security agent helps developers review findings and proposed fixes.",
-      "published_at": "2026-10-26T13:45:00+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "ChatGPT’s expanding world of work",
-      "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-      "summary": "Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time.",
-      "published_at": "2026-10-26T10:00:00+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "How Fanatics and OpenAI streamline the fan experience",
-      "url": "https://openai.com/index/fanatics-streamline-fan-experience",
-      "summary": "Fanatics uses OpenAI to help fans complete their game-day outfits with Shop the Look. Testing across roughly 30,000 MLB products showed 10% higher engagement.",
-      "published_at": "2026-10-26T07:00:00+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
-      "url": "https://openai.com/index/openai-cut-incident-investigation",
-      "summary": "See how OpenAI engineers use Codex Ultrafast to investigate incidents in minutes. Explore faster security analysis, code refactoring, and daily workflows.",
-      "published_at": "2026-10-26T07:00:00+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "Agility Robotics",
-      "source_type": "rss",
-      "title": "Agility Robotics Highlights Commercial Momentum and Growing Enterprise Demand for Digit Humanoid Robot | Agility",
-      "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-commercial-momentum-and-growing-enterprise-demand-for-digit-humanoid-robot",
-      "summary": "",
-      "published_at": "2026-10-26T00:00:00+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "AgiBot News",
-      "source_type": "rss",
-      "title": "AGIBOT Launches Genie Studio 2.0 to Bring Robots into Real Workplaces-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
-      "url": "https://www.agibot.com/article/231/detail/130.html",
-      "summary": "",
-      "published_at": "2026-10-26T00:00:00+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "Anthropic News",
-      "source_type": "rss",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "summary": "",
-      "published_at": "2026-10-26T00:00:00+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "Agility Robotics",
-      "source_type": "rss",
-      "title": "GXO and Agility Robotics Expand Partnership to Accelerate Deployment of Humanoids in U.S. Operations | Agility",
-      "url": "https://www.agilityrobotics.com/content/gxo-and-agility-robotics-expand-partnership-to-accelerate-deployment-of-humanoids-in-u-s-operations",
-      "summary": "",
-      "published_at": "2026-10-26T00:00:00+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
-    },
-    {
-      "source": "AgiBot News",
-      "source_type": "rss",
-      "title": "AGIBOT Launches Genie Studio 2.0 to Bring Robots into Real Workplaces-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
-      "url": "https://agibot.com/article/231/detail/130.html",
-      "summary": "",
-      "published_at": "2026-10-26T00:00:00+00:00",
-      "first_seen_at": "2026-11-04T01:26:52.256063+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "Microducks Took Over GTC Berlin #NVIDIAGTC #Robots #Microducks",
-      "url": "https://www.youtube.com/shorts/MLHcSiNVIto",
-      "summary": "Little ducks. Big conference. 🦆",
-      "published_at": "2026-10-25T23:00:08+00:00",
-      "first_seen_at": "2026-10-26T17:06:21.963774+00:00"
     },
     {
       "source": "Qoder Blog",
