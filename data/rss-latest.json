@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T13:04:19.468482+00:00",
+  "updated_at": "2026-12-03T21:00:11.316408+00:00",
   "count": 700,
-  "new_count": 527,
+  "new_count": 484,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,14 +65,122 @@
   ],
   "items": [
     {
+      "source": "MiniMax Blog",
+      "source_type": "rss",
+      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
+      "url": "https://www.minimax.io/blog/m4",
+      "summary": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained.",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
       "source": "Z.ai Release Notes",
       "source_type": "rss",
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-03T13:04:43.034886+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:dbb7474b17e1fd7c1f79189170bcf698659393125279cbd174f52955af0cffd3",
-      "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+      "published_at": "2026-12-03T21:00:44.953578+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:ada3929f74b024fd56a0387a5ee50fbc72a1dcfe39c4eeeb39db3db5b8707fc8",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+      "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+      "summary": "e-con Systems Darsi Ultra compute platform. | Source: e-con Systems e-con Systems, a developer of embedded vision solutions, will launch the Darsi Ultra, its high-performance Edge AI compute platform powered by NVIDIA Jetson Thor, at CES 2027. “Darsi Ultra is our most ambitious D",
+      "published_at": "2026-12-03T20:12:30+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: bui",
+      "published_at": "2026-12-03T17:43:50+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "Google Research Blog",
+      "source_type": "rss",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "summary": "Generative AI",
+      "published_at": "2026-12-03T17:11:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washingt",
+      "published_at": "2026-12-03T16:00:33+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "",
+      "published_at": "2026-12-03T15:55:32+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "a16z AI YouTube",
+      "source_type": "youtube",
+      "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
+      "url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
+      "summary": "As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and more “Do we know what we’re looking at?” a16z’s Olivia Moore sits down with Pangram co-founder and CEO Max Spero to discuss how AI detection works, why more capab",
+      "published_at": "2026-12-03T15:30:01+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "NVIDIA Robotics Tech Blog",
+      "source_type": "rss",
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an extension of NVIDIA Alpamayo beyond passenger vehicles to additional embodiments and",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
     },
     {
       "source": "No Priors YouTube",
@@ -94,6 +202,15 @@
       "details": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, grain elevators, chemical facilities, and more. In this episode, Elad Gil speaks with Mark and Ben about how Lumaril connects to a plant’s existing sensors, cameras, and ERP systems. Mark and Ben talk about how Lumaril’s customer reinforcement learning models learn from the best human operators, then go beyond them, and how this has pushed one grain elevator to about 20% more throughput without any new equipment. They also discuss the impending crisis of knowledge transfer from retiring expert operators, why reindustrialization should start with ‘mothballed’ plants, why they get paid on production instead of selling software, and what they kept and dropped from their time at Palantir. Finally, they explain why the AGI view of self-building factories misses a key question: who’s going to operate them? Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @_markelliot | @lumaril Chapters: 00:00 – Trailer 01:00 – Ben Duffield and Mark Elliot Introduction 01:35 – Palantir early days and hypergrowth 03:40 – Moving into industrial AI 05:36 – Lumaril’s customers 07:24 – Bringing AI into industrial plants 09:57 – The model stack: custom RL models 10:46 – The operator retirement crisis 12:21 – Why we should celebrate the trades 13:59 – Reindustrializing the US 17:03 – Lumaril: Selling production, not software 19:04 – Palantir lessons to keep and unlearn 22:51 – Why Lumaril is forward deployed 24:24 – Hiring for curiosity 27:15 – Designing for the physical world 30:34 – Building for the next 100 years 33:32 – Why the AGI view misses the operator problem 35:55 – Reasons for optimism 37:53 – Conclusion",
       "dedupe_key": "podcast:4a3e7ab4429821c3af2f6f96b716717b285f148e",
       "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
     },
     {
       "source": "Latent Space",
@@ -134,6 +251,24 @@
       "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software fo",
       "published_at": "2026-12-03T02:14:34+00:00",
       "first_seen_at": "2026-12-03T13:04:19.468482+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Looking back on the 2026 midterms",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "summary": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Containing AI agents with honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
     },
     {
       "source": "The Robot Report",
@@ -422,7 +557,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
+      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -542,7 +677,7 @@
     {
       "source": "a16z AI YouTube",
       "source_type": "youtube",
-      "title": "Why AI Could Help Players Build the Next Minecraft?",
+      "title": "How Spawn Uses Claude to Build Games and Run the Company",
       "url": "https://www.youtube.com/watch?v=5SLCzk56hb8",
       "summary": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent. Jacob explains how Spawn collapses the gap",
       "published_at": "2026-12-01T15:30:03+00:00",
@@ -951,6 +1086,15 @@
       "first_seen_at": "2026-11-28T03:20:17.253642+00:00"
     },
     {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "summary": "",
+      "published_at": "2026-11-28T00:00:00+00:00",
+      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
       "source": "Dwarkesh Podcast YouTube",
       "source_type": "youtube",
       "title": "AI Just Did a Decade of Math in a Month - Paul Christiano",
@@ -1072,7 +1216,7 @@
       "source_type": "rss",
       "title": "Come for the Games, Stay for the Community With GeForce NOW",
       "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-      "summary": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Am",
+      "summary": "Get the Latest GFN News at GeForceNOW.com Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds ex",
       "published_at": "2026-11-26T14:00:22+00:00",
       "first_seen_at": "2026-11-26T19:57:39.879684+00:00"
     },
@@ -6257,154 +6401,6 @@
       "published_at": "2026-10-27T14:41:25+00:00",
       "details": "When we talk about working remotely, we take a lot of things for granted, especially reliable internet and power. But sometimes, working remotely means trying to get something done on a flight, during a long train ride, or somewhere with little or no network. I moved to the foothills of the Himalayas a year ago. I love the peace of living here, but it also comes with its own challenges, including network and power outages. Things I didn’t think about as much before are now part of planning my work. I work as a Principal Engineer at Thomson Reuters, where I spend most of my time coding and reviewing my teammates’ code. Coding agents are already a big part of my everyday workflow, which made me curious about how much of that workflow I could keep using offline.Working from the foothills of the Himalayas. Photo of my workspace. If you’re someone like me, who enjoys working with technology but also finds peace in quiet, remote places where the network doesn’t always cooperate, this article is for you. It’s also for anyone who has wondered whether a coding agent can run entirely on their laptop, with the internet switched off. I tried running a coding agent locally on my laptop to see how much work I could actually get done offline. What can we do offline? A project already on your laptop gives us plenty to work with. We can ask an agent to explain an unfamiliar function, investigate a failing test, refactor a small piece of code, or help finish a feature. These tasks can run offline when the model, project dependencies and test tools are available locally. Downloading a new package or looking something up on the web will still need a connection. Where OpenCode fitsOpenCode is an open-source coding agent that works with your project. You give it a task, and it can read files, propose edits and run commands such as the test suite. In our setup, its permission prompts let us review commands and changes before allowing them. I picked OpenCode because it lets me keep that workflow in the terminal while connecting to a model running on my own laptop. Ollama handles running the model; OpenCode handles the interaction with the project. OpenCode on my Mac, with Qwen3.5 9B selected as the local model. Open-weight models, including Qwen, make this possible: their weights, the learned parameters used to generate responses, can be downloaded and run locally. With Ollama running Qwen on the same laptop, OpenCode can send its requests to a local service. We download everything first, then disconnect the internet for the coding task. Aider is another option if you prefer a guided editing workflow; it also supports Ollama. We are using OpenCode throughout this walkthrough so that the setup and results stay consistent. OpenCode works with the project files and sends model requests to Ollama on the same laptop. Ollama runs Qwen locally.Choosing an open-source model Qwen comes in different sizes. I wanted a model we could run locally that could also use an agent’s tools. For context, here are published results for two Qwen sizes and another open-weight option, as reported in Qwen’s model card. LiveCodeBench v6 tests code generation on programming problems. BFCL-V4 evaluates function calling, which matters when a model needs to choose a tool and give it the right arguments. Higher scores are better on both. ModelLiveCodeBench v6BFCL-V4 Qwen3.5 4B 55.8 50.3 Qwen3.5 9B (used here)65.666.1 gpt-oss-20b 74.6 Not reported The above table scores reported in Qwen’s model card, not measurements from this laptop. “Not reported” means the source does not provide that score. We’re using Qwen3.5 9B for this walkthrough. Its stronger published coding and tool-calling results than the 4B variant made it a useful starting point. The table doesn’t measure laptop speed or the whole OpenCode workflow; our offline file edits and tests are the check for that. Model size and memoryModelApprox. download Qwen3.5 4B 3.3–4.0 GB Qwen3.5 9B (used here)6.6–7.6 GB Qwen3.5 27B 17–20 GB Ollama lists all available sizes; downloads vary by runtime format. Download size isn’t a RAM requirement. Voltti budgets 12–16 GB of memory for a 6.6 GB Qwen3.5 9B build. Our 64k-token OpenCode configuration may need more, so leave room for context and other apps. How OpenCode performed in benchmarks OpenCode has also been tested beyond small demos. The research preprint The Scaffold Effect in Coding Agents compared OpenCode, Goose and OpenHands-SDK on 50 Terminal-Bench Pro tasks using two cloud models. Here are the pass rates reported in Table 2. Coding agentQwen3.6 PlusMiniMax M2.5 Goose 48% [34–62%] 38% [24–52%] OpenCode50% [36–64%]46% [32–60%] OpenHands-SDK 50% [36–64%] 46% [32–60%] The brackets show 95% confidence intervals. The authors caution that most differences in pass rate were not statistically clear. The study also reported substantially higher token use for OpenCode: about 40 times Goose’s tokens per solved task. These runs used cloud APIs and different models from ",
       "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "a16z AI YouTube",
-      "source_type": "youtube",
-      "title": "The AI School Kids Love More Than Vacation | Alpha School's Joe Liemandt",
-      "url": "https://www.youtube.com/watch?v=T4u2FoIm3pw",
-      "summary": "What should school look like if AI can help students learn dramatically faster? Alpha School principal Joe Liemandt argues the answer isn’t to fill the extra time with more academics, but to redesign school around the skills traditional classrooms struggle to teach: agency, teamw",
-      "published_at": "2026-10-27T14:30:18+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "ANYbotics begins delivering ANYmal X legged robot for explosive atmospheres",
-      "url": "https://www.therobotreport.com/anybotics-begins-delivering-anymal-x-legged-robot-explosive-atmospheres/",
-      "summary": "ANYmal X is certified to operate in hazardous atmospheres. Source: ANYbotics Hazardous environments are good use cases for robots, which are expanding into new use cases. ANYbotics AG today launched ANYmal X, which it claimed is “the world’s first legged inspection robot for expl",
-      "published_at": "2026-10-27T14:29:58+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "AI in the UK: Drug Discovery, Robotics and AI Factories | NVIDIA",
-      "url": "https://www.youtube.com/watch?v=XWYMvOFMacA",
-      "summary": "From drug discovery to robotics, voice, and video, the UK’s developers, researchers, and companies are advancing AI with NVIDIA accelerated computing. We celebrate their work—and the new AI factories being built to power what comes next. 🔗 NVIDIA Commits $250 Million to Advance U",
-      "published_at": "2026-10-27T13:00:19+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Why AI Attacks Will Get Harder to Spot",
-      "url": "https://www.youtube.com/shorts/2FN80GTzhSI",
-      "summary": "The pyramid of pain, from the least to the most dangerous attackers: Base: hacktivists (most numerous) Middle: cybercriminals Top: nation state actors (fewest) Now AI is closing the gap. CrowdStrike CEO George Kurtz discusses a new type of threat: the agent state",
-      "published_at": "2026-10-27T12:50:09+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Embotech and BMW move 1M vehicles with automated driving technology",
-      "url": "https://www.therobotreport.com/embotech-bmw-move-1m-vehicles-automated-driving-technology/",
-      "summary": "A MINI autonomously rolls off a U.K. production line using Embotech technology. Source: BMW Group As vehicles come off the production line, human drivers typically need to get into each one to drive them to be parked or loaded onto trucks. Embotech and BMW today said they have mo",
-      "published_at": "2026-10-27T12:45:27+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Xpanner launches autonomous pile driver for solar farm contruction",
-      "url": "https://www.therobotreport.com/xpanner-launches-new-autonomous-pile-driver-solar-farm-contruction/",
-      "summary": "The Xpanner X1 Piling R6 is an automated pile-driving system for utility-scale solar and battery energy storage sites. | Credit: Xpanner Xpanner today announced the X1 Piling R6, a fully automated pile-driving robot built to autonomously install posts for utility-scale solar and ",
-      "published_at": "2026-10-27T11:44:30+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] Anthropic files for $2T IPO in 2 weeks: 1400% growth rate, 48% of revenue through cloud partners, 85% margin, $1B op profit in Q2, $134B cash in bank and $10B lifetime burn",
-      "url": "https://latent.space/p/ainews-anthropic-s1/",
-      "summary": "Today is one of those days that is tougher to cover for a normally-engineer audience that isn’t used to reading most S-1’s, let alone 350 pages of one of the most unusual S-1’s of all time: Better visualized: With significant operating leverage causing the first profitable quarte",
-      "published_at": "2026-10-27T07:24:59+00:00",
-      "details": "Today is one of those days that is tougher to cover for a normally-engineer audience that isn’t used to reading most S-1’s, let alone 350 pages of one of the most unusual S-1’s of all time: Better visualized: With significant operating leverage causing the first profitable quarter in Anthropic history (adjusted for $1B/quarter of SBC): The incredible efficiency story is told in two loops, and of course you know, we love loop: The pitch going forward is “virtual collaborators” (don’t say agent!) for over a billion knowledge workers by 2028: We believe we have reached an inflection point where AI systems can function as genuine collaborators in professional work. They quickly complete substantive tasks that might otherwise occupy a skilled professional for several hours, a full day, or longer. AI systems are also becoming increasingly capable of performing tasks that were previously too difficult or costly to complete or surfacing original insights and analyses.We refer to these AI systems that work alongside humans to perform complex, multi-step work at professional levels as Virtual Collaborators. Virtual Collaborators carry the access rights, system connections, and context that their organizations grant them, which allows them to function more accurately and reliably. They can navigate and use internal tools and execute workflows that span multiple steps that require sustained reasoning. Virtual Collaborators are AI designed to be embedded where work gets done, and our aim is to continue extending them to knowledge workers globally, a population that is estimated to exceed one billion in 2028. And we end with a useful map of all of Anthropic’s offerings on one screen: AI Twitter RecapTop Story: Anthropic files its S-1. Reactions and highlightsWhat happenedAnthropic publicly filed its S-1 on Monday at ~9am ET. It plans to list on Nasdaq under the ticker \"ANT,\" and the filing shows a company that has crossed into operating profitability while carrying enormous compute commitments.Lead-up. Timing was reported by The Information (@kimmonismus), Fox Business (@negligible_cap) and Bloomberg (@kimmonismus). The IPO itself had been expected around Nov 9 (@kimmonismus). Official filing. Anthropic announced the filing with the standard registration disclaimer (@AnthropicAI). The EDGAR link was posted by @rishdotblog, and the ticker was flagged by @kimmonismus. Revenue. Revenue went from $41M in 2023 to $16.3B in H1 2026, roughly 14x year over year. Q2 alone was $11.6B, up 1,368% YoY (@futurenomics, @kimmonismus). Profitability. Q2 operating profit was $974M. H1 operating cash flow was +$3.9B. The headline $80.7B H1 net loss includes $81.1B of non-cash charges tied to financial instruments (@kimmonismus). Capital efficiency. Anthropic has raised $141.1B in aggregate. It holds $112.4B in cash plus $19.3B in short-term investments. Implied lifetime burn is about $9.7B (@SemiAnalysis_), which SemiAnalysis called \"likely the most efficient scaling of a business in the history of capitalism.\" Compute commitments. Non-cancelable commitments run deep into the next decade (@scaling01). They include up to $120.5B for NVIDIA-powered compute through SpaceXAI, under agreements extending into 2029 (@kimmonismus). Pre-training delay. Anthropic disclosed it recently delayed pre-training of a new frontier model (@scaling01). Anchor investor. Altimeter said it will participate \"majorly\" in the IPO on top of its existing stake (@altcap). Key numbers (facts from the filing vs. derived estimates)Gross margin trajectory (@jaminball): 2023: 37% 2024: −95% 2025: 40% H1 2025: 12% H1 2026: 85% Jamin Ball's summary of the filing (@jaminball): Revenue growth above 1,000% YoY in the last quarter. 21% free-cash-flow margin over the last six months. Less than $10B burned in total to reach more than $16B in quarterly revenue. He also cited a $16.8B Q3 figure that has been widely reported but is not in the S-1 (@jaminball). Cash and burn figures don't agree across accounts. SemiAnalysis puts burn at $9.7B; Austen Allred puts it at $9.4B. Cash is quoted as ~$132B (futurenomics) or $134B \"today\" (Ball). Austen claims $6.7B of positive cumulative FCF from 2023 to June 2026 and $575M/month of current FCF (@Austen). That sits awkwardly next to a $9.4B lifetime burn, so treat derived cash-flow figures with caution. How the $141B raise breaks down (@jaminball): About $128.6B of preferred stock proceeds. $11.3B of convertible notes from Amazon and Google issued in 2023–2025. About $5B has converted. The remaining $6.2B of principal carries a $108.6B fair-value liability, because it converts at $2–5/share versus a ~$59 Series H price. The convertibles are effectively ~1.8B shares, not debt, and that mark-to-market drives most of the GAAP loss. Remaining pieces: ~$0.6B of SAFEs/common and ~$0.7B from pre-2023 rounds. Distribution through cloud marketplaces (@Bensign, @saranormous): 48% of H1 2026 revenue (about $7.8B) flowed through Bedrock, Vertex and Azur",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-      "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-      "summary": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Google DeepMind Research",
-      "source_type": "rss",
-      "title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations",
-      "url": "https://deepmind.google/research/publications/279443/",
-      "summary": "",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "first_seen_at": "2026-11-01T00:10:34.476408+00:00"
-    },
-    {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "Early progress on accelerating drug development with Claude",
-      "url": "https://www.anthropic.com/research/early-progress-drug-development",
-      "summary": "Over the past several months, we’ve partnered with six organizations to accelerate curing disease. We’ve also started drug discovery efforts of our own, including programs for rare childhood forms of muscular dystrophy. In this post, we provide an update on our progress.",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Anthropic News",
-      "source_type": "rss",
-      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "summary": "",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "How Check Point accelerates vulnerability research with Daybreak",
-      "url": "https://openai.com/index/check-point-daybreak",
-      "summary": "With OpenAI Daybreak, Check Point speeds up the research behind new security protections, enabling its analysts to turn vulnerability intelligence into customer defenses faster.",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "How AI agents shape experts’ judgment calls",
-      "url": "https://www.anthropic.com/research/agents-judgment-calls",
-      "summary": "In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "Discovering and exploiting vulnerabilities in critical, real-world software with Claude",
-      "url": "https://www.anthropic.com/research/discovering-vulnerabilities-with-claude",
-      "summary": "Over the past few months, we’ve used an unreleased, internal research model to find critical vulnerabilities in some of the world’s most widely used software, such as browsers and operating systems. In this post, we share details of five attack chains, which led to remote code ex",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Lex Fridman Podcast",
-      "source_type": "rss",
-      "title": "#503 – AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory",
-      "url": "https://lexfridman.com/podcast/",
-      "summary": "Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier-Stokes, the quasi-Riemann hypothesis, the unique games conjecture and hundreds of ",
-      "published_at": "2026-10-26T22:52:28+00:00",
-      "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_math_ai_crisis.mp3",
-      "details": "Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier-Stokes, the quasi-Riemann hypothesis, the unique games conjecture and hundreds of other problems. Ankur Moitra is a mathematician at MIT (visiting the Institute for Advanced Study in Princeton) working in theoretical computer science, who can speak to the unique games conjecture, complexity theory and the mathematics of how AI learns. Steven Brunton is a mathematician and fluid dynamics expert at UW, who can speak to Navier-Stokes, turbulence and machine learning for fluid dynamics. Alex Kontorovich is a mathematician at Rutgers specializing in number theory, who can speak to the Riemann hypothesis, Lean and machine-checked proofs. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep503-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/math-ai-crisis-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Ankur’s Website: https://people.csail.mit.edu/moitra/ Alex’s X: https://x.com/AlexKontorovich Alex’s Website: https://sites.math.rutgers.edu/~alexk/ Steven’s X: https://x.com/eigensteve Steven’s YouTube: https://youtube.com/@Eigensteve Steven’s Website: https://eigensteve.com Lean: https://lean-lang.org/ SPONSORS: To support this podcast, check out our sponsors & get discounts: Wispr Flow: AI-powered voice dictation app. Go to https://wisprflow.ai/lex Fin: AI agent for customer service. Go to https://fin.ai/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinkLMNT.com/lex Blitzy: AI agent for large enterprise codebases. Go to https://blitzy.com/lex Shopify: Sell stuff online. Go to https://shopify.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (01:58) – Sponsors, Comments, and Reflections (09:53) – Crisis moment in mathematics (18:10) – Will AI “solve” mathematics? (34:21) – Can AI create new math? (1:13:53) – Riemann hypothesis (1:37:45) – Navier-Stokes (2:03:42) – How nature computes (2:12:35) – Unique Games Conjecture and complexity theory (2:27:28) – How mathematicians think (2:41:05) – Is math invented or discovered? (2:47:13) – Can AI solve P vs NP? (2:57:28) – Why LLMs work so well (3:11:54) – Problems AI can’t solve yet (3:16:23) – Grigori Perelman (3:25:41) – Advice for young people",
-      "dedupe_key": "podcast:93b8aa2118df1646042e7a0035815baf15d15f88",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
-    },
-    {
-      "source": "Lex Fridman YouTube",
-      "source_type": "youtube",
-      "title": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory | Lex Fridman Podcast #503",
-      "url": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
-      "summary": "Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier-Stokes, the quasi-Riemann hypothesis, the unique games conjecture and hundreds of ",
-      "published_at": "2026-10-26T22:51:51+00:00",
-      "first_seen_at": "2026-10-27T00:31:16.993334+00:00"
     },
     {
       "source": "Qoder Blog",
