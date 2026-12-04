@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T10:40:55.971265+00:00",
+  "updated_at": "2026-12-04T19:34:32.109860+00:00",
   "count": 700,
-  "new_count": 513,
+  "new_count": 511,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,82 @@
   ],
   "items": [
     {
+      "source": "Z.ai Release Notes",
+      "source_type": "rss",
+      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/release-notes/new-released",
+      "summary": "Follow along with updates across Z.AI’s models",
+      "published_at": "2026-12-04T19:34:57.570224+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:c9ff80a7952c956ea1c5a995c8062775b01044f2b763755c5d8e652d176029c7",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://www.youtube.com/watch?v=fJ9ikum0zaA",
+      "summary": "Artificial Analysis rebuilt its Intelligence Index around four equally weighted areas: coding, science, knowledge work, and general capability. Evaluations with private test sets or held-out answers now account for 60% of v5. We asked cofounders Micah Hill-Smith and George Camero",
+      "published_at": "2026-12-04T18:58:54+00:00",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://www.latent.space/podcast",
+      "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happen",
+      "published_at": "2026-12-04T18:24:42+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2423f-00a7-7042-b956-6713ad184f55/01a2423f-05b8-7308-935e-96da0562ee6c.mp3",
+      "details": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private. The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison. New since recording. Artificial Analysis launched Tokedex, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode. If you can watch, see the annotated episode on YouTube for the cost breakdown, the investment deck and the robot-arm demo. In the episode Why cheaper tokens can make for a more expensive agent run What a single Intelligence Index score hides How to publish examples while keeping scoring tasks private When more reasoning buys a better answer Why the harness matters when comparing two models How AA-Briefcase grades an investment-committee deck Why Artificial Analysis keeps training data sales out of its benchmarking business What changes when a physics benchmark lets models run code When you want 20, 200 or 2,000 tokens per second How to benchmark models on your own workload What it takes for a model to write “Hello World” with a real robot arm Sponsored by Deepgram Deepgram. Context is everything. Chapters 0:00 Introduction1:48 Deepgram3:33 Cold open4:25 The cost of a task11:14 Inside the index15:22 Model personality25:01 Private test sets30:03 Training to the test38:33 Reasoning effort44:11 Reference harnesses50:02 Gateways & budgets58:33 Briefcase1:05:10 Evaluator independence1:08:13 Building index v51:23:33 Progress over time1:30:59 The cost frontier1:37:43 Decision models1:46:03 Custom evals1:54:13 Robotics2:01:18 What to measure next",
+      "dedupe_key": "podcast:cb08aa13664e1ec49369ee348e2fefb3152f5ce1",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+      "summary": "Ode thinks there’s room to build a trillion-dollar services business with AI. So Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that idea. Swyx and I sat down with Eddie Siegel, Ode’s CTO and cofounder, and Hugh Wimberly, a staff ",
+      "published_at": "2026-12-04T17:34:33+00:00",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+    },
+    {
+      "source": "IEEE Spectrum Robotics",
+      "source_type": "rss",
+      "title": "Video Friday: The Robot You’ll Want to Hug",
+      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.Humanoids 2026: 6–9 December 2026, S",
+      "published_at": "2026-12-04T17:00:01+00:00",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+    },
+    {
+      "source": "Google Research Blog",
+      "source_type": "rss",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "summary": "General Science",
+      "published_at": "2026-12-04T16:05:12+00:00",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "summary": "",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+    },
+    {
       "source": "MiniMax Blog",
       "source_type": "rss",
       "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
@@ -72,16 +148,6 @@
       "summary": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained.",
       "published_at": "2026-12-04T12:00:00+00:00",
       "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
-    },
-    {
-      "source": "Z.ai Release Notes",
-      "source_type": "rss",
-      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
-      "url": "https://docs.z.ai/release-notes/new-released",
-      "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-04T10:41:23.959766+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:dd122f9047735009fd2dc8b489e5ddd89e7c149fe0df3bfdd831ad6ea0cf4a72",
-      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
     },
     {
       "source": "MiniMax Blog",
@@ -122,6 +188,15 @@
       "details": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started asking it the questions he would normally ask a coworker. A surprising amount of the answer was already in Slack. That’s the easiest way into this episode. The more interesting question is what happens when the same bot joins a Slack thread with your coworkers, comes to a meeting, and can pick up the work afterward. We sat down with Matt and Lauren Tan (@poteto) at AI Engineer CODE to see how far they’ve pushed that idea in Grok Bot 1.0. If you can watch, see the annotated video on YouTube for the meeting demo, Matt’s changelog clips, and the original charts from Lauren’s talk. A bot gets a seat in the meeting Lauren gives an example from client engineering. Say she’s working on performance and misses a meeting where someone proposes a speedup. A bot sitting in on the call can pick up the idea, recognize why it matters to her work, and bring it back to her. That last step is what makes the meeting demo worth watching. Once you know what a person is working on, you have a reason to pay attention to one sentence in a 45-minute meeting. Matt takes it a step further. One bot can look for feedback on X and hand it to a second bot that kicks off cloud coding agents in Cursor Projects. The handoff matters because the bot can go from answering a question to assigning a piece of work in the tools the team already uses. What do you do with 11,000 pull requests? Lauren’s team merged about 11,000 PRs in October. She estimates that less than a fifth went toward new features. Most of the work went into bugs, polish, reliability, and speed. Her CODE talk shows the volume alongside the revert rate and app-performance measurements. Those are the numbers I’d want to see before getting excited about the PR count on its own. In the episode 11,000 merged PRs in a month and the revert rate behind the number What a bot can do after joining your Slack thread or team call Why a skill should restate the task before it gets to work Blind comparisons and rubrics for grading agent skills What the harness still owns as the models get better What a dedicated computer gives an always-on agent How real workflows become Grok Bot changelog videos Thanks to Jira from Atlassian for supporting this episode. Grok Bot 1.0 · Lauren’s AI Engineer CODE talk · Matt and Sarah on developer videos 0:00 Cold open0:20 Grok Bot’s road to 1.04:30 Meet Lauren Tan and Matt Palmer7:20 Team Bots in Slack11:32 The Grok Bot changelogs13:57 A bot joins the call15:27 11,000 pull requests and the revert rate17:22 Making a skill restate the task24:20 Optimizing skills with SkillOpt26:56 Blind comparisons and skill evals31:32 What the harness owns34:25 Two bots and one pull request44:00 A bot with its own computer58:08 Rebuilding Cursor on Dune1:01:10 How feedback reaches the team",
       "dedupe_key": "podcast:abeef3a7738c6dbc690dacdb71f17cf193ab8487",
       "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
     },
     {
       "source": "Hugging Face Blog",
@@ -651,7 +726,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -3095,6 +3170,15 @@
       "summary": "",
       "published_at": "2026-11-15T01:05:37+00:00",
       "first_seen_at": "2026-11-15T17:32:16.392024+00:00"
+    },
+    {
+      "source": "Google DeepMind Research",
+      "source_type": "rss",
+      "title": "AutoHoney: Automating, Deploying and Evaluating Scheming Honeypots Across Production Codebases",
+      "url": "https://deepmind.google/research/publications/249748/",
+      "summary": "",
+      "published_at": "2026-11-15T00:00:00+00:00",
+      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
     },
     {
       "source": "No Priors YouTube",
@@ -6318,89 +6402,6 @@
       "summary": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
       "published_at": "2026-10-28T13:15:00+00:00",
       "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "The future of the firm",
-      "url": "https://openai.com/index/the-future-of-the-firm",
-      "summary": "How AI might enter the org chart—beneath, beside, and between us.",
-      "published_at": "2026-10-28T10:00:00+00:00",
-      "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Legora is building the agentic operating system for legal work",
-      "url": "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-      "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-      "published_at": "2026-10-28T09:30:00+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Legora is building the agentic operating system for legal work",
-      "url": "https://openai.com/index/legora",
-      "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-      "published_at": "2026-10-28T09:30:00+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] Anthropic ends Coding Interviews: \"Hunger beats tenure\"",
-      "url": "https://latent.space/p/ainews-anthropic-ends-coding-interviews-hunger-beats-tenure/",
-      "summary": "Several midsize headlines today; on top of some impressive Math verification, Google Genie and Artificial Analysis and FrontierCode all shipped major version bumps of their top offerings, all of which have been AINews title stories in the past, but are mostly annual incremental i",
-      "published_at": "2026-10-28T08:50:30+00:00",
-      "details": "Several midsize headlines today; on top of some impressive Math verification, Google Genie and Artificial Analysis and FrontierCode all shipped major version bumps of their top offerings, all of which have been AINews title stories in the past, but are mostly annual incremental improvements. Past guest Felix Reiseberg gets the headline today for coming out and charting the path forward for junior engineers: “Hunger beats tenure”This month, I laid the traditional coding interview to rest. As a hiring manager at Anthropic, I stopped asking candidates to do them… …There’s no more point in giving you a little React challenge than there is in quizzing people about assembly; Claude is now better at both. Our most impactful builders are successful regardless of how good they are at these tests. Enough said. His advice for juniorsPick business impact over backlog: In pre-AI-coding 2011, Patrick McKenzie wrote “engineers are hired to create business value, not to program things.” Pick a radical idea: Come up with a few ideas that would, if successful, dramatically improve the chances that your organization achieves those goals. Be ambitious! Build it over a weekend: I have seen small groups and solo engineers fly past the usual process of writing product requirements documents (PRDs), getting buy-in, and lobbying for time with designers or product managers by building a working prototype. Focus on one good idea: In my experience, junior people often make the mistake of cramming multiple ideas into a single prototype, hiding three excellent ideas among 20 bad ones. Lean into your fresh perspective: If you’re working on something user-facing, you have a unique amount of empathy for users and thus a much better sense for how the product works or doesn’t work for them. Well said, Felix! Get web search results as clean, structured Markdown, using roughly 50% fewer tokens than JSON on average. Easily integrate Markdown search results into your AI workflows across 100+ SerpApi APIs!swyx’s commentary: we’re proud to work with AI native sponsors that you can use in your engineering workflows! Check out the token savings of Markdown - from 361k tokens to 38k for Google properties!AI Twitter RecapGenie 4: DeepMind's Real-Time World Model Adds Audio, Physics and Gemini PlanningLaunch: Google DeepMind introduced Genie 4, its \"most realistic and interactive world model yet.\" Users can explore generated environments in real time and steer events, camera angles and actions with text (GDM, Sundar Pichai, Demis Hassabis). Architecture: The model is built on Gemini Omni. Gemini runs in the loop to plan multi-step events and keep scenes coherent (features, Eli Collins). Native audio: It generates ambient sound, music and real-time dialogue with characters, a first for Genie (Shlomi Fruchter). Physics and photorealism: DeepMind claims aerodynamics, collisions and natural human motion. Genie 3's worlds were \"too static,\" and Genie 4 responds to prompted events mid-generation (Fruchter). Robotics angle: DeepMind positions Genie 4 as a step toward safe virtual environments for testing agents and robots. Demos: Gemini 3.8 Flash decomposes tasks, checks each step and replans as the scene changes. A Gemini 4 Argon + Genie 4 experiment simulates an Apollo humanoid playing checkers (summary). Availability: The research preview is open to trusted testers now. Google AI Ultra subscribers will get access next via Project Genie, followed by early-access partners through the Gemini API and AI Studio, which marks Genie's first API availability (Logan Kilpatrick, waitlist). Early-access impressions: Users with early access describe prompting a \"neogothic brutalist city,\" then adding dragons and an NPC live. They call it \"not flawless\" but a large leap over Genie 3 (Ethan Mollick, venturetwins, Riley Goodside). AI for Math and Science: CFSG Formalized, ETH Disproof ClaimsAxiom formalizes CFSG: Axiom announced a complete Lean auto-formalization of the Classification of Finite Simple Groups. The original proof spans about 15,000 pages across roughly 500 papers by more than 100 mathematicians (Axiom, Kevin Weil). Process: An agent swarm produced about 50M lines of Lean in 24 days. Agents claimed tasks, reviewed each other's work and merged through GitHub, with human guidance, and reportedly fixed hundreds of errata in the published proof (omarsar0, kimmonismus). Context: Researchers note it displaces the four-color theorem as the largest computer-verified proof. Few humans understand the full CFSG proof (hyhieu226, Stella Biderman). Exponential Time Hypothesis: OpenAI announced new results in harmonic analysis, complexity theory and QFT, including a claimed refutation of ETH, with materials in its openai/math repo (Romain Huet, Dan). Anthropic's parallel claim: Anthropic reportedly says Claude independently disproved ETH, finding the key algorithm on Oct 16 with \"14M output tokens and no human input.\" PSI also claims progress on five open quantum physics ",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "How AI Is Advancing Human Health",
-      "url": "https://www.youtube.com/watch?v=QqeKRvAkIc8",
-      "summary": "In her special address at NVIDIA GTC Berlin, Kimberly Powell, Vice President of Healthcare and Life Sciences at NVIDIA, explored how digital health agents are reaching national scale, how AI factories are speeding up drug discovery from research to clinic, and how robotic systems",
-      "published_at": "2026-10-28T00:45:39+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "The Scientific Revolution Happened in a Filthy City - Kyle Harper",
-      "url": "https://www.youtube.com/shorts/uXRcpSXIunA",
-      "summary": "",
-      "published_at": "2026-10-28T00:36:59+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "Anthropic News",
-      "source_type": "rss",
-      "title": "AI for Science expands to foundations and institutions",
-      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-      "summary": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
-      "published_at": "2026-10-28T00:00:00+00:00",
-      "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
-    },
-    {
-      "source": "The Robot Report YouTube",
-      "source_type": "youtube",
-      "title": "Percepto Axion Video",
-      "url": "https://www.youtube.com/watch?v=UHX8J2L4vBg",
-      "summary": "Demo of the Percepto Axion AI interface for drone inspection data.",
-      "published_at": "2026-10-27T21:22:16+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "How Anthropic ships Claude with Claude: Separating the Brain from the Hands",
-      "url": "https://latent.space/p/opus55/",
-      "summary": "Watch the full episode on YouTube As we learned from the Anthropic S-1 filings yesterday, the lab has some of the highest revenue and research efficiency in human history, particularly with -126% loss to 19% GAAP profit turnaround in the last year. The company credits this to the",
-      "published_at": "2026-10-27T18:53:10+00:00",
-      "details": "Watch the full episode on YouTube As we learned from the Anthropic S-1 filings yesterday, the lab has some of the highest revenue and research efficiency in human history, particularly with -126% loss to 19% GAAP profit turnaround in the last year. The company credits this to their two core loops: Improvement and Investment: Today we go inside how Anthropic works. Now the dust has settled on Opus 5.5 and it has lasted a month as the generally accepted #1 LLM in the world, we dive into its launch, and how Anthropic ships Claude with Claude with Katelyn Lesse and Angela Jiang, heads of Engineering and Product respectively. The team is working under two kinds of pressure. The models are getting more capable, which makes safe deployment and access decisions harder. At the same time, usage is growing fast enough that ordinary infrastructure choices—like how much CPU an API consumes—become strategic. Those problems meet in the product choices that reach developers. A model launch is also an API launch Anthropic's Opus 5.5 launch emphasizes both model quality and cost. We discuss feedback that the previous Opus generations were be too verbose, alongside the need for stronger intelligence per dollar. Anthropic says the new model costs less to run than its predecessor; the exact saving depends on the workload and its use of cached context. The less visible launch work involves changes to how people integrate the API. One example we discuss is protecting model reasoning against extraction used for distillation. Preserving thinking blocks across turns helps address this, but a new requirement can also break a customer's existing harness. Katelyn also describes what being part of early access programs actually looks like in practice: Customers run evaluations in their own harnesses, report surprising behavior, and sometimes pass along less formal impressions. The useful part is not just a benchmark score: it is seeing the model in environments and tasks Anthropic's own products do not cover. As we have said for 4 straight years now on the podcast, having good evals is golden.The brain and the hands Our favorite mental model in the episode is the distinction between an agent's brain and its hands. In Managed Agents, Anthropic separates the session log and harness from the sandbox that executes code. The harness can persist while an execution environment is created when needed; a failed sandbox does not have to take the whole agent session with it. We covered this in the Thariq pod: Claude Code’s Next Era — Thariq Shihipar, Anthropic — Latent SpaceShipping Opus/Sonnet 5.5, Mods, Plugins, Projects, Tag while Pacing the Frontier Latent Space The same separation gives security a useful architectural property. If generated code runs in a sandbox that never receives a service credential, there is no credential in that sandbox for the code to read. The episode describes credentials held separately and attached through a proxy, alongside controls on where sandbox traffic can go. Anthropic's containment write-up describes the wider set of isolation and network controls used across its products. The distinction matters for performance too. The guests say an earlier approach put the whole coding agent in a sandbox behind an API. Starting the environment and agent added work before the first response; if the sandbox disappeared, so did the running agent. Separating the pieces allowed the platform to pursue lower latency and better reliability while keeping execution isolated. It is a helpful lens for anyone designing an agent runtime. Ask which parts need to survive, which parts execute untrusted work, and which secrets actually need to be present where code runs. The implementation will differ between products, but those questions remain useful. An agent that helps another agent remember Managed Agents also provides a base for experiments in memory and multi-agent workflows. Dreaming is simply implemented as one agent inspecting another agent's prior work and writing memories back. That makes the feature an example of building a higher-level behavior out of the same underlying managed-agent primitives. Their account of the roadmap is more nuanced than a list of features. Memory and learning remain important, but the team says more of its immediate attention has moved to safety as model launches have become harder. They also discuss keeping the base harness relatively simple, while letting developers experiment with verifiers, parallel agents and other strategies on top. Ideas mentioned for future platform capabilities should be treated as plans, not shipped promises. The conversation about evaluations follows naturally. A harness is an application, but improving one starts to resemble research: pick a goal, measure behavior, inspect failures, and iterate. The guests and hosts discuss using models to help build and analyze evaluations, while retaining enough judgment to decide whether the evaluation reflects a real user's job. Show",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
     },
     {
       "source": "Qoder Blog",
