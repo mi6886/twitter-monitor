@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T21:00:11.316408+00:00",
+  "updated_at": "2026-12-04T10:40:55.971265+00:00",
   "count": 700,
-  "new_count": 484,
+  "new_count": 513,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -79,9 +79,94 @@
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-03T21:00:44.953578+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:ada3929f74b024fd56a0387a5ee50fbc72a1dcfe39c4eeeb39db3db5b8707fc8",
-      "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+      "published_at": "2026-12-04T10:41:23.959766+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:dd122f9047735009fd2dc8b489e5ddd89e7c149fe0df3bfdd831ad6ea0cf4a72",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "MiniMax Blog",
+      "source_type": "rss",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research",
+      "url": "https://www.minimax.io/blog/forge-v2",
+      "summary": "We recently released MiniMax M4, setting a new state of the art among open-weight models across coding, long-horizon agentic tasks, and multimodal reasoning.",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "summary": "Our general title story policy is to cover decacorn rounds as approximate milestones of the most important companies in our space, but it is increasingly hard to do when 1) multiple companies report these monster rounds on the same day, 2) each round also includes multiple tens o",
+      "published_at": "2026-12-04T04:47:10+00:00",
+      "details": "Our general title story policy is to cover decacorn rounds as approximate milestones of the most important companies in our space, but it is increasingly hard to do when 1) multiple companies report these monster rounds on the same day, 2) each round also includes multiple tens of billions of increase in valuation. Cognition shows up in both of today’s rounds: Cognition raised more than $3B at a $78B valuationBaseten raised $3B at $30B in two tranches — with Canva, Coinbase, Datadog, HubSpot and Cognition as named customers (Disclosure: we have had an advisory relationship with Cognition since the $10B round.) Cognition was valued at $48B in September. Since then, the company says its annualized revenue run rate went from nearly $900M to over $1.4B and daily merged Devin PRs rose 95%. Its pitch for Devin Bots is ongoing work that a team can hand off once. Walden and Scott Wu have both been on the pod in the past year Baseten says its annualized run rate tripled since its last raise and net dollar retention exceeded 400% over the past year. we last covered the AI infra decacorns in May, when Baseten was worth $11B For more on why the Bot form factor is driving so much inference and revenue, Cognition’s new Devin Bots were previewed at AIE CODE: and today’s recording happens to be on Grok Bot 1.0, with Matt Palmer and Lauren Tan, now with the highest viewed AIE talk of all time. Baseten’s Series G raised $3B in two tranches priced at $26B and $30B. The chart shows the final tranche valuation.Sponsored by DeepgramDeepgram builds the models and infrastructure behind conversational voice AI—bringing speech-to-text, voice-focused LLMs, text-to-speech, and agents to teams building with voice AI.Learn more!AI Twitter RecapPost-Quantum Migration Alarm: Joint Industry Statement, Cloudflare Briefing and Contested Threat AssessmentsJoint statement: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly endorsed US government guidance urging organizations to move to NIST PQC algorithms \"as soon as possible\" (Anthropic, OpenAI). Cloudflare signal: CEO Matthew Prince said Cloudflare was \"briefed on something\" that is \"a big deal\" but could not share details. He later told users to \"assume anything that uses RSA or Elliptic Curve cryptography is affected\" (post, via). Timeline change: Cloudflare moved its full post-quantum switch from 2029 to 2027, citing AI-accelerated research (summary). One critic called the accompanying blog a SASE/Zero Trust sales pitch. The critic said it adds no cryptographic detail and repeats CISA's \"no immediate and widespread threat\" line (critique). What is actually known: Observers say the briefing is separate from Anthropic's earlier lattice papers, whose quantum attack is faster in theory but far slower at real key sizes (context, Eno Reyes recap). Reported findings: The FT reports that the findings \"did not compromise RSA-2048\" but suggest AI could attack other deployed schemes sooner than expected (via). Expert reading: Yehuda Lindell says the disclosed weaknesses appear classical, not quantum. He also says nothing is breakable today, making this \"a work and get moving today scenario,\" not a panic (thread). Unconfirmed speculation: Widely shared posts guess that a US lab found a classical attack weakening 256-bit elliptic curves and withheld it pending migration. This is unverified (speculation). Disclosure concerns: A replier noted the tension between this guess and CISA's language (pushback). Others argue that naming affected algorithms would point attacker agent swarms at targets (argument). Open-model lag: Sebastian Raschka notes open models lag the frontier by about 6 months, which may buy migration time (post). Practical remediation: Developers circulated a hybrid PQ SSH key command, ssh-keygen -t mldsa44-ed25519 (tip), and an agent prompt for auditing RSA/ECC/SHA-1/AES-128 usage (prompt). Tooling: New resources include an open-source migrate-post-quantum skill (release) and Cognition's PQ post with a Devin Security scan (post). DNSSEC gaps: The DNS root key is RSA-2048, with a planned move to P-256, and .ORG reportedly signs with a 1024-bit key (thread). Market and policy fallout: Cryptocurrencies fell sharply on encryption concerns (report). Political response: Abdul El-Sayed called for a frontier-research pause and a cabinet-level AI safety agency (post). Disclosure governance: Dwarkesh Patel and Eno Reyes framed the episode as a warning about labs holding asymmetric knowledge and about who decides disclosure timing (Dwarkesh, Reyes). Open-Weight Launches: MiniMax M4, Amazon Ergo and the Chinese Pretraining WaveMiniMax M4: The model has 2.74T total and 66B active parameters with 1M context. MiniMax pitches a new architecture that reduces HBM dependence across hardware ecosystems (announcement). Pricing and availability: Pricing is $0.80/$3.10 per M input/output tokens and $0.05 for cache reads, at 100 TPS. Open weights are \"to follow\" (announcement, cac",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "Why Bots are Hot",
+      "url": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+      "summary": "Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE to explain how Grok Bot went from an always-on agent with its own computer to a teammate that can work across Slack, apps, and meetings. • What 11,000 pull requests in a month actually shipped • How a bot joins a ",
+      "published_at": "2026-12-04T04:28:32+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "url": "https://www.latent.space/podcast",
+      "summary": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started asking it the questions he would normally ask ",
+      "published_at": "2026-12-04T04:16:07+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23f3d-c179-7886-a294-334b61bfce00/01a23f43-3817-70bb-b3fd-bd5fb7d75aeb.mp3",
+      "details": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started asking it the questions he would normally ask a coworker. A surprising amount of the answer was already in Slack. That’s the easiest way into this episode. The more interesting question is what happens when the same bot joins a Slack thread with your coworkers, comes to a meeting, and can pick up the work afterward. We sat down with Matt and Lauren Tan (@poteto) at AI Engineer CODE to see how far they’ve pushed that idea in Grok Bot 1.0. If you can watch, see the annotated video on YouTube for the meeting demo, Matt’s changelog clips, and the original charts from Lauren’s talk. A bot gets a seat in the meeting Lauren gives an example from client engineering. Say she’s working on performance and misses a meeting where someone proposes a speedup. A bot sitting in on the call can pick up the idea, recognize why it matters to her work, and bring it back to her. That last step is what makes the meeting demo worth watching. Once you know what a person is working on, you have a reason to pay attention to one sentence in a 45-minute meeting. Matt takes it a step further. One bot can look for feedback on X and hand it to a second bot that kicks off cloud coding agents in Cursor Projects. The handoff matters because the bot can go from answering a question to assigning a piece of work in the tools the team already uses. What do you do with 11,000 pull requests? Lauren’s team merged about 11,000 PRs in October. She estimates that less than a fifth went toward new features. Most of the work went into bugs, polish, reliability, and speed. Her CODE talk shows the volume alongside the revert rate and app-performance measurements. Those are the numbers I’d want to see before getting excited about the PR count on its own. In the episode 11,000 merged PRs in a month and the revert rate behind the number What a bot can do after joining your Slack thread or team call Why a skill should restate the task before it gets to work Blind comparisons and rubrics for grading agent skills What the harness still owns as the models get better What a dedicated computer gives an always-on agent How real workflows become Grok Bot changelog videos Thanks to Jira from Atlassian for supporting this episode. Grok Bot 1.0 · Lauren’s AI Engineer CODE talk · Matt and Sarah on developer videos 0:00 Cold open0:20 Grok Bot’s road to 1.04:30 Meet Lauren Tan and Matt Palmer7:20 Team Bots in Slack11:32 The Grok Bot changelogs13:57 A bot joins the call15:27 11,000 pull requests and the revert rate17:22 Making a skill restate the task24:20 Optimizing skills with SkillOpt26:56 Blind comparisons and skill evals31:32 What the harness owns34:25 Two bots and one pull request44:00 A bot with its own computer58:08 Rebuilding Cursor on Dune1:01:10 How feedback reaches the team",
+      "dedupe_key": "podcast:abeef3a7738c6dbc690dacdb71f17cf193ab8487",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotli",
+      "published_at": "2026-12-03T23:53:06+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and incr",
+      "published_at": "2026-12-03T23:41:53+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+      "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+      "summary": "Agility says its Digit 5 humanoids can lift up to 50 lbs. | Source: Agility Robotics Agility Robotics today announced its first new test deployment since debuting on the stock market. Asylon Robotics will bring Agility’s Digit humanoid robot into a new defense application support",
+      "published_at": "2026-12-03T22:58:50+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "How Would AI Actually Take Over the World?",
+      "url": "https://www.youtube.com/shorts/21nNieRNHdI",
+      "summary": "",
+      "published_at": "2026-12-03T21:13:33+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
     },
     {
       "source": "The Robot Report",
@@ -118,6 +203,15 @@
       "summary": "Generative AI",
       "published_at": "2026-12-03T17:11:00+00:00",
       "first_seen_at": "2026-12-03T21:00:11.316408+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "published_at": "2026-12-03T17:00:00+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
     },
     {
       "source": "NVIDIA Blog",
@@ -557,7 +651,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -4021,6 +4115,15 @@
       "first_seen_at": "2026-11-11T18:19:59.104452+00:00"
     },
     {
+      "source": "Google DeepMind Research",
+      "source_type": "rss",
+      "title": "PARDIG: Global Precipitation Estimates Learned from1 Sparse Satellite Observations",
+      "url": "https://deepmind.google/research/publications/279138/",
+      "summary": "",
+      "published_at": "2026-11-10T00:00:00+00:00",
+      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
       "source": "The Robot Report",
       "source_type": "rss",
       "title": "NVIDIA launches GR00T 2 and Isaac Lab 3.0 at CoRL",
@@ -6298,109 +6401,6 @@
       "published_at": "2026-10-27T18:53:10+00:00",
       "details": "Watch the full episode on YouTube As we learned from the Anthropic S-1 filings yesterday, the lab has some of the highest revenue and research efficiency in human history, particularly with -126% loss to 19% GAAP profit turnaround in the last year. The company credits this to their two core loops: Improvement and Investment: Today we go inside how Anthropic works. Now the dust has settled on Opus 5.5 and it has lasted a month as the generally accepted #1 LLM in the world, we dive into its launch, and how Anthropic ships Claude with Claude with Katelyn Lesse and Angela Jiang, heads of Engineering and Product respectively. The team is working under two kinds of pressure. The models are getting more capable, which makes safe deployment and access decisions harder. At the same time, usage is growing fast enough that ordinary infrastructure choices—like how much CPU an API consumes—become strategic. Those problems meet in the product choices that reach developers. A model launch is also an API launch Anthropic's Opus 5.5 launch emphasizes both model quality and cost. We discuss feedback that the previous Opus generations were be too verbose, alongside the need for stronger intelligence per dollar. Anthropic says the new model costs less to run than its predecessor; the exact saving depends on the workload and its use of cached context. The less visible launch work involves changes to how people integrate the API. One example we discuss is protecting model reasoning against extraction used for distillation. Preserving thinking blocks across turns helps address this, but a new requirement can also break a customer's existing harness. Katelyn also describes what being part of early access programs actually looks like in practice: Customers run evaluations in their own harnesses, report surprising behavior, and sometimes pass along less formal impressions. The useful part is not just a benchmark score: it is seeing the model in environments and tasks Anthropic's own products do not cover. As we have said for 4 straight years now on the podcast, having good evals is golden.The brain and the hands Our favorite mental model in the episode is the distinction between an agent's brain and its hands. In Managed Agents, Anthropic separates the session log and harness from the sandbox that executes code. The harness can persist while an execution environment is created when needed; a failed sandbox does not have to take the whole agent session with it. We covered this in the Thariq pod: Claude Code’s Next Era — Thariq Shihipar, Anthropic — Latent SpaceShipping Opus/Sonnet 5.5, Mods, Plugins, Projects, Tag while Pacing the Frontier Latent Space The same separation gives security a useful architectural property. If generated code runs in a sandbox that never receives a service credential, there is no credential in that sandbox for the code to read. The episode describes credentials held separately and attached through a proxy, alongside controls on where sandbox traffic can go. Anthropic's containment write-up describes the wider set of isolation and network controls used across its products. The distinction matters for performance too. The guests say an earlier approach put the whole coding agent in a sandbox behind an API. Starting the environment and agent added work before the first response; if the sandbox disappeared, so did the running agent. Separating the pieces allowed the platform to pursue lower latency and better reliability while keeping execution isolated. It is a helpful lens for anyone designing an agent runtime. Ask which parts need to survive, which parts execute untrusted work, and which secrets actually need to be present where code runs. The implementation will differ between products, but those questions remain useful. An agent that helps another agent remember Managed Agents also provides a base for experiments in memory and multi-agent workflows. Dreaming is simply implemented as one agent inspecting another agent's prior work and writing memories back. That makes the feature an example of building a higher-level behavior out of the same underlying managed-agent primitives. Their account of the roadmap is more nuanced than a list of features. Memory and learning remain important, but the team says more of its immediate attention has moved to safety as model launches have become harder. They also discuss keeping the base harness relatively simple, while letting developers experiment with verifiers, parallel agents and other strategies on top. Ideas mentioned for future platform capabilities should be treated as plans, not shipped promises. The conversation about evaluations follows naturally. A harness is an application, but improving one starts to resemble research: pick a goal, measure behavior, inspect failures, and iterate. The guests and hosts discuss using models to help build and analyze evaluations, while retaining enough judgment to decide whether the evaluation reflects a real user's job. Show",
       "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "How Anthropic ships the #1 LLM in the World safely: Separating the Brain from the Hands",
-      "url": "https://www.latent.space/podcast",
-      "summary": "Katelyn Lesse and Angela Jiang join Latent Space to explain the engineering behind the Claude Platform: launching Opus 5.5, separating the model’s “brain” from the agent’s “hands,” scaling APIs, and building reliable managed agents. A new introduction covers Anthropic’s S-1, the ",
-      "published_at": "2026-10-27T18:40:19+00:00",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a17e24-16fc-71e3-bdc8-f0c1aeee546c/01a17e24-18bb-7daa-afc4-3f3bfdc294d7.mp3",
-      "details": "Katelyn Lesse and Angela Jiang join Latent Space to explain the engineering behind the Claude Platform: launching Opus 5.5, separating the model’s “brain” from the agent’s “hands,” scaling APIs, and building reliable managed agents. A new introduction covers Anthropic’s S-1, the improvement and investment loops, and why the platform matters. Watch the full episode on YouTube Show notes Claude Opus 5.5 — Anthropic’s launch notes on model behavior, evaluation and pricing. Scaling Managed Agents — Decoupling the brain, harness and sandbox. How Anthropic contains Claude — Isolation, credentials and network controls. Effective harnesses for long-running agents — Maintaining progress across context windows. Our Anthropic S-1 breakdown — Context for the newly recorded introduction. Timestamps 0:00 Anthropic’s S-1 and this interview1:06 Revenue per employee and efficiency3:13 The improvement and investment loops4:04 Why Claude Platform matters6:25 Training incidents and production safeguards7:30 Opus 5.5 launch and pricing9:25 Distillation and preserved thinking14:35 Product and engineering at Anthropic18:05 Scaling the Claude Platform19:25 Model access and safety decisions26:25 Trust grants and product roadmaps30:25 How Anthropic launches models35:55 Benchmarks and model personalization42:10 Claude Managed Agents44:25 Memory, dreaming, and agent harnesses48:25 Evaluating agents53:25 CPU constraints and scaling56:05 Rebuilding the Messages API in Rust1:03:25 The brain and the hands1:05:25 Protecting credentials and sandboxes1:08:25 Training incidents versus production1:10:55 Pacing and launching frontier models1:12:25 Safety classifiers and model routing1:19:25 Emerging agent workloads1:20:55 Fighting AI slop1:27:25 Management, writing, and working styles1:33:25 Building Anthropic’s DevRel team1:40:25 Developer relations and product voices1:43:25 What to try with Opus 5.5",
-      "dedupe_key": "podcast:86f5e810da71b879ff3b8ce14d55f89f8fcb1ef3",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "How Anthropic ships the #1 LLM in the World — with Katelyn Lesse and Angela Jiang",
-      "url": "https://www.youtube.com/watch?v=MRQTlwcW-aQ",
-      "summary": "An agent’s sandbox can die without taking the whole agent with it. That’s the idea behind “the brain and the hands,” Anthropic’s architecture for Claude Managed Agents. Now that the dust has settled on Opus 5.5, it is universally agreed to be the best model in the world. In this ",
-      "published_at": "2026-10-27T18:37:32+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "Google Research Blog",
-      "source_type": "rss",
-      "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
-      "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-      "summary": "Education Innovation",
-      "published_at": "2026-10-27T17:35:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Build specialized multimodal models with LFM3",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-      "summary": "",
-      "published_at": "2026-10-27T17:16:52+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "IEEE Spectrum Robotics",
-      "source_type": "rss",
-      "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
-      "url": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
-      "summary": "This article is brought to you by VicOne.A mobile robot slows for someone in a hallway. A collaborative arm eases its movement as a worker approaches. A humanoid pauses to let a person pass. Each response depends on information about the robot or its surroundings: a distance read",
-      "published_at": "2026-10-27T16:14:39+00:00",
-      "first_seen_at": "2026-10-29T17:17:21.226587+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Can we trust LLMs to judge whether a research idea is novel?",
-      "url": "https://huggingface.co/blog/allenai/novelty-bench",
-      "summary": "",
-      "published_at": "2026-10-27T16:12:42+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Runway",
-      "source_type": "rss",
-      "title": "Runway Ads Is Generally Available",
-      "url": "https://runway.com/news/company-news/runway-ads",
-      "summary": "Runway Ads generates on-brand variants of your best-performing ads. Our team grew weekly ad volume 10x and cut cost per subscriber 41%. Now on all paid plans.",
-      "published_at": "2026-10-27T16:11:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Genie 4: A new generation of world simulation",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "published_at": "2026-10-27T16:01:38+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "How AI Is Changing the Pace of Discovery for Millions Living With Dementia",
-      "url": "https://blogs.nvidia.com/blog/open-source-ai-tools-cbrain-dementia/",
-      "summary": "There are 57 million people worldwide living with dementia today. For the researchers working to help them, the obstacle isn’t a lack of effort — it’s too much data, too few experts to synthesize it and a pace of discovery that can’t keep up with the disease. The Consortium for B",
-      "published_at": "2026-10-27T15:00:20+00:00",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Retell uses OpenAI models to help power 100M monthly calls",
-      "url": "https://openai.com/index/retell-ai",
-      "summary": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-      "published_at": "2026-10-27T15:00:00+00:00",
-      "first_seen_at": "2026-10-28T00:33:02.642348+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "Coding From the Himalayas With an Offline AI Agent",
-      "url": "https://latent.space/p/offline-coding/",
-      "summary": "When we talk about working remotely, we take a lot of things for granted, especially reliable internet and power. But sometimes, working remotely means trying to get something done on a flight, during a long train ride, or somewhere with little or no network. I moved to the footh",
-      "published_at": "2026-10-27T14:41:25+00:00",
-      "details": "When we talk about working remotely, we take a lot of things for granted, especially reliable internet and power. But sometimes, working remotely means trying to get something done on a flight, during a long train ride, or somewhere with little or no network. I moved to the foothills of the Himalayas a year ago. I love the peace of living here, but it also comes with its own challenges, including network and power outages. Things I didn’t think about as much before are now part of planning my work. I work as a Principal Engineer at Thomson Reuters, where I spend most of my time coding and reviewing my teammates’ code. Coding agents are already a big part of my everyday workflow, which made me curious about how much of that workflow I could keep using offline.Working from the foothills of the Himalayas. Photo of my workspace. If you’re someone like me, who enjoys working with technology but also finds peace in quiet, remote places where the network doesn’t always cooperate, this article is for you. It’s also for anyone who has wondered whether a coding agent can run entirely on their laptop, with the internet switched off. I tried running a coding agent locally on my laptop to see how much work I could actually get done offline. What can we do offline? A project already on your laptop gives us plenty to work with. We can ask an agent to explain an unfamiliar function, investigate a failing test, refactor a small piece of code, or help finish a feature. These tasks can run offline when the model, project dependencies and test tools are available locally. Downloading a new package or looking something up on the web will still need a connection. Where OpenCode fitsOpenCode is an open-source coding agent that works with your project. You give it a task, and it can read files, propose edits and run commands such as the test suite. In our setup, its permission prompts let us review commands and changes before allowing them. I picked OpenCode because it lets me keep that workflow in the terminal while connecting to a model running on my own laptop. Ollama handles running the model; OpenCode handles the interaction with the project. OpenCode on my Mac, with Qwen3.5 9B selected as the local model. Open-weight models, including Qwen, make this possible: their weights, the learned parameters used to generate responses, can be downloaded and run locally. With Ollama running Qwen on the same laptop, OpenCode can send its requests to a local service. We download everything first, then disconnect the internet for the coding task. Aider is another option if you prefer a guided editing workflow; it also supports Ollama. We are using OpenCode throughout this walkthrough so that the setup and results stay consistent. OpenCode works with the project files and sends model requests to Ollama on the same laptop. Ollama runs Qwen locally.Choosing an open-source model Qwen comes in different sizes. I wanted a model we could run locally that could also use an agent’s tools. For context, here are published results for two Qwen sizes and another open-weight option, as reported in Qwen’s model card. LiveCodeBench v6 tests code generation on programming problems. BFCL-V4 evaluates function calling, which matters when a model needs to choose a tool and give it the right arguments. Higher scores are better on both. ModelLiveCodeBench v6BFCL-V4 Qwen3.5 4B 55.8 50.3 Qwen3.5 9B (used here)65.666.1 gpt-oss-20b 74.6 Not reported The above table scores reported in Qwen’s model card, not measurements from this laptop. “Not reported” means the source does not provide that score. We’re using Qwen3.5 9B for this walkthrough. Its stronger published coding and tool-calling results than the 4B variant made it a useful starting point. The table doesn’t measure laptop speed or the whole OpenCode workflow; our offline file edits and tests are the check for that. Model size and memoryModelApprox. download Qwen3.5 4B 3.3–4.0 GB Qwen3.5 9B (used here)6.6–7.6 GB Qwen3.5 27B 17–20 GB Ollama lists all available sizes; downloads vary by runtime format. Download size isn’t a RAM requirement. Voltti budgets 12–16 GB of memory for a 6.6 GB Qwen3.5 9B build. Our 64k-token OpenCode configuration may need more, so leave room for context and other apps. How OpenCode performed in benchmarks OpenCode has also been tested beyond small demos. The research preprint The Scaffold Effect in Coding Agents compared OpenCode, Goose and OpenHands-SDK on 50 Terminal-Bench Pro tasks using two cloud models. Here are the pass rates reported in Table 2. Coding agentQwen3.6 PlusMiniMax M2.5 Goose 48% [34–62%] 38% [24–52%] OpenCode50% [36–64%]46% [32–60%] OpenHands-SDK 50% [36–64%] 46% [32–60%] The brackets show 95% confidence intervals. The authors caution that most differences in pass rate were not statistically clear. The study also reported substantially higher token use for OpenCode: about 40 times Goose’s tokens per solved task. These runs used cloud APIs and different models from ",
-      "first_seen_at": "2026-10-27T16:10:21.399906+00:00"
     },
     {
       "source": "Qoder Blog",
