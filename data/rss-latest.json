@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T02:55:54.026400+00:00",
+  "updated_at": "2026-12-05T19:02:35.114323+00:00",
   "count": 700,
-  "new_count": 508,
+  "new_count": 505,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,33 @@
   ],
   "items": [
     {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "How to choose the right perception for mobile robots",
+      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "summary": "3D lidar can provide a greater range for large warehouses. | Source: Orbbec Mobile robot perception is a system design decision. A warehouse vehicle traveling through open aisles needs different information from a robot approaching a charging dock or positioning a gripper. Range ",
+      "published_at": "2026-12-05T16:01:05+00:00",
+      "first_seen_at": "2026-12-05T19:02:35.114323+00:00"
+    },
+    {
+      "source": "MiniMax Blog",
+      "source_type": "rss",
+      "title": "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off? - MiniMax Research",
+      "url": "https://www.minimax.io/blog/finance-last-exam",
+      "summary": "Co-created with ~40 senior financial practitioners, Finance Last Exam (FLE) v1.0 evaluates 8 frontier models across 5 institutional verticals, 28 long-horizon workflows, 1,335 atomic checks, and 89 hard red-line gates.",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "first_seen_at": "2026-12-05T19:02:35.114323+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "first_seen_at": "2026-12-05T19:02:35.114323+00:00"
+    },
+    {
       "source": "Z.ai Release Notes",
       "source_type": "rss",
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
@@ -83,6 +110,15 @@
       "published_at": "2026-12-05T02:53:58+00:00",
       "details": "Jared Kaplan has published Anthropic’s pretraining-loss curve, from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in. Well, now it has. Full-size chart from Anthropic Unlike MAI, who used OpenAI’s test set with permission, Anthropic used its own codebase, so you cannot put the two curves on the same scale. However, they are “close enough”. Anthropic does this while having clear reservations about overly fixating on pretraining loss. Per the chart, Sonnet 3.5, 3.6 and 3.7 had nearly identical pretraining loss, but on Anthropic’s version of the Epoch Capabilities Index, which combines scores across tasks, they went 130 → 133 → 140 because the base model stayed put but the post-training improved. They also note that governing model training based on FLOP count would have been ineffective, with most 2026 Claude models falling under the SB 53 bar that was being proposed previously. View post on X ↗AI News for 12/3/2026-12/4/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapQwen4-35B-A3B: Open-Weight Launch and Day-0 EcosystemRelease: Alibaba released Qwen4-35B-A3B under Apache 2.0. It is a native multimodal MoE with 35B total and 3B active parameters and a 1M-token native context. Alibaba says it beats dense Qwen3.8-27B and matches Qwen3.8-Flash-Next at roughly one-third the size. Architecture: Gated DeltaNet runs in 30 of 40 layers and Qwen Sparse Attention in the other 10 (@rasbt). The MoE uses 256 experts with 8 active per token (@ben_burtenshaw). True size: Artificial Analysis counts a 20B n-gram embedding plus a 2B MTP module, for 57B parameters in total (AA). That makes it roughly twice as large on disk as Inkling 2 Mini (@teortaxesTex). Pricing: Alibaba Cloud charges $0.06 per 1M input tokens and $0.003 per 1M cache-hit tokens. Output is $0.36 per 1M according to AA, while Arena cites $0.48. Independent evals: AA scores it 25 on the Intelligence Index, which it calls the best result under 150B total and under 5B active parameters. That is 5 points ahead of Inkling 2 Mini, Nanbeige4.3-33B and Qwen3.8-27B. Gains and regressions: The model gains 16 points on Terminal-Bench 4.1 and 10 on CritPt v2. HLE-Diamond falls 4 points. Cost: It costs $0.55 per task, about 6x less than Qwen3.8-27B. Agent Arena: It ranks #11 among open models and #46 overall with 1087 points. That matches Qwen3.8-Max (1088) at $0.10 vs $1.67 median cost per task (Arena). Qwen's own comparison: Alibaba reports 61.8 vs 58.7 for Qwen3.8-Flash-Next on DeepSWE, though the new model still trails Flash-Next on Terminal-Bench (@kimmonismus). Social claim: A widely shared post called it \"Opus 4.8-level\" (@Layton_Gott). This is an unverified opinion. Local performance: On a DGX Spark with llama.cpp at Q4_K_M, it generated about 55 tok/s vs 11.5 for Qwen3.8-27B (4.8x) and processed prompts 2.5x faster. Memory: Peak RAM was 32.5 GB vs 20.2 GB (@rasbt). Most of the extra ~12 GB is the n-gram table, which llama.cpp's lazy mode can push to SSD (follow-up). Speculative decoding: MTP works best with 2 draft tokens on the Spark (~34% speedup) and 3 on M5 silicon (@mervenoyann). Day-0 serving support: vLLM: Validated on single B300, GB200 and H200 GPUs, plus AMD MI355X with MXFP4 experts. The n-gram table lives in host RAM (vLLM). RL rollouts: A SkyRL + vLLM + Megatron stack produced bitwise-identical rollout and trainer logprobs, with 0 mismatches out of 682,536 across 10 DAPO steps. Other runtimes: Support also shipped for transformers, llama.cpp and oMLX (Hugging Face) and Ollama (Ollama). Fine-tuning: TRL supports SFT, DPO, GRPO and distillation for the new architecture (TRL). Quantization and adaptation: Unsloth: GGUFs run in 18 GB of RAM (Unsloth). UD-Q4_K_XL scores 95.0% vs 95.3% for BF16 on a 300-question mix (@danielhanchen). 12 GB variant: A 12 GB VRAM quant is available for vLLM (@norpadon). Harness adapters: HF is training adapters for Pi, Hermes, OpenCode, OMP and Codex on its harder UltraTerminal-Hard RL environments (@yb2698). Cyber recipe: HF published an open RL recipe for defensive cyber tasks on 2× H200 (@ben_burtenshaw). New Models and Developer PlatformsMiniMax M4: The new flagship is a 2.74T-total, 66B-active MoE that uses sparse attention in all 68 attention layers. Claimed results: It scores 47 on the AA Intelligence Index, tying Kimi K3.1 Pro at $1.74 vs $3.68 per task. Terminal-Bench 4.1 rose from 2% to 56% (AA). Weights: Closed at launch. MiniMax plans a release after internal and third-party safety evaluations. Pricing: $0.80 input, $0.05 cached input and $3.10 output per 1M tokens. Hardware: MiniMax reports 1,589 tok/s per Huawei Ascend 950DT chip at 100 tok/s per user, benchmarked against InferenceX NVIDIA b",
       "first_seen_at": "2026-12-05T02:55:54.026400+00:00"
+    },
+    {
+      "source": "Anthropic News",
+      "source_type": "rss",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "first_seen_at": "2026-12-05T19:02:35.114323+00:00"
     },
     {
       "source": "The Robot Report",
@@ -137,10 +173,10 @@
       "source_type": "rss",
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "url": "https://www.latent.space/podcast",
-      "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happen",
+      "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@_micah_h) and George Cameron (@grmcameron) what happens once",
       "published_at": "2026-12-04T18:24:42+00:00",
       "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2423f-00a7-7042-b956-6713ad184f55/01a2423f-05b8-7308-935e-96da0562ee6c.mp3",
-      "details": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private. The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison. New since recording. Artificial Analysis launched Tokedex, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode. If you can watch, see the annotated episode on YouTube for the cost breakdown, the investment deck and the robot-arm demo. In the episode Why cheaper tokens can make for a more expensive agent run What a single Intelligence Index score hides How to publish examples while keeping scoring tasks private When more reasoning buys a better answer Why the harness matters when comparing two models How AA-Briefcase grades an investment-committee deck Why Artificial Analysis keeps training data sales out of its benchmarking business What changes when a physics benchmark lets models run code When you want 20, 200 or 2,000 tokens per second How to benchmark models on your own workload What it takes for a model to write “Hello World” with a real robot arm Sponsored by Deepgram Deepgram. Context is everything. Chapters 0:00 Introduction1:48 Deepgram3:33 Cold open4:25 The cost of a task11:14 Inside the index15:22 Model personality25:01 Private test sets30:03 Training to the test38:33 Reasoning effort44:11 Reference harnesses50:02 Gateways & budgets58:33 Briefcase1:05:10 Evaluator independence1:08:13 Building index v51:23:33 Progress over time1:30:59 The cost frontier1:37:43 Decision models1:46:03 Custom evals1:54:13 Robotics2:01:18 What to measure next",
+      "details": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@_micah_h) and George Cameron (@grmcameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private. The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison. New since recording. Artificial Analysis launched Tokedex, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode. If you can watch, see the annotated episode on YouTube for the cost breakdown, the investment deck and the robot-arm demo. In the episode Why cheaper tokens can make for a more expensive agent run What a single Intelligence Index score hides How to publish examples while keeping scoring tasks private When more reasoning buys a better answer Why the harness matters when comparing two models How AA-Briefcase grades an investment-committee deck Why Artificial Analysis keeps training data sales out of its benchmarking business What changes when a physics benchmark lets models run code When you want 20, 200 or 2,000 tokens per second How to benchmark models on your own workload What it takes for a model to write “Hello World” with a real robot arm Sponsored by Deepgram Deepgram. Context is everything. Chapters 0:00 Introduction1:48 Deepgram3:33 Cold open4:25 The cost of a task11:14 Inside the index15:22 Model personality25:01 Private test sets30:03 Training to the test38:33 Reasoning effort44:11 Reference harnesses50:02 Gateways & budgets58:33 Briefcase1:05:10 Evaluator independence1:08:13 Building index v51:23:33 Progress over time1:30:59 The cost frontier1:37:43 Decision models1:46:03 Custom evals1:54:13 Robotics2:01:18 What to measure next",
       "dedupe_key": "podcast:cb08aa13664e1ec49369ee348e2fefb3152f5ce1",
       "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
     },
@@ -784,7 +820,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Danger of AI Superintelligence | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -6370,42 +6406,6 @@
       "summary": "Symbotic’s recent quarterly filing lists its largest customer, together with affiliates, as “Customer A,” and the annual report names that customer as Walmart. Customer A supplied 90.5% of revenue in the quarter that ended June 27, 2026. Symbotic reported $720.8 million in revenu",
       "published_at": "2026-10-28T18:40:57+00:00",
       "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
-    },
-    {
-      "source": "Boston Dynamics YouTube",
-      "source_type": "youtube",
-      "title": "The gripper sucks #bostondynamics #robot",
-      "url": "https://www.youtube.com/shorts/5bvjSRy76GM",
-      "summary": "This gripper sucks—literally. Stretch's vacuum gripper uses individually actuated cups to handle a range of boxes with ease. See what makes the cut, so you can avoid your own frightful freight mismatches this Halloween!",
-      "published_at": "2026-10-28T17:23:07+00:00",
-      "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "summary": "",
-      "published_at": "2026-10-28T17:00:58+00:00",
-      "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Warp Sciences emerges from stealth, to apply robotics to drug research",
-      "url": "https://www.therobotreport.com/warp-sciences-emerges-stealth-apply-robotics-drug-research/",
-      "summary": "Warp Sciences plans to create chemistry infrastructure for sovereign biotech. Source: deni AI, Adobe Stock Warp Sciences last week emerged from stealth with $215 million in funding to create infrastructure that enables biotech and pharmaceutical companies to discover new medicine",
-      "published_at": "2026-10-28T16:28:48+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "GitHub Universe 2026: Evolving every layer of the stack",
-      "url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/",
-      "summary": "Our jobs as developers are changing. In a couple of years, we’ve gone from writing every line of code to working with AI assistants to orchestrating fleets of agents. But the goal hasn’t changed: ship completed software work. A feature, a bug fix, a security fix. Completed work, ",
-      "published_at": "2026-10-28T16:09:28+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
     },
     {
       "source": "Qoder Blog",
