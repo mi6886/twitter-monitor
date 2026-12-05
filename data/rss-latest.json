@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T19:34:32.109860+00:00",
+  "updated_at": "2026-12-05T02:55:54.026400+00:00",
   "count": 700,
-  "new_count": 511,
+  "new_count": 508,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -70,9 +70,58 @@
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-04T19:34:57.570224+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:c9ff80a7952c956ea1c5a995c8062775b01044f2b763755c5d8e652d176029c7",
-      "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
+      "published_at": "2026-12-05T02:56:22.352227+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:ba2db1b45ac496cf96d84bda8958e27b7ab886a637351997e893f1a7a6efdd22",
+      "first_seen_at": "2026-12-05T02:55:54.026400+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "summary": "Jared Kaplan has published Anthropic’s pretraining-loss curve, from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in. Well, now it has. ",
+      "published_at": "2026-12-05T02:53:58+00:00",
+      "details": "Jared Kaplan has published Anthropic’s pretraining-loss curve, from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in. Well, now it has. Full-size chart from Anthropic Unlike MAI, who used OpenAI’s test set with permission, Anthropic used its own codebase, so you cannot put the two curves on the same scale. However, they are “close enough”. Anthropic does this while having clear reservations about overly fixating on pretraining loss. Per the chart, Sonnet 3.5, 3.6 and 3.7 had nearly identical pretraining loss, but on Anthropic’s version of the Epoch Capabilities Index, which combines scores across tasks, they went 130 → 133 → 140 because the base model stayed put but the post-training improved. They also note that governing model training based on FLOP count would have been ineffective, with most 2026 Claude models falling under the SB 53 bar that was being proposed previously. View post on X ↗AI News for 12/3/2026-12/4/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapQwen4-35B-A3B: Open-Weight Launch and Day-0 EcosystemRelease: Alibaba released Qwen4-35B-A3B under Apache 2.0. It is a native multimodal MoE with 35B total and 3B active parameters and a 1M-token native context. Alibaba says it beats dense Qwen3.8-27B and matches Qwen3.8-Flash-Next at roughly one-third the size. Architecture: Gated DeltaNet runs in 30 of 40 layers and Qwen Sparse Attention in the other 10 (@rasbt). The MoE uses 256 experts with 8 active per token (@ben_burtenshaw). True size: Artificial Analysis counts a 20B n-gram embedding plus a 2B MTP module, for 57B parameters in total (AA). That makes it roughly twice as large on disk as Inkling 2 Mini (@teortaxesTex). Pricing: Alibaba Cloud charges $0.06 per 1M input tokens and $0.003 per 1M cache-hit tokens. Output is $0.36 per 1M according to AA, while Arena cites $0.48. Independent evals: AA scores it 25 on the Intelligence Index, which it calls the best result under 150B total and under 5B active parameters. That is 5 points ahead of Inkling 2 Mini, Nanbeige4.3-33B and Qwen3.8-27B. Gains and regressions: The model gains 16 points on Terminal-Bench 4.1 and 10 on CritPt v2. HLE-Diamond falls 4 points. Cost: It costs $0.55 per task, about 6x less than Qwen3.8-27B. Agent Arena: It ranks #11 among open models and #46 overall with 1087 points. That matches Qwen3.8-Max (1088) at $0.10 vs $1.67 median cost per task (Arena). Qwen's own comparison: Alibaba reports 61.8 vs 58.7 for Qwen3.8-Flash-Next on DeepSWE, though the new model still trails Flash-Next on Terminal-Bench (@kimmonismus). Social claim: A widely shared post called it \"Opus 4.8-level\" (@Layton_Gott). This is an unverified opinion. Local performance: On a DGX Spark with llama.cpp at Q4_K_M, it generated about 55 tok/s vs 11.5 for Qwen3.8-27B (4.8x) and processed prompts 2.5x faster. Memory: Peak RAM was 32.5 GB vs 20.2 GB (@rasbt). Most of the extra ~12 GB is the n-gram table, which llama.cpp's lazy mode can push to SSD (follow-up). Speculative decoding: MTP works best with 2 draft tokens on the Spark (~34% speedup) and 3 on M5 silicon (@mervenoyann). Day-0 serving support: vLLM: Validated on single B300, GB200 and H200 GPUs, plus AMD MI355X with MXFP4 experts. The n-gram table lives in host RAM (vLLM). RL rollouts: A SkyRL + vLLM + Megatron stack produced bitwise-identical rollout and trainer logprobs, with 0 mismatches out of 682,536 across 10 DAPO steps. Other runtimes: Support also shipped for transformers, llama.cpp and oMLX (Hugging Face) and Ollama (Ollama). Fine-tuning: TRL supports SFT, DPO, GRPO and distillation for the new architecture (TRL). Quantization and adaptation: Unsloth: GGUFs run in 18 GB of RAM (Unsloth). UD-Q4_K_XL scores 95.0% vs 95.3% for BF16 on a 300-question mix (@danielhanchen). 12 GB variant: A 12 GB VRAM quant is available for vLLM (@norpadon). Harness adapters: HF is training adapters for Pi, Hermes, OpenCode, OMP and Codex on its harder UltraTerminal-Hard RL environments (@yb2698). Cyber recipe: HF published an open RL recipe for defensive cyber tasks on 2× H200 (@ben_burtenshaw). New Models and Developer PlatformsMiniMax M4: The new flagship is a 2.74T-total, 66B-active MoE that uses sparse attention in all 68 attention layers. Claimed results: It scores 47 on the AA Intelligence Index, tying Kimi K3.1 Pro at $1.74 vs $3.68 per task. Terminal-Bench 4.1 rose from 2% to 56% (AA). Weights: Closed at launch. MiniMax plans a release after internal and third-party safety evaluations. Pricing: $0.80 input, $0.05 cached input and $3.10 output per 1M tokens. Hardware: MiniMax reports 1,589 tok/s per Huawei Ascend 950DT chip at 100 tok/s per user, benchmarked against InferenceX NVIDIA b",
+      "first_seen_at": "2026-12-05T02:55:54.026400+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Put the right intelligence in the right place",
+      "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+      "summary": "The Robot Report Podcast · Put the right intelligence in the right place In Episode 273 of The Robot Report Podcast, we talk with Nagesh Puppala, the general manager of Physical AI & Robotics at Intel Corporation. Nagesh Puppala is General Manager of Robotics at Intel Corporation",
+      "published_at": "2026-12-04T23:33:53+00:00",
+      "first_seen_at": "2026-12-05T02:55:54.026400+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://www.latent.space/podcast",
+      "summary": "Open video on YouTube ↗Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that bet. In this episode, we talk with Eddie Siegel, Ode’s CTO and cofou",
+      "published_at": "2026-12-04T19:48:56+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
+      "details": "Open video on YouTube ↗Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that bet. In this episode, we talk with Eddie Siegel, Ode’s CTO and cofounder, and Hugh Wimberly, a staff software engineer there, about what happens to the services business with cheap code and intelligence. Eddie and CEO Chris Taylor spent two and a half years quietly building Fractional AI. Then word got around in private equity, and in May, Anthropic chose Fractional as the team to build its new services venture around. Ode launched in July with $1.5 billion in total funding from Anthropic, Blackstone, Hellman & Friedman and other investors. A few things I didn’t expect. Ode took over a project from a services firm that had more than 30 people working on it. When it came time to hand over the source code, the firm sent a Word document. Eddie’s never seen an AI code modernization project work, but Ode’s about to take one on because the client says it’s worth over $3 billion a year to them. And Ode has no plans to build a platform. As they see it, the model is the platform. We also got into why outcome-based pricing gets messy in practice, why firms that bill by the hour are in trouble, whether Ode will start buying companies, and what kind of engineer thrives in forward deployed work. The biggest AI opportunity is stuck inside the incumbents Eddie and Chris didn’t set out to build a services company. They kept bouncing between product ideas. Whenever they looked at building something that worked across industries, they figured the labs would eventually build it themselves. If they picked one industry, they’d be up against companies that had spent decades learning how it worked, had thousands of employees and already knew all the customers. Their third cofounder, Travis May, who founded Datavant, helped them see another way in. He thought the biggest AI opportunity in healthcare was inside the giant payers and hospital systems. Those companies couldn’t build world-class applied AI teams on their own, so Fractional became that team. Eddie says he groaned at the idea of running a services business. What changed his mind was realizing how much of the work falls to the engineers inside a business, even when they have a great model to work with. Jump to the origin story discussion →Over-delivery is the sales team Fractional didn’t have connections in private equity. Then it took on a project that mattered to the CEO of its first PE-backed client. The work went well enough that the client brought it up at a board meeting. Soon the investors were calling to ask if Fractional could do the same thing for other companies in their portfolio. That’s how one project led to the next, and Ode still doesn’t have a traditional sales team. Legacy firms tend to stick to what’s in the contract. Ode gives its engineers room to work on what the client actually needs, even if that changes along the way. If the CISO won’t let them use the real data, they build the best synthetic dataset they can and keep going without extending the contract. If they find something halfway through that would make a bigger difference to the client’s bottom line, they go after it. Jump to the private equity discussion →Why Ode teamed up with a lab Staying independent was tempting. Fractional was already a great business. But Eddie wants to build a trillion-dollar services firm, and he thought he had a much better shot with a lab as a partner. Then Anthropic and Blackstone called. They were putting together a group of investors with Hellman & Friedman, and Fractional was the team they wanted to build around. Hugh thinks Anthropic captures only a small slice of the value its tokens generate. By his estimate, Ode’s current team could spend a century on the work that’s already out there. The joint venture lets Ode stay independent while working closely with Anthropic. That matters because clients count on Ode to tell them which models and tools are ready to use in their businesses. The engineers try everything, and most still find their way back to Claude Code. Jump to the Anthropic deal discussion →Not the Palantir version of an FDE Jesse Zhang wrote that a forward deployed engineer’s job is to “eat pain and excrete product.” Eddie calls that a very Palantir view of the job. Clients come to Ode with problems they couldn’t solve themselves, so the engineers expect to get stuck sometimes. When a project gets painful, the team gets together afterward to figure out what to do differently next time. As Eddie sees it, suffering isn’t the job. At Ode, they usually say “AI engineer.” A forward deployed engineer can also mean a solutions architect who configures somebody else’s software. Ode hires generalists with deep engineering experience. About half are former founders, roughly 80% have more than ten years of experience, and almost none come from servic",
+      "dedupe_key": "podcast:3a8d3a09ad4445f73ae0cf39cf9651705c77e881",
+      "first_seen_at": "2026-12-05T02:55:54.026400+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Say the US Wins the AI Race. Then What?",
+      "url": "https://www.youtube.com/shorts/ESTdF_XFAYM",
+      "summary": "",
+      "published_at": "2026-12-04T19:26:00+00:00",
+      "first_seen_at": "2026-12-05T02:55:54.026400+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+      "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+      "summary": "Inbolt’s 3D vision guidance on a UR collaborative robot arm, aiding in bolt tightening. | Source: Universal Robots Inbolt’s 3D vision software now runs directly on Universal Robots’ (UR) Gen 7 controller, eliminating the separate industrial PC the system previously required. That",
+      "published_at": "2026-12-04T19:25:21+00:00",
+      "first_seen_at": "2026-12-05T02:55:54.026400+00:00"
     },
     {
       "source": "Latent Space YouTube",
@@ -206,6 +255,15 @@
       "summary": "",
       "published_at": "2026-12-04T00:00:00+00:00",
       "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_at": "2026-12-05T02:55:54.026400+00:00"
     },
     {
       "source": "NVIDIA Blog",
@@ -726,7 +784,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Threat of Superintelligent AI | Lex Fridman Podcast #506",
+      "title": "Danger of AI Superintelligence | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -6348,60 +6406,6 @@
       "summary": "Our jobs as developers are changing. In a couple of years, we’ve gone from writing every line of code to working with AI assistants to orchestrating fleets of agents. But the goal hasn’t changed: ship completed software work. A feature, a bug fix, a security fix. Completed work, ",
       "published_at": "2026-10-28T16:09:28+00:00",
       "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-      "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-      "summary": "Developers pushed code to GitHub 17.9 billion times in the past 12 months, more than in 2024 and 2025 combined. Behind that number are developers building what interests them and what their communities need. In Nepal, one developer built a flood bulletin on GitHub Pages with veri",
-      "published_at": "2026-10-28T16:07:40+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games",
-      "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games/",
-      "summary": "NVIDIA RTX Spark powers thin and light laptops built for everything that developers, creators and gamers do. RTX Spark laptops are now available from ASUS, Dell, HP, Lenovo, Microsoft and MSI. These powerful systems combine an NVIDIA Blackwell RTX GPU and an NVIDIA Grace CPU in a",
-      "published_at": "2026-10-28T15:00:46+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-      "summary": "",
-      "published_at": "2026-10-28T14:58:17+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "a16z AI YouTube",
-      "source_type": "youtube",
-      "title": "Mark Cuban on Why AI Could Turn Solo Founders Into Trillionaires",
-      "url": "https://www.youtube.com/watch?v=5UWDUD6qaM4",
-      "summary": "Mark Cuban thinks AI could transform healthcare, but it won’t fix opaque prices and broken incentives on its own. His starting point for employers: run every benefits contract through AI and ask where you’re getting ripped off. Mark joins a16z General Partner Julie Yoo and Erik T",
-      "published_at": "2026-10-28T14:30:15+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "WorldOracle Tests Whether World Models Can Reliably Predict Real-World Executions",
-      "url": "https://www.therobotreport.com/worldoracle-tests-whether-world-models-can-reliably-predict-real-world-executions/",
-      "summary": "Key Takeaways WorldOracle is a benchmark for action-conditioned world models (ACWMs) that scores each model’s predicted rollout against the paired real-world execution, with both starting from the same initial observations and following the same action sequence. Seven representat",
-      "published_at": "2026-10-28T13:44:31+00:00",
-      "first_seen_at": "2026-10-28T16:57:29.935027+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-      "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-      "summary": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-      "published_at": "2026-10-28T13:15:00+00:00",
-      "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
     },
     {
       "source": "Qoder Blog",
