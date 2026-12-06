@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:24:00.277943+00:00",
+  "updated_at": "2026-12-06T19:01:05.109849+00:00",
   "count": 700,
   "new_count": 506,
   "sources": [
@@ -64,6 +64,36 @@
     "Coze Changelog"
   ],
   "items": [
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "summary": "Explore the 2026 Paper Index → https://lspapers.netlify.app/ We asked five people to pick one AI paper from 2026. We got four different answers. Daniel and swyx both picked Recursive Language Models, which lets a model write code to search through its own input. Rehaan picked a p",
+      "published_at": "2026-12-06T17:19:47+00:00",
+      "first_seen_at": "2026-12-06T19:01:05.109849+00:00"
+    },
+    {
+      "source": "a16z AI YouTube",
+      "source_type": "youtube",
+      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+      "summary": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed. Sam joins a16z co-founder Ben Horow",
+      "published_at": "2026-12-06T16:13:59+00:00",
+      "first_seen_at": "2026-12-06T19:01:05.109849+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://www.latent.space/podcast",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. For NeurIPS in Sydney this year, we caught up with Rehaa",
+      "published_at": "2026-12-06T05:37:01+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
+      "details": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. For NeurIPS in Sydney this year, we caught up with Rehaan Ahmad, Daniel Kim, and Lino Le Van to ask what they’d actually go back and read from 2026. The team started with readership on alphaXiv, then asked researchers what the numbers had missed. For the conference program, browse alphaXiv’s NeurIPS 2026 paper index. We started with everyone’s picks. Rehaan chose Finetuning with Sampling, a fresh look at how far supervised fine-tuning can go. Lino picked LeJEPA for its approach to learning representations. Daniel picked Recursive Language Models, which lets a model inspect long inputs with code. swyx had the same pick. Vibhu chose MiMo-V2.6 for its multi-teacher distillation and the team’s public look at a large RL run. In this episode Recursive Language Models and long inputs Finetuning with Sampling and how to choose training examples Diffusion drafting in DFlash and load-aware verification in DSpark Looped transformers and when to stop reasoning DeepSeek-V4.1-Flash and smaller KV caches The Dead Salmons test for interpretability methods One-pass generation and continuous latent diffusion Fast-WAM’s towel-folding experiment OpenResearch for running and tracking experiments Paper highlights from the episode We went through alphaXiv’s list category by category and talked about what stood out. A few are highlighted below. Agents Daniel’s Recursive Language Models pick lets a model break up a long prompt and spend more compute on the hard parts. Recursive Language Models Post-training Rehaan’s Finetuning with Sampling pick asks how far supervised fine-tuning can go when expert examples are reshaped to be closer to what the model would produce on its own. Finetuning with Sampling Inference Rehaan pairs DFlash, which uses diffusion to draft tokens, with DSpark, which adjusts how much to verify as the server gets busy. DFlash · DSpark Architectures Rehaan singles out two looped-transformer papers. Fixed-Point Reasoners explores when to stop looping, and How Much Is One Recurrence Worth? asks how much capacity you gain by reusing a layer. Fixed-Point Reasoners · How Much Is One Recurrence Worth? Open models Lino thought DeepSeek-V4.1-Flash deserved a major version bump, pointing to the causal encoder–decoder and the much smaller KV cache. DeepSeek-V4.1-Flash Interpretability and safety Lino’s Dead Salmons pick asks whether interpretability methods still find convincing patterns in an untrained network. Mind Viruses asks which ideas stick and spread when agents share memory. The Dead Salmons of AI Interpretability · Mind Viruses Diffusion and flow swyx highlights Continuous Latent Diffusion Language Model for planning text in a continuous representation. Lino picks Generative Modeling via Drifting, which moves work into training so the generator can sample in one pass. Continuous Latent Diffusion Language Model · Generative Modeling via Drifting Robotics and world models Rehaan singles out π₀.₇ for transfer across robot tasks. Lino uses Fast-WAM’s towel-folding experiment to explain why video helps during training even when the robot skips generating future frames while acting. π₀.₇ · Fast-WAM We close with what the team is building next for people who want to run and track their own experiments. OpenResearch From the pod and Paper Club We’ve covered a few of the same papers and benchmarks on the Latent Space pod and at Paper Club. On the pod. Recursive Language Models with coauthor Alex Zhang · Terminal-Bench with creators Alex Shaw and Mike Merrill · ARC-AGI-3 preview with ARC Prize’s Greg Kamradt At Paper Club. Recursive Language Models · Reinforcement Learning via Self-Distillation · Self-Distilled Reasoner in Everything Distillation · DeepSeek-V4 launch discussion Chapters 00:00 Cold open00:22 Welcome, intros & 2026 top picks02:19 The paper deluge & Top 100 methodology14:30 Agents, Recursive Language Models & alphaXiv profiles21:52 Reasoning, self-distillation & Finetuning with Sampling37:59 Inference, kernel agents & diffusion drafters49:53 Architectures: looped transformers, mHC & Mamba-354:25 Open models: DeepSeek-V4.1-Flash & Xiaomi MiMo-V2.659:00 Interpretability & safety: Dead Salmons to Mind Viruses1:06:25 Diffusion & flow models: Cola DLM & Drifting1:12:03 Robotics & world models: π₀.₇, Fast-WAM & Dyna1:20:46 OpenResearch, Society of AI Scientists & wrap",
+      "dedupe_key": "podcast:a3684e0b018c4c5dfd0c740efc33d109165a4854",
+      "first_seen_at": "2026-12-06T19:01:05.109849+00:00"
+    },
     {
       "source": "Z.ai Release Notes",
       "source_type": "rss",
@@ -838,7 +868,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Danger of Superintelligent AI | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -6375,36 +6405,6 @@
       "url": "https://www.youtube.com/shorts/Xtkj1FMqRj8",
       "summary": "",
       "published_at": "2026-10-28T22:35:04+00:00",
-      "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "Why Agents Love Supabase",
-      "url": "https://www.latent.space/podcast",
-      "summary": "I first met Paul Copplestone and Ant Wilson in Singapore, shortly after they finished YC as the hottest startup of YC S20. Six years later, we finally got them on the podcast! This is their first podcast together, after taking an open-source, fully remote company from zero to a $",
-      "published_at": "2026-10-28T19:48:05+00:00",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a1794a-94ec-7f36-ab76-412cdc9ed579/01a183eb-8968-7863-ad65-64165119cad1.mp3",
-      "details": "I first met Paul Copplestone and Ant Wilson in Singapore, shortly after they finished YC as the hottest startup of YC S20. Six years later, we finally got them on the podcast! This is their first podcast together, after taking an open-source, fully remote company from zero to a $10 billion valuation. The title is a question I wanted to understand for myself: why do agents love Supabase? There are plenty of managed databases. Postgres hosting is competitive. Being familiar to a model is useful distribution, but it doesn't explain all the work needed to turn a generated application into something that runs. But when I ran my frontier AEO tracker, it was an almost complete sweep of first choice for app backends (and in contention for managed db) for every frontier model from Astra to Fable to Muse. At Select, Supabase grouped its announcements into Build, Operate and Scale. The things that stood out to me were surprisingly practical: start a local backend without Docker, keep the desired database schema in Git, and run compute beside the database. Each removes a piece of work that developers have been doing for years. Agents make that friction harder to ignore. Watch the full conversation, including my opening commentary →Give the agent a backend it can read My favorite developer-tool announcements make me think: of course I want this today. The new alpha runtime for running Supabase locally without Docker is one of those. I use Colima rather than Docker Desktop, and even then, removing another dependency from the path to a working database is welcome. Local setup is a small part of a human developer's week; an agent that repeatedly creates and tests environments encounters it over and over. Declarative schemas are the bigger idea. The familiar SQL workflow accumulates a history: create the schema, then migrate, migrate, migrate. A declarative representation gives the agent a description of the state you want, in files it can inspect and edit alongside the application. In the commentary, I compare this to a Terraform moment for the database. Put the desired state in Git and the agent can read it, change it, fork it and work against it as part of the repository. Humans get the same advantage: the backend becomes easier to understand without reconstructing its entire history. That is the part I like most about the agent-friendly direction. These are improvements I wanted as a developer already. Making them useful to agents gives the team another reason to finish the job. Compute deserves more than a bullet point I think Supabase Compute, now in private alpha, may be undersold. An application needs somewhere to do its work as well as somewhere to store the result. Once you have a database, you still need a place to run the processes that chunk documents, generate embeddings or do other longer-running work. Paul and Ant discuss running containers close to the database. That closes a gap between getting an application started and operating it: fewer separate services to configure, connect and explain to the agent. Edge functions remain useful, but they don't cover every workload. The operating side matters too. Logs, checks, connections and context help an agent understand what it is changing. A model that can issue SQL still needs to know what the database contains, how the application uses it, and what happened when something failed. Supabase's Operate announcements are worth reading alongside the new ways to build. From prototype to petabyte The founders say Supabase is launching about five million databases a month. They are thinking about what happens if agents push that toward billions of applications. At the same time, existing customers are growing into much larger workloads. Serving more small databases and supporting a customer's increasingly large database are different engineering problems. That helps explain the breadth of the Scale announcements: OrioleDB, Multigres and the Turso acquisition. The conversation gets into the work behind the new “prototype to petabyte” positioning, including Postgres reliability and the choices involved in scaling up and scaling out. One observation from Paul and Ant is particularly interesting for anyone building developer tools: as AI-driven usage grew, they say activation and conversion improved. Their explanation is that an agent can carry a user from signup to a working setup in one flow. The person doesn't have to figure out every configuration step before seeing the application work. We also talk about the memes and community that helped Supabase grow, open-source adoption and enterprise sales, and whether agents will converge on the same application patterns. But I wanted this episode to capture the founders' chemistry as well. It is a chance to hear Paul and Ant think through the product together—and to see how much work sits behind a backend that an agent can make look easy. Show notesSupabase Compute — run workloads alongside the database. Multigres — the team",
-      "dedupe_key": "podcast:252cb7f01b5b271bd63216b0bc567a768a48d203",
-      "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Evernote turns AI-driven discovery into paid subscriptions",
-      "url": "https://openai.com/ads/customers/evernote",
-      "summary": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
-      "published_at": "2026-10-28T19:40:49+00:00",
-      "first_seen_at": "2026-11-04T01:26:52.256063+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "Why Agents Love Supabase — with Paul Copplestone and Ant Wilson",
-      "url": "https://www.youtube.com/watch?v=zHG6sAss_kE",
-      "summary": "Why do AI agents keep choosing Supabase—and what changes when the agent becomes the user? Supabase co-founders Paul Copplestone (CEO) and Ant Wilson (CTO) join swyx for their first podcast together after a $0 to $10B speedrun as the preeminent open source, fully remote Postgres p",
-      "published_at": "2026-10-28T19:34:35+00:00",
       "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
     },
     {
