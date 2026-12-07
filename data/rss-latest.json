@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T19:01:05.109849+00:00",
+  "updated_at": "2026-12-07T02:37:28.934297+00:00",
   "count": 700,
-  "new_count": 506,
+  "new_count": 505,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -64,6 +64,34 @@
     "Coze Changelog"
   ],
   "items": [
+    {
+      "source": "Cursor Changelog",
+      "source_type": "rss",
+      "title": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works. Across shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira,",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "first_seen_at": "2026-12-07T02:37:28.934297+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "summary": "Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026. It’s been 3.5 years since the Rise of the AI Engineer, and, one million AI Engineers later, I confess that I’ve become a bit disillusioned with typical AI Engineering discourse: Software engineering is solved! Or it",
+      "published_at": "2026-12-06T21:52:58+00:00",
+      "details": "Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026. It’s been 3.5 years since the Rise of the AI Engineer, and, one million AI Engineers later, I confess that I’ve become a bit disillusioned with typical AI Engineering discourse: Software engineering is solved! Or it’s not! Try my skill! It’ll change your life! Here’s our new personal agent! It’s done with taste! Introducing our {NEW_MODEL}! The numbers went up! A lot of social-media-driven hyperbole seeking adoption and validation, that nevertheless tracks real progress. At the same time, as Satya noted in our pod, where is the impact? If you’re so much more productive, why isn’t it showing up? While there’s a lot of ”Canadian Girlfriend” AI Productivity theater out there, I will defend that it -IS- showing up - in model labs that have tripled revenue per employee, in agent labs that are growing faster than any startup in history, in tiny teams like Jeff Dean’s new Discovery Loop that are nimble enough to replace git in a day. Great for them, but for the broader world, CFOs can’t show ROI on exploding AI spend, and Goldman Sachs and the Federal Reserve estimate AI lifting GDP by just 0.1% in 2026. The common answer is some kind of hot poteto blame game — “everyone is a product engineer now”, or taste is the bottleneck, understanding is the bottleneck, or ambition is the bottleneck, or, if you’re feeling particularly spicy, “LLMs and RLHF were a mistake”. It’s vibes based, which is authentic and truthful, but anecdotal, unscientific, and unserious. I would consider our field a failure if the only thing we do at AIEs is point fingers at {strawman of the day}. The Four Bounds Real “engineers” and “architects” think that what we do is sloppy by comparison. You need only look at some awesome engineering stories to remind yourself what the best engineering does: identify and break through constraints. Per Amdahl’s Law, whatever you are currently bottlenecked by is the thing that actually limits how well you can scale and grow. In classic software engineering, you typically pendulum between two “bounds” - at any given point in time you are either CPU bound (processing within your system) or I/O bound (waiting for data transfer in/out of your system). I find a system of “bounds” a useful simple mental model for quickly identifying what is holding you back. For AI Engineering, I focused on the question “when I feel that I can’t use AI to do something today, what is the reason?” I sketched out four bounds: Intelligence-bound: Models not smart enough to do a task, regardless of budget. “Even if I gave it everything it needed, could it figure it out?” With models now proving Riemann, increasingly untrue A subset of this is open-model-intelligence, which is important for the many customers for whom this is non-negotiable or very very strategic, like agent labsEfficiency-bound: It is too expensive to do a task within a realistic budget Cost can be time OR money (single agent: task cost, multi agent: tokens) Model routing and posttraining open models are a very I considered introducing a “reliability-bound” - aka “I don’t use AI because it is not reliable enough” - but this also reduces to an efficiency problem - often you can throw more agents at a problem to increase reliability, which increases cost, and then you can eval/posttrain to make more efficient. Context-bound: agent isn’t given what it needs to do a task under any budget Org-wide: RAG, knowledge graph, context layer Personal: Memory, Continual Learning Throughput-bound: agent isn’t given enough compute/infra to do ALL tasks within a realistic budget If running owned models, this is often a GPU-bound, if using closed models, then you are rate-limit-bound But also memory and CPU sandboxing are infra bounds Usually a multitenant issue, but also burstiness is useful Cerebras, Groq, Etched, Taalas, Jalapeno and other custom asics are solving tok/s throughput bounds In theory if your agent isn’t doing what you want, AI Engineers should be able to track it down to one of these, and use the standard toolkit of solutions to problem solve; or make new solutions. These are four constraints, so I originally called this my “AI Theory of Constraints”… until I researched the real Theory of Constraints. Theory of Constraints applied to AIEliyahu M. Goldratt in his 1984 book titled The Goal introduced an overall process for finding constraints, rather than a strict number of constraints: Identify the system's constraint(s). Decide how to exploit the system's constraint(s). Subordinate everything else to the above decision. Elevate the system's constraint(s). Repeat & prevent inertia (once elevated, the constraint is broken). He illustrates his concepts through a fictional factory robot automation story, but his Drum-Buffer-Rope story echoes a lot of things that we have heard from larger software factories like Uber’s merge queue problem and our popular Code Review piece: How to Kill the Code Review — Latent Spac",
+      "first_seen_at": "2026-12-07T02:37:28.934297+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Pausing AI now probably won't help alignment - Ege Erdil",
+      "url": "https://www.youtube.com/shorts/msX_xrSKo0Y",
+      "summary": "",
+      "published_at": "2026-12-06T18:56:48+00:00",
+      "first_seen_at": "2026-12-07T02:37:28.934297+00:00"
+    },
     {
       "source": "Latent Space YouTube",
       "source_type": "youtube",
@@ -868,7 +896,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.",
       "published_at": "2026-12-01T20:53:53+00:00",
@@ -4848,15 +4876,6 @@
       "first_seen_at": "2026-11-06T17:47:33.129371+00:00"
     },
     {
-      "source": "Cursor Changelog",
-      "source_type": "rss",
-      "title": "Voice Chat with Agents",
-      "url": "https://cursor.com/changelog/voice-chat",
-      "summary": "You can now talk with your agents in a realtime voice call. Describe a change out loud, ask what an agent is working on, and hear updates as the work moves forward. Voice chat works in the Agents Window, the IDE, on web, and in Cursor for iOS. Start a call When the agent is idle ",
-      "published_at": "2026-11-06T00:00:00+00:00",
-      "first_seen_at": "2026-11-07T00:57:45.441073+00:00"
-    },
-    {
       "source": "AgiBot News",
       "source_type": "rss",
       "title": "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
@@ -4864,6 +4883,15 @@
       "summary": "",
       "published_at": "2026-11-06T00:00:00+00:00",
       "first_seen_at": "2026-11-07T16:43:17.057448+00:00"
+    },
+    {
+      "source": "Cursor Changelog",
+      "source_type": "rss",
+      "title": "Voice Chat with Agents",
+      "url": "https://cursor.com/changelog/voice-chat",
+      "summary": "You can now talk with your agents in a realtime voice call. Describe a change out loud, ask what an agent is working on, and hear updates as the work moves forward. Voice chat works in the Agents Window, the IDE, on web, and in Cursor for iOS. Start a call When the agent is idle ",
+      "published_at": "2026-11-06T00:00:00+00:00",
+      "first_seen_at": "2026-11-07T00:57:45.441073+00:00"
     },
     {
       "source": "Anthropic Research",
@@ -6379,33 +6407,6 @@
       "summary": "",
       "published_at": "2026-10-29T00:00:00+00:00",
       "first_seen_at": "2026-10-30T16:55:45.298107+00:00"
-    },
-    {
-      "source": "AgiBot News",
-      "source_type": "rss",
-      "title": "AGIBOT Introduces Worken to Measure Productive Robot Work at AGIBOT Innovation Day 2026-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
-      "url": "https://agibot.com/article/231/detail/131.html",
-      "summary": "",
-      "published_at": "2026-10-29T00:00:00+00:00",
-      "first_seen_at": "2026-11-04T01:26:52.256063+00:00"
-    },
-    {
-      "source": "AgiBot News",
-      "source_type": "rss",
-      "title": "AGIBOT Unveils GO-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
-      "url": "https://agibot.com/article/231/detail/133.html",
-      "summary": "",
-      "published_at": "2026-10-29T00:00:00+00:00",
-      "first_seen_at": "2026-11-04T01:26:52.256063+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "Why COVID Was Impossible to Contain - Kyle Harper",
-      "url": "https://www.youtube.com/shorts/Xtkj1FMqRj8",
-      "summary": "",
-      "published_at": "2026-10-28T22:35:04+00:00",
-      "first_seen_at": "2026-10-29T01:01:13.017386+00:00"
     },
     {
       "source": "Qoder Blog",
