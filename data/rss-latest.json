@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T03:55:53.101475+00:00",
+  "updated_at": "2026-12-12T11:12:02.162449+00:00",
   "count": 700,
-  "new_count": 511,
+  "new_count": 501,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -64,6 +64,16 @@
     "Coze Changelog"
   ],
   "items": [
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "summary": "Today’s model launch came a bit late, but the timing was perfect: With the very mixed reviews of GPT 6.2 last month, and Neon taking significant market share, OpenAI was due for a major correction, and by all accounts it has delivered: View post on X ↗ The full details are below ",
+      "published_at": "2026-12-12T04:30:34+00:00",
+      "details": "Today’s model launch came a bit late, but the timing was perfect: With the very mixed reviews of GPT 6.2 last month, and Neon taking significant market share, OpenAI was due for a major correction, and by all accounts it has delivered: View post on X ↗ The full details are below — unlike some looksmaxxers, we would not go so far as to say that it has fully closed the gap with Gemini and Claude, but it has come a long long way, and even if the benchmarks are mostly just equalizing, the new features, from the 10x cost efficiency (visualized here): View post on X ↗ to the native audio: View post on X ↗ and native video understanding: View post on X ↗ While reviews are mixed on the new Persistent Mode, it takes a bit of relearning vs the old /goal: the new Long-running work guide is worth a read - On OpenAI’s KernelGen 1P, which asks Astra to write fast, correct kernels for custom AI hardware, going from max effort to persistent took it from 60.8% to 76.5%. Well done, and happy birthday OpenAI. AI Twitter RecapTop Story: GPT-6.3 Astra Launch and ReviewsOpenAI shipped GPT-6.3 Astra on its 11th anniversary, a few weeks after a poorly received GPT-6.2 Astra. The release combines near-frontier benchmarks, much lower cost per task, native audio/video input, a 24-hour \"persistent reasoning\" mode, and 3x subscription limits.Launch timing: A leaker with a strong track record called the release that morning and said it would be \"just\" Astra, not 6.3 Sol (@kimmonismus). Persistent reasoning surfaced in the app first (@kimmonismus). The model then appeared on Azure (@synthwavedd, @kimmonismus) and the API (@synthwavedd, @testingcatalog) before the official post (@OpenAI). It went out at 11:11 on Dec 11, OpenAI's 11th birthday (@stevenheidel). Positioning: OpenAI calls it its \"new flagship model for coding, professional work, and design\" and its \"fastest frontier model to date\" (@OpenAIDevs). Availability: Rolling out to Plus, Pro, Business, Enterprise and Edu in ChatGPT and Codex, and in the API at 6.2 pricing (@OpenAIDevs). Framed as a correction: Altman said \"clearly there was stuff people didn't like about 6.2\" (The Information via @jemimacmcevoy) and \"Please forgive us for the last model\" (@sama). Mark Chen said there is \"a lot more low hanging fruit\" left for the next release (@markchen90). Usage and pricing: 3x Astra usage on Plus, Pro and Business versus 6.2 on the same plan (@sama). API is 25% faster with unchanged pricing (@reach_vb). Usage limits were reset by 8pm PST (@thsottiaux). New persistent mode: It replaces effort levels and lets the model work on a single task for up to 24 hours (@ArtificialAnlys). Noam Brown said it runs longer \"but it leads to better outputs\" (@polynoamial). Native audio/video understanding: Willdepue called it \"4o vision complete\" (@willdepue). Official Specs and Claims (Vendor-Reported)Pricing: $8 input / $40 output per 1M tokens. Cached input $0.40/1M; cache write $10/1M (30-min) or $20/1M (12-hour) (@TheTuringPost). Above 272K input tokens the whole request is billed at $16/$60, i.e. 2x input and 1.5x output (@ArtificialAnlys). Context: 1M-token context window, 128k max output (@ValsAI). OpenAI-reported numbers (@kimmonismus summary, @reach_vb): Terminal-Bench 4.1: 67.3%, vs 65.8% for Claude Fable 5.2 and Opus 5.5, and 61.2% for Gemini 4 Neon. Terminal-Bench cost per task: $4.40 for Astra vs $49.98 for Fable. Code Migration: 89.6% vs 85.8% for Fable. Unsolved math research problems: 78.5% in persistent mode with 24h per problem, vs 67.3% at max effort. Reviewers preferred 6.3's websites over 6.2's about 4 out of 5 times. LVBench: better accuracy at ~20x lower cost per answer. Audio/video architecture (@OpenAIDevs, details): Audio is ingested directly as tokens. Video encodes consecutive frames jointly, using fewer tokens than per-frame processing. The model can revisit specific moments at a higher frame rate or inspect individual frames at higher resolution. Audio output includes speaker labels, word-level timestamps, and recognition of background sounds and tone shifts. Available in Codex, the Responses API and the Agents API (@OpenAIDevs). Ergonomics: Billed as \"a better collaborator—it communicates clearly, uses your context effectively.\" The team is explicitly asking whether it \"gets you\" better (@ericmitchellai). A team member stresses that outputs are much easier to read (@vcubingx). Launch video: The model made its own launch video (@sama, @OpenAIDevs with @dkundel). Unreleased model hint: In OpenAI's Mazda crash-can engineering post, an unreleased OpenAI model went from 0.26 to 0.52 on unseen simulation tasks while Astra stayed at ~0.21–0.25 (ThursdAI). Independent EvalsArtificial Analysis: #2 on the Intelligence Index at 64, behind Fable 5.2 (65) and ahead of Gemini 4 Neon (62); +2 over 6.2 (@ArtificialAnlys).Cost: $6.13 per task at max vs $26.54 for Fable, using ~6x fewer output tokens. Four of its effort levels sit on the cost Pareto frontier. Strengths: Leads Terminal-",
+      "first_seen_at": "2026-12-12T11:12:02.162449+00:00"
+    },
     {
       "source": "TRAE Blog",
       "source_type": "rss",
@@ -6377,15 +6387,6 @@
       "summary": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel.",
       "published_at": "2026-11-04T08:00:00+00:00",
       "first_seen_at": "2026-11-05T01:29:18.983988+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
-      "published_at": "2026-11-04T07:00:00+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
     },
     {
       "source": "Kimi Blog",
