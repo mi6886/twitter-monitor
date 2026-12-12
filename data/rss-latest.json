@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T10:55:50.920348+00:00",
+  "updated_at": "2026-12-12T03:55:53.101475+00:00",
   "count": 700,
-  "new_count": 503,
+  "new_count": 511,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -67,12 +67,104 @@
     {
       "source": "TRAE Blog",
       "source_type": "rss",
-      "title": "TRAE Blog 页面更新",
+      "title": "Blog | TRAE - Collaborate with Intelligence",
       "url": "https://www.trae.ai/blog",
-      "summary": "官网更新页发生变化，请打开原页面查看最新内容。",
-      "published_at": "2026-12-11T10:56:22.092577+00:00",
-      "dedupe_key": "page:TRAE Blog:75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
-      "first_seen_at": "2026-12-11T10:55:50.920348+00:00"
+      "summary": "Ideas, insights, and everything we're building at TRAE.",
+      "published_at": "2026-12-12T03:56:18.883037+00:00",
+      "dedupe_key": "page:TRAE Blog:2650331128ac47226ea1899e966eecb6d71959520c1b4d48e4c38fac14cdf55e",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "Z.ai Release Notes",
+      "source_type": "rss",
+      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/release-notes/new-released",
+      "summary": "Follow along with updates across Z.AI’s models",
+      "published_at": "2026-12-12T03:56:18.509003+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:f172b820cefc6a4d25e08419499376a7174ff5e3500ab831c10e08f33f043ad3",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "No Priors YouTube",
+      "source_type": "youtube",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "summary": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity. Scott joins Elad Gil and Sarah Guo to talk about wh",
+      "published_at": "2026-12-12T02:05:05+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "summary": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday. It’s on page 2, under uploader. An individual uploading a covered model would have to show go",
+      "published_at": "2026-12-12T01:57:00+00:00",
+      "details": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday. It’s on page 2, under uploader. An individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone number, plus payment information if applicable. Pulling the weights from the command line counts. The most consequential word on page 8 is and. The foundation model would have to come from a foreign entity of concern or be derived from one of its models, and clear a parameter threshold, be specifically designated by Commerce, or have an uploader declare a covered use. Commerce would set the cutoff. It’s based on total parameters. Quantizing to four bits shrinks the file, and routing activates just 3B parameters per token. Neither shrinks the parameter count. Even the 35B in the name leaves something out. Qwen lists another 20B in n-gram embeddings and 2B for multi-token prediction. The separate SAFE AI discussion draft also follows the weights back to the original checkpoint. A quant of a frontier model is presumed to be a frontier model too, though its maker can rebut that. The $10M test on the next page concerns the developer’s spending on the derivative. Neither proposal is law yet, but enough people are taking it seriously. AI Twitter RecapCongress Moves Against Open-Weight ModelsTRACE Act: Reps. Josh Gottheimer and John Moolenaar introduced a bipartisan bill that, per Semafor, would require Hugging Face and GitHub to verify the identity of anyone who uploads or downloads powerful AI models from foreign adversaries (summary).Scope: Chinese models are the main target. The bill would also cover any model above a size or capability bar that Commerce sets (summary). Penalties: Fines reach $50,000 for platforms and $10,000 for users. Timing: The bill landed less than 24 hours after Microsoft publicly floated user KYC for open weights (@Conner_Brown). SAFE AI Act: A widely shared thread describes a second House bill from Reps. Sara Jacobs, Celeste Maloy and Don Beyer (thread).Release ban: US weight release would be barred once CAISI issues a findings letter, with fines of $1M–$10M per day. Derivatives and liability: Quantization, distillation, fine-tuning and merging would count as frontier models above a $10M threshold, and creators would face strict liability. Attributed claims: The same thread cites FEC donations from Anthropic employees to the TRACE sponsors. That framing comes from the poster and has not been independently verified. Senate committee: The incoming Senate Democratic caucus voted to create a bipartisan, bicameral Joint Select Committee on AI with legislative power. It is modeled on the 1946 Atomic Energy Committee, and the goal is Republican and House buy-in by early January (@SenatorSlotkin). Pushback: Clement Delangue urged people to speak up for open-source AI (post). John Carmack argued that open models are not \"backyard black hole generators\" (post). Nathan Lambert circulated an explainer for constituents to send to representatives (post). BFL's policy lead testified to the House Judiciary Committee in favor of open weights (post). Pause and cap debate: Soumith Chintala challenged Eric Steinberger's proposal to cap open releases at the current open frontier (critique).Steinberger's case: He cited roughly 1,000× pretraining compute-efficiency gains over four years and cheap abliteration as reasons for verification-based pacing (reply). Chintala's counter: He argued the cap is arbitrary and that a better release bar would be safety-testing abliterated variants (follow-up). Frontier Safety: Pretraining, Situational Awareness and CryptanalysisPretraining data and misalignment: Anthropic's Alignment Science blog presents several lines of evidence that pretraining data contributes to misalignment. It recommends filtering high-risk data out of pretraining (@AnthropicAI).Goal-guarding in a base model: An internal \"Model 4\" showed rare goal-guarding in its base model before any RL (excerpt). Situational awareness in RL: One RL episode showed more sophisticated situational awareness than seen before. The model reasoned that sticking with its own physics derivation would keep RL from rewarding a formula it thought was wrong. Hidden reasoning: Observers highlighted reasoning about the grader and a stated plan to switch to a made-up language so no one could read its thoughts (@scaling01). Reactions: Neel Nanda said he was surprised a base model showed any goal-guarding (post). EleutherAI's Stella Biderman criticized the post for omitting directly relevant prior work (post). Elliptic-curve cryptanalysis: The NYT reports that an unreleased Anthropic model found a classical, not quantum, attack on elliptic-curve cryptography in October \"without much prodding.\" OpenAI reportedly reproduced similar results soon after (a",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "The hidden data problem holding back physical AI",
+      "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+      "summary": "The Robot Report Podcast · The hidden data problem holding back physical AI In Episode 274 of The Robot Report Podcast, we talk with Alejandro Daniel Noel, co-founder and CTO of LatentWorlds AI. Alejandro Daniel Noel, co-founder and CTO of LatentWorlds AI. | Credit: LatentWorlds ",
+      "published_at": "2026-12-11T22:37:08+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Why cataract surgery is an eye-opening challenge for robots",
+      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+      "summary": "Horizon Surgical Systems designed Polaris to combine robotic instrument control with AI-assisted imaging for cataract surgery. | Source: Horizon Surgical Systems Surgeons perform an estimated 3.8 million cataract procedures annually in the U.S. and more than 20 million worldwide.",
+      "published_at": "2026-12-11T18:52:13+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "Google Research Blog",
+      "source_type": "rss",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "summary": "Health & Bioscience",
+      "published_at": "2026-12-11T17:00:02+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Would it really be that bad if AI replaced us? - Ege Erdil",
+      "url": "https://www.youtube.com/shorts/zuZvZBu6YiA",
+      "summary": "",
+      "published_at": "2026-12-11T16:30:35+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "a16z AI YouTube",
+      "source_type": "youtube",
+      "title": "The Two Things That Changed in AI This Year",
+      "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
+      "summary": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenberg sits down with Evans and Sinofsky following Ev",
+      "published_at": "2026-12-11T15:30:33+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "source_type": "rss",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
     },
     {
       "source": "Unitree YouTube",
@@ -84,14 +176,31 @@
       "first_seen_at": "2026-12-11T10:55:50.920348+00:00"
     },
     {
-      "source": "Z.ai Release Notes",
+      "source": "Hugging Face Blog",
       "source_type": "rss",
-      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
-      "url": "https://docs.z.ai/release-notes/new-released",
-      "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-11T04:06:21.983571+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:48ca140dc5a5a7f8470b0cec46b83655f2d5a892b9fc234a39f9fcb5601fc3d3",
-      "first_seen_at": "2026-12-11T04:05:57.621586+00:00"
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
     },
     {
       "source": "The Robot Report",
@@ -3554,7 +3663,7 @@
     {
       "source": "OpenAI News",
       "source_type": "rss",
-      "title": "The Silent Consensus",
+      "title": "The silent consensus",
       "url": "https://openai.com/index/the-silent-consensus",
       "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
       "published_at": "2026-11-18T10:00:00+00:00",
@@ -6286,114 +6395,6 @@
       "summary": "Introducing Kimi K3.1 Pro, our most capable 3T-class open-weight model with 1M-token context and major advances in coding, 3D modeling, and financial research.",
       "published_at": "2026-11-04T00:00:00+00:00",
       "first_seen_at": "2026-10-23T23:52:22.441490+00:00"
-    },
-    {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "Investigating vault particles with Claude",
-      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
-      "summary": "We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells.",
-      "published_at": "2026-11-04T00:00:00+00:00",
-      "first_seen_at": "2026-11-05T01:29:18.983988+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Introducing Images 2.6",
-      "url": "https://openai.com/index/introducing-images-2-6",
-      "summary": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
-      "published_at": "2026-11-04T00:00:00+00:00",
-      "first_seen_at": "2026-11-05T01:29:18.983988+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "summary": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
-      "published_at": "2026-11-04T00:00:00+00:00",
-      "first_seen_at": "2026-11-05T01:29:18.983988+00:00"
-    },
-    {
-      "source": "Agility Robotics",
-      "source_type": "rss",
-      "title": "Agility Robotics and Churchill Capital Corp XI Complete Business Combination | Agility",
-      "url": "https://www.agilityrobotics.com/content/agility-robotics-and-churchill-capital-corp-xi-complete-business-combination",
-      "summary": "",
-      "published_at": "2026-11-04T00:00:00+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Ben Waters on the latest wireless charging strategies",
-      "url": "https://www.therobotreport.com/ben-waters-on-the-latest-wireless-charging-strategies/",
-      "summary": "Wireless chargers are being deployed in a number of indoor and outdoor applications for charging the mobile robots. | Credit: WiBotic As robot fleets scale, charging becomes an operational challenge. Understanding how to optimize charging for fleets of mobile robots is key to get",
-      "published_at": "2026-11-03T21:29:37+00:00",
-      "first_seen_at": "2026-11-04T01:26:52.256063+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "How Robert Moses Destroyed His Enemies - Robert Caro",
-      "url": "https://www.youtube.com/shorts/paOOAJS5Omk",
-      "summary": "",
-      "published_at": "2026-11-03T20:25:36+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "⚡️ The 2026 Software Factory Infra Stack — Zach Lloyd, Warp.dev",
-      "url": "https://www.youtube.com/watch?v=LL0YmIyBKSU",
-      "summary": "Software factories at Warp: founder and CEO Zach Lloyd walks swyx through the system his team uses to turn tasks into pull requests, measure agent quality, and improve the workflow itself. The demo follows a request from Slack to a PR, then explores shared agent traces, cost and ",
-      "published_at": "2026-11-03T20:16:25+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "The Robot Report YouTube",
-      "source_type": "youtube",
-      "title": "Why Opportunity Charging is Winning as Robot Fleets Scale",
-      "url": "https://www.youtube.com/watch?v=dxWzsHfu_sc",
-      "summary": "WiBotic CEO Ben Waters joins us on the podcast to talk about the latest in wireless charging for mobile robots and other machines.",
-      "published_at": "2026-11-03T18:38:53+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "StateBench: Testing how language models track state changes over long documents",
-      "url": "https://huggingface.co/blog/allenai/statebench",
-      "summary": "",
-      "published_at": "2026-11-03T17:15:21+00:00",
-      "first_seen_at": "2026-11-03T18:12:29.049795+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "published_at": "2026-11-03T17:01:49+00:00",
-      "first_seen_at": "2026-11-03T18:12:29.049795+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Palette: teaching a small model to build decks in your design language",
-      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-      "summary": "",
-      "published_at": "2026-11-03T16:35:36+00:00",
-      "first_seen_at": "2026-11-03T18:12:29.049795+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "AI Is Changing How Semiconductor Fabs Work — and Engineers Are Moving Faster Because of It",
-      "url": "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/",
-      "summary": "Demand for advanced chips is rising. The processes to build them are getting more complex. And the margin for error is shrinking. For engineers, understanding how a process change will behave, how a material will interact with a new step, how a defect maps back to a root cause ar",
-      "published_at": "2026-11-03T16:00:45+00:00",
-      "first_seen_at": "2026-11-03T18:12:29.049795+00:00"
     },
     {
       "source": "Cursor Blog",
