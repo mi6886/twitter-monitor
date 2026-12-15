@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T09:32:15.929071+00:00",
+  "updated_at": "2026-12-15T08:14:45.811397+00:00",
   "count": 700,
-  "new_count": 502,
+  "new_count": 522,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,107 @@
   ],
   "items": [
     {
+      "source": "Z.ai Release Notes",
+      "source_type": "rss",
+      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/release-notes/new-released",
+      "summary": "Follow along with updates across Z.AI’s models",
+      "published_at": "2026-12-15T08:15:24.646920+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:62a37ec9273bf5a8a49d5eabda47fc698d25fe643bfa079557d65398144154fe",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "summary": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein. Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a s",
+      "published_at": "2026-12-15T07:03:53+00:00",
+      "details": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein. Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram. The model keeps watching while it acts. The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed. So what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2, at similar accuracy. A brief history of codex Computer Use: AI Twitter RecapTop Story: OpenAI Skydive launch, real-time voice-driven computer useWhat happenedOn Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature.Teaser and livestream. OpenAI's \"Dive in.\" and Altman's \"got some magic for you today!\" preceded an 11am PT livestream (@gdb, @BorisMPower) tagged \"Use your computer at the speed of thought\". @kimmonismus noted the \"instant computer use\" rumors were confirmed. Official launch post (@OpenAI, ~86.6K engagement): \"You speak. Skydive does.\" You tell it what you want by voice or text and watch it happen \"at lightning speed.\" How to use it (@OpenAI): Update the desktop app and click the new icon bottom-left, next to your profile. It can start acting while you are still talking. You can switch between voice and text at any time. Codex integration (@OpenAIDevs): Skydive also ships in the Codex desktop app. You can interrupt mid-action by voice or text. Developer examples include digging through a cloud console, testing a local build and navigating unfamiliar tools. Availability (@OpenAI, @OpenAIDevs, docs): macOS only. ChatGPT Pro users outside the EEA, UK and Switzerland, plus Business Premium users everywhere. Windows and the excluded regions are promised \"soon.\" Press framing. Bloomberg's @markgurman: Altman likens Skydive to the next input paradigm after multi-touch, with control at \"human or faster than human\" speed. Also covered by Axios and The Rundown (\"over 10x faster than the company's old computer use\"). Accessibility demo. OpenAI's most-amplified clip (@OpenAI, 8.7K) features comedian Steve Way, who lost keyboard use after an injury, editing video in Adobe Premiere by voice alone (@TheRundownAI). His quote: \"If I had this when my body started to decline, I would not have had all the mental anguish.\" Technical detailsLatency claims (vendor-reported). Response time is 17× faster on the Default tier and 26× faster on the Fastest tier than the same model using existing ChatGPT computer use (@scaling01, quoting OpenAI). Perception pipeline. Skydive no longer takes individual screenshots; it consumes a live video stream. This aligns with OpenAI's GPT-6.3 claim that models now perceive motion and sound in video end-to-end (@hqmank). Transport and speed: Transport is WebRTC (@juberti). A reaction-time test shows Skydive beating the human median of 273 ms (@juberti). It plays piano with every note generated live (@juberti). Underlying model. Per the livestream, Skydive runs on a fast continuous-streaming model based on 6.1 Terra. Fast mode reaches ~300 clicks per minute (@giffmana). Credited work. Research lead @markchen90 credits \"a ton of work\" on seeing and hearing well, and on making models efficient enough to keep up with users. @teortaxesTex attributes it to OpenAI's multimodality plus token-efficiency work. Other references. OpenAI's product post is at openai.com/index/meet-skydiv… (@juberti). OpenAIDevs also published an X article the same afternoon. Prior state of the field. Six months ago, computer use was considered \"so slow\" that people argued a new training paradigm was needed (@swyx). Independent tests (vs. official demos)Vals AI Minecraft livestream (@ValsAI): \"GPT Skydive (6.1 Terra)\" is trying to beat the game. The bar to clear is GPT-6 Astra's best run: a blaze farm, 6 blaze rods and 3 ender pearls before a creeper destroyed its chest. Notable moments: Threw an egg to lure an iron golem toward its tower and killed it (@ValsAI). Clutched a lava fall with a water bucket (@ValsAI). Later got spawn-trapped by mobs at night (@scaling01). ThursdAI live session with @petergostev and Alex Volkov surfaced mixed results: Told to win at GeoGuessr, it opened Google. It explained a drawing by typing the answer into ElevenLabs and pressing play. Asked to circle the \"more handsome\" person on a video call, it put its reason",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "summary": "",
+      "published_at": "2026-12-14T21:49:44+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "What will AI actually look like next year?",
+      "url": "https://www.youtube.com/shorts/-8I-Vfmd66Q",
+      "summary": "",
+      "published_at": "2026-12-14T18:18:44+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "source_type": "rss",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open sta",
+      "published_at": "2026-12-14T17:00:57+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "a16z AI YouTube",
+      "source_type": "youtube",
+      "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
+      "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+      "summary": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once. Erik Torenberg and Josh Elman sit down with Hoffman to revisit what changed in AI over the past year, fro",
+      "published_at": "2026-12-14T15:30:09+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "Boston Dynamics YouTube",
+      "source_type": "youtube",
+      "title": "Spot at Kia Georgia | Boston Dynamics",
+      "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
+      "summary": "What keeps the Kia Georgia moving is the equipment—with thousands of vehicles moving through the plant every day, equipment uptime is everything. Today, Spots walk inspection routes in the paint shop helping the maintenance team on the ground stay ahead of the problems. Explore w",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
       "source": "TRAE Blog",
       "source_type": "rss",
       "title": "Blog | TRAE - Collaborate with Intelligence",
@@ -75,23 +176,85 @@
       "first_seen_at": "2026-12-14T09:32:15.929071+00:00"
     },
     {
+      "source": "ByteDance Seed Blog",
+      "source_type": "rss",
+      "title": "Seed News - ByteDance Seed Team",
+      "url": "https://seed.bytedance.com/blog/introducing-seed3d-3-0-finer-detail-more-control",
+      "summary": "Introducing Seed3D 3.0: Finer Detail, More Control",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "DeepSeek News",
+      "source_type": "rss",
+      "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "summary": "🚀 DeepSeek-V4.1-Flash-1214 is here!",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
       "source": "Latent Space YouTube",
       "source_type": "youtube",
-      "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+      "title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
       "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
       "summary": "A startup lands a $3M order from an AI lab in two weeks. Multiply by 26 and you get $78M. What would convince you the lab will come back 25 more times? Jessy Huang (@goodhartproof) has a theory about Silicon Valley. Founders are the policy, VCs are the reward model, and ARR is th",
       "published_at": "2026-12-13T22:14:15+00:00",
       "first_seen_at": "2026-12-14T02:18:40.113726+00:00"
     },
     {
-      "source": "Z.ai Release Notes",
+      "source": "PixVerse Product Updates",
       "source_type": "rss",
-      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
-      "url": "https://docs.z.ai/release-notes/new-released",
-      "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-13T02:32:26.870320+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:1fde83699f335dc84b1d2ac4d8fd54588805b68d9c120064dcbf4e7e003f3ee5",
-      "first_seen_at": "2026-12-13T02:32:03.565476+00:00"
+      "title": "PixVerse V7 Prompt Guide: 8 Video Cases and Templates | PixVerse",
+      "url": "https://pixverse.ai/en/blog/pixverse-v7-prompt-guide",
+      "summary": "Explore eight PixVerse V7 video prompt cases with timed dance, camera tracking, anime, clay, wuxia, multilingual speech, and product replacement examples.",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "PixVerse Product Updates",
+      "source_type": "rss",
+      "title": "PixVerse V7 Review: 60-Second Video and Creative Control | PixVerse",
+      "url": "https://pixverse.ai/en/blog/pixverse-v7-review",
+      "summary": "Our PixVerse V7 preview review examines 60-second storytelling, timestamp cues, camera direction, style, native audio, and product editing through real demos.",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "PixVerse Product Updates",
+      "source_type": "rss",
+      "title": "PixVerse V7 vs V6: What Changed for Video Creators? | PixVerse",
+      "url": "https://pixverse.ai/en/blog/pixverse-v7-vs-v6",
+      "summary": "See what PixVerse V7 Preview adds over V6: 60-second video, finer timing, mixed references, targeted edits, 2K output, native audio, and style control.",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
     },
     {
       "source": "Dwarkesh Podcast YouTube",
@@ -157,6 +320,15 @@
       "summary": "Horizon Surgical Systems designed Polaris to combine robotic instrument control with AI-assisted imaging for cataract surgery. | Source: Horizon Surgical Systems Surgeons perform an estimated 3.8 million cataract procedures annually in the U.S. and more than 20 million worldwide.",
       "published_at": "2026-12-11T18:52:13+00:00",
       "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
+    },
+    {
+      "source": "IEEE Spectrum Robotics",
+      "source_type": "rss",
+      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+      "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.ICRA 2027: 24–28 May 2007, SEOULRSS ",
+      "published_at": "2026-12-11T17:30:02+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
     },
     {
       "source": "Google Research Blog",
@@ -304,6 +476,15 @@
       "summary": "",
       "published_at": "2026-12-10T17:06:40+00:00",
       "first_seen_at": "2026-12-11T04:05:57.621586+00:00"
+    },
+    {
+      "source": "NVIDIA Robotics Blog",
+      "source_type": "rss",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building appl",
+      "published_at": "2026-12-10T17:00:35+00:00",
+      "first_seen_at": "2026-10-09T01:15:10.895459+00:00"
     },
     {
       "source": "Google AI Blog",
@@ -926,7 +1107,7 @@
       "first_seen_at": "2026-12-08T07:08:42.521227+00:00"
     },
     {
-      "source": "NVIDIA Blog",
+      "source": "NVIDIA Robotics Blog",
       "source_type": "rss",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
@@ -3364,15 +3545,6 @@
       "summary": "Supervised autonomous UAV inspection at an industrial facility. | Source: ZenaDrone An autonomous drone can complete a carefully planned inspection route in a controlled environment and still struggle with the same route at an operating industrial facility. A steel structure may ",
       "published_at": "2026-11-19T17:01:55+00:00",
       "first_seen_at": "2026-11-19T19:19:16.491598+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics Blog",
-      "source_type": "rss",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building appl",
-      "published_at": "2026-11-19T17:00:35+00:00",
-      "first_seen_at": "2026-10-09T01:15:10.895459+00:00"
     },
     {
       "source": "Google AI Blog",
@@ -6226,169 +6398,6 @@
       "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
     },
     {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "How scientists use Claude",
-      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-      "summary": "In this report, we use privacy-preserving infrastructure to study the scientific use of Claude, Claude Code, and Claude Science. We document how usage varies across scientific fields and research tasks, identify what explains these usage patterns, and outline scenarios for how AI",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "Cursor Changelog",
-      "source_type": "rss",
-      "title": "Build Live Apps in Cursor",
-      "url": "https://cursor.com/changelog/build-live-apps",
-      "summary": "Agents have lowered the cost of writing code, but most apps and tools that users build never make it off of localhost. Now, you can build live apps directly in Cursor and share them with a link. Describe what you want to create and Cursor will handle the rest: build the app, set ",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "url": "https://huggingface.co/blog/phonon-tts",
-      "summary": "",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "url": "https://openai.com/index/franklin-templeton",
-      "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "The man who handed out LBJ’s money - Robert Caro",
-      "url": "https://www.youtube.com/shorts/CGPQ2-pJ6As",
-      "summary": "",
-      "published_at": "2026-11-04T23:17:12+00:00",
-      "first_seen_at": "2026-11-05T01:29:18.983988+00:00"
-    },
-    {
-      "source": "Agility Robotics YouTube",
-      "source_type": "youtube",
-      "title": "Agility Robotics: Company Overview",
-      "url": "https://www.youtube.com/watch?v=XWJdPNFD1h8",
-      "summary": "Agility Robotics CEO Peggy Johnson walks through the full product suite behind Digit: the humanoid, the AI software stack that powers it, Arc fleet management, and the service team that supports every deployment. Digit does real work in live customer facilities today, including a",
-      "published_at": "2026-11-04T21:07:58+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] Behind Latent Space: Kill My SaaS, Jev & AI in 2026 | AIEi Shanghai",
-      "url": "https://latent.space/p/ainews-behind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai/",
-      "summary": "There’s a lot of dispute to yesterday’s title story on “Weight Space Programming” — and we agree that some of the claims are presented in overly favorable light and overall took away from the impact of the paper’s more substantial discoveries. However it is still a big wakeup mom",
-      "published_at": "2026-11-04T19:17:30+00:00",
-      "details": "There’s a lot of dispute to yesterday’s title story on “Weight Space Programming” — and we agree that some of the claims are presented in overly favorable light and overall took away from the impact of the paper’s more substantial discoveries. However it is still a big wakeup moment and has had multiple independent replications by now that it is not worth either doing some kind of retraction or a followup title story saying it was bogus. Instead today we’re featuring AI Engineer Shanghai and also sharing an exclusive interview on the history of Latent Space! AI News for 11/02/2026-11/03/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapWeight-Space Programming: Frontier Models Reading and Writing Neural Network WeightsCore claim and replications: Several groups report that frontier LLMs can generate or edit small networks' weights directly, without gradient training or tools. Cross-generation replication: Alex Krentsel's replication of MIT's experiment found a sharp capability jump across model generations; the latest models generated Breakout networks scoring up to 22× an RL-trained baseline (summary). Hugging Face reproduction: Hugging Face reproduced the paper with ML Intern, its open-source AI-research harness, and released the model and a demo (NielsRogge). Hand-written classifier: A user had Fable hand-write a 100K-parameter network that classifies real versus fake legal citations, reportedly outperforming a trained version (jacsebl). Legora's CTO highlighted the result (mstockton). Astra's Qwen edit, reconstructed: GPT-6 Astra edited 131,072 weights in Qwen3.5-0.8B without backprop, raising MATH-500 from 7.9% to 48.1%. A Zhihu reconstruction from the logs shows the gain is narrower than the headline (ZhihuFrontier): Failure mode: 576 of 579 repaired answers had originally hit the 32K-token limit because of looping. Method: Astra derived a \"repetition direction\" from contrastive looping/productive contexts, located it mainly in the MLPs of layers 15 and 19, and subtracted 6× the projection from the top 64 aligned neurons per layer. Held-out result: Accuracy rose from 10.6% to 60.4% on 1,152 held-out problems. Most of the gain is existing reasoning that can now finish. Laptop reproduction: Simon Willison reports that Qwen 3.8 27B achieved the same weight-interpretation feat on his laptop after 45+ minutes (simonw). Skeptical readings: Baselines: Critics say the big claims lack competent baselines, the Qwen result is bug-fixing rather than recursive self-improvement, and the thread overclaims (paul_cal). Benchmark overfitting: Fitting weights directly against a benchmark is \"essentially meaningless,\" as the nesformer Mario example shows (dbreunig). Mechanism: One thread asks whether models mainly read the first and last layers, which map to known inputs and outputs (ravfogel). Interpretability takeaway: Another view is that the real lesson is how effectively coding agents use mechanistic-interpretability tools (jbhuang0604). Optimistic framing: Supporters frame the work as meta-learning finally working and treat weight optimization as structured-text optimization. They suggest hybrids that interleave backprop with direct edits (yoonholeee). Model Releases and Independent EvalsTencent Hy4: Tencent reports 75.2 on APEX-Agents versus 72.1/72.9 for DeepSeek V4.1 Flash-1017, though the two trade wins on other benchmarks (summary). Pricing and weights: The API costs $0.834/$2.501 per million input/output tokens, and Tencent plans to release weights. Agent Arena: Hy4 ranks #14 overall across 8.5K+ sessions, at $0.55/task versus $1.46 for Kimi K3.1 Pro (Max). The two scores are within 1 point (arena). Sarvam Prism: This \"System One\" decision model is built on Sarvam 105B. It scores 71.8 with a 44 ms median response time, which Sarvam says is the best average among sub-100 ms decision models (SarvamAI). Open-weight releases: Kimi K3.1 Pro: Weights are due Wednesday (Together). P-H3-Image: Pruna's open model, distilled from MiniMax-H3, runs in 8 steps instead of 50, is 7× smaller and produces a 4 MP image in 2.6 s (PrunaAI). LongCat-2.5: The model has 1.6T total and ~48B active parameters and is priced at $0.30/$1.20. It built a browser game for $0.28 versus $0.82 for Qwen3.8-Max in one user's test (omarsar0). Other releases: EmbeddingGemma 2: The paper is out (osanseviero). Krea 3: The technical report covers a model built by a research team of under 10 (krea_ai). Crouton Alpha: A free stealth reasoning model on OpenRouter offers 1M context (OpenRouter). Open October architectures: Raschka catalogs 10 open LLM architectures released in October (rasbt): Attention variants: Mistral Large 4 (1T) pairs MLA with sparse attention. Hybrids and MoE: Muse Spark Open (816B) is Meta's first major open release since Llama, with LatentMoE. Nemotro",
-      "first_seen_at": "2026-11-05T01:29:18.983988+00:00"
-    },
-    {
-      "source": "IEEE Spectrum Robotics",
-      "source_type": "rss",
-      "title": "Are Drone Ports the Next Annoying Tech Neighbor?",
-      "url": "https://spectrum.ieee.org/drone-delivery-noise",
-      "summary": "Rick and Marcia LeCompte loved to watch the Cooper’s hawks that frequented a sweet-gum tree in their yard in Baton Rouge, La. But this October, the hawks were gone. Marcia LeCompte is convinced the birds were scared away by the same flying robots that have been vexing the couple ",
-      "published_at": "2026-11-04T18:47:21+00:00",
-      "first_seen_at": "2026-11-05T01:29:18.983988+00:00"
-    },
-    {
-      "source": "Google Research Blog",
-      "source_type": "rss",
-      "title": "Agile Deliberation: How AI helps humans define the gray areas",
-      "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
-      "summary": "Data Mining & Modeling",
-      "published_at": "2026-11-04T18:07:05+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-      "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-      "summary": "",
-      "published_at": "2026-11-04T17:50:10+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Why Security Is the Gas Pedal for AI",
-      "url": "https://www.youtube.com/shorts/hOK2P4htZDo",
-      "summary": "“For the first time, security is the gas pedal, not the brake.” CrowdStrike CEO George Kurtz explains:",
-      "published_at": "2026-11-04T17:18:22+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics Tech Blog",
-      "source_type": "rss",
-      "title": "How NVIDIA Factory Operations Blueprint Coordinates AI Agents to Investigate Production Issues",
-      "url": "https://developer.nvidia.com/blog/how-nvidia-factory-operations-blueprint-coordinates-ai-agents-to-investigate-production-issues/",
-      "summary": "A Siemens report estimates that unplanned downtime costs an average large plant in the surveyed sectors $253 million per year. Whether investigating a failed circuit board or responding to a rush order, factory teams must gather evidence across systems, consult specialists, and c",
-      "published_at": "2026-11-04T17:00:00+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Robotics Startup Radar 2026",
-      "url": "https://www.therobotreport.com/robotics-startup-radar-2026/",
-      "summary": "The Robot Report tracks startups throughout the year, and our second annual Startup Radar spotlights some of the most interesting new companies developing commercial robotics and related technologies. From industrial automation and drones to humanoid robots, 2026 has been a year ",
-      "published_at": "2026-11-04T16:08:46+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "a16z AI YouTube",
-      "source_type": "youtube",
-      "title": "The New AI Agents That Shop, Plan, and Gossip",
-      "url": "https://www.youtube.com/watch?v=dSiTwPl0t1U",
-      "summary": "Will we have one AI assistant that does everything, or an entire network of agents that know different parts of our lives? David Pawlan, creator of Assistant Benchmark, returns with Anish Acharya and Josh Elman to take stock of how quickly the agent landscape has changed. David h",
-      "published_at": "2026-11-04T15:30:22+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "How GlobalLogic helped Haystack Robotics build a UV disinfection robot",
-      "url": "https://www.therobotreport.com/how-globallogic-helped-haystack-robotics-build-uv-disinfection-robot/",
-      "summary": "GlobalLogic developed the UV disinfection robot with Haystack Robotics. | Source: GlobalLogic In hospitals, hygiene is critical. But the cleaning process, which is time-intensive and difficult to scale, remains manual work. This often means the process is also inconsistent. Healt",
-      "published_at": "2026-11-04T15:22:55+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "LiberAI Unveils Liber-0, a World Action Model That Grounds Human Experience in Robot Action",
-      "url": "https://www.therobotreport.com/liberai-unveils-liber-0-a-world-action-model-that-grounds-human-experience-in-robot-action/",
-      "summary": "LiberAI introduces Liber-0, a world action model pretrained on more than 2.2 million hours of human experience to support zero-shot robot manipulation. In an evaluation of 60 tasks proposed by GPT-6, it achieved 36.0% overall success without robot demonstrations collected specifi",
-      "published_at": "2026-11-04T15:02:57+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
-      "published_at": "2026-11-04T14:30:00+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "Behind Latent Space: Kill My SaaS, Jev & AI in 2026 | AIEi Shanghai",
-      "url": "https://www.youtube.com/watch?v=QmDLDy3ZSNE",
-      "summary": "Galen Gao (https://substack.com/@linkloud1, https://x.com/Ninggao88) interviews Shawn Wang (swyx) ahead of AIEi Shanghai, the first AI Engineer conference in China. They talk about how a blog on open-source AI became Latent Space, how the AI Engineer community grew, and what loca",
-      "published_at": "2026-11-04T10:32:51+00:00",
-      "first_seen_at": "2026-11-04T18:25:05.839706+00:00"
-    },
-    {
       "source": "Kimi Blog",
       "source_type": "rss",
       "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
@@ -6441,15 +6450,6 @@
       "summary": "Delegate work across agents with the managed Codex harness.",
       "published_at": "2026-09-23T00:00:00+00:00",
       "first_seen_at": "2026-09-24T23:53:43.771756+00:00"
-    },
-    {
-      "source": "PixVerse Product Updates",
-      "source_type": "rss",
-      "title": "PixVerse Introduces R2, Advancing Its Real-Time World Model Toward Persistent, Playable Worlds | PixVerse",
-      "url": "https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model",
-      "summary": "R2 is the upgrade to PixVerse",
-      "published_at": "2026-09-22T00:00:00+00:00",
-      "first_seen_at": "2026-09-22T15:24:07.892676+00:00"
     },
     {
       "source": "Vidu Product Updates",
