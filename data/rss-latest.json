@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T08:14:45.811397+00:00",
+  "updated_at": "2026-12-15T15:27:16.226225+00:00",
   "count": 700,
-  "new_count": 522,
+  "new_count": 511,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,60 @@
   ],
   "items": [
     {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "summary": "",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
+      "source": "Boston Dynamics YouTube",
+      "source_type": "youtube",
+      "title": "Spot 🤝 Veho for Last Mile Delivery #bostondynamics",
+      "url": "https://www.youtube.com/shorts/TLqau9UtSAY",
+      "summary": "Every day, millions of packages make the trip from a delivery vehicle to someone's front door. Boston Dynamics is partnering with Veho to explore what’s possible.",
+      "published_at": "2026-12-15T14:17:28+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
+      "source": "Agility Robotics YouTube",
+      "source_type": "youtube",
+      "title": "CES 2027",
+      "url": "https://www.youtube.com/watch?v=YLF5TRg2g9A",
+      "summary": "Meet Digit 5 at #CES2027. Learn more at https://www.agilityrobotics.com/ces2027. --------------------------------------- At Agility, our robots are made for work. Digit takes on tedious, repetitive, and physically demanding tasks in industrial facilities, so companies and their p",
+      "published_at": "2026-12-15T12:00:36+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
+      "source": "IEEE Spectrum Robotics",
+      "source_type": "rss",
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "summary": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a ",
+      "published_at": "2026-12-15T09:00:02+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
       "source": "Z.ai Release Notes",
       "source_type": "rss",
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
@@ -83,6 +137,33 @@
       "published_at": "2026-12-15T07:03:53+00:00",
       "details": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein. Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram. The model keeps watching while it acts. The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed. So what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2, at similar accuracy. A brief history of codex Computer Use: AI Twitter RecapTop Story: OpenAI Skydive launch, real-time voice-driven computer useWhat happenedOn Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature.Teaser and livestream. OpenAI's \"Dive in.\" and Altman's \"got some magic for you today!\" preceded an 11am PT livestream (@gdb, @BorisMPower) tagged \"Use your computer at the speed of thought\". @kimmonismus noted the \"instant computer use\" rumors were confirmed. Official launch post (@OpenAI, ~86.6K engagement): \"You speak. Skydive does.\" You tell it what you want by voice or text and watch it happen \"at lightning speed.\" How to use it (@OpenAI): Update the desktop app and click the new icon bottom-left, next to your profile. It can start acting while you are still talking. You can switch between voice and text at any time. Codex integration (@OpenAIDevs): Skydive also ships in the Codex desktop app. You can interrupt mid-action by voice or text. Developer examples include digging through a cloud console, testing a local build and navigating unfamiliar tools. Availability (@OpenAI, @OpenAIDevs, docs): macOS only. ChatGPT Pro users outside the EEA, UK and Switzerland, plus Business Premium users everywhere. Windows and the excluded regions are promised \"soon.\" Press framing. Bloomberg's @markgurman: Altman likens Skydive to the next input paradigm after multi-touch, with control at \"human or faster than human\" speed. Also covered by Axios and The Rundown (\"over 10x faster than the company's old computer use\"). Accessibility demo. OpenAI's most-amplified clip (@OpenAI, 8.7K) features comedian Steve Way, who lost keyboard use after an injury, editing video in Adobe Premiere by voice alone (@TheRundownAI). His quote: \"If I had this when my body started to decline, I would not have had all the mental anguish.\" Technical detailsLatency claims (vendor-reported). Response time is 17× faster on the Default tier and 26× faster on the Fastest tier than the same model using existing ChatGPT computer use (@scaling01, quoting OpenAI). Perception pipeline. Skydive no longer takes individual screenshots; it consumes a live video stream. This aligns with OpenAI's GPT-6.3 claim that models now perceive motion and sound in video end-to-end (@hqmank). Transport and speed: Transport is WebRTC (@juberti). A reaction-time test shows Skydive beating the human median of 273 ms (@juberti). It plays piano with every note generated live (@juberti). Underlying model. Per the livestream, Skydive runs on a fast continuous-streaming model based on 6.1 Terra. Fast mode reaches ~300 clicks per minute (@giffmana). Credited work. Research lead @markchen90 credits \"a ton of work\" on seeing and hearing well, and on making models efficient enough to keep up with users. @teortaxesTex attributes it to OpenAI's multimodality plus token-efficiency work. Other references. OpenAI's product post is at openai.com/index/meet-skydiv… (@juberti). OpenAIDevs also published an X article the same afternoon. Prior state of the field. Six months ago, computer use was considered \"so slow\" that people argued a new training paradigm was needed (@swyx). Independent tests (vs. official demos)Vals AI Minecraft livestream (@ValsAI): \"GPT Skydive (6.1 Terra)\" is trying to beat the game. The bar to clear is GPT-6 Astra's best run: a blaze farm, 6 blaze rods and 3 ender pearls before a creeper destroyed its chest. Notable moments: Threw an egg to lure an iron golem toward its tower and killed it (@ValsAI). Clutched a lava fall with a water bucket (@ValsAI). Later got spawn-trapped by mobs at night (@scaling01). ThursdAI live session with @petergostev and Alex Volkov surfaced mixed results: Told to win at GeoGuessr, it opened Google. It explained a drawing by typing the answer into ElevenLabs and pressing play. Asked to circle the \"more handsome\" person on a video call, it put its reason",
       "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
     },
     {
       "source": "Hugging Face Blog",
@@ -6310,91 +6391,6 @@
       "url": "https://www.youtube.com/shorts/vKCbFpy3cIQ",
       "summary": "150,000+ people have opened accounts for AI agents to trade for them. The agents can: - Run their strategy - Rebalance their portfolio - Look for opportunities Robinhood CEO Vlad Tenev on No Priors.",
       "published_at": "2026-11-05T13:55:11+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Tokenization, Agentic Trading, Harmonic: Robinhood's Mission to Expand Ownership with CEO Vlad Tenev",
-      "url": "https://www.youtube.com/watch?v=yULk8eNa2mg",
-      "summary": "What does it mean to build wealth as an individual investor in today’s society, especially as gains continue to get concentrated into smaller groups of VCs or institutional investors? Robinhood’s CEO and co-founder Vlad Tenev has a vision that can be summed up in one word: Owners",
-      "published_at": "2026-11-05T11:00:22+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "No Priors Podcast",
-      "source_type": "rss",
-      "title": "Tokenization, Agentic Trading, Harmonic: Robinhood's Mission to Expand Ownership with CEO Vlad Tenev",
-      "url": "https://no-priors.com/",
-      "summary": "What does it mean to build wealth as an individual investor in today’s society, especially as gains continue to get concentrated into smaller groups of VCs or institutional investors? Robinhood’s CEO and co-founder Vlad Tenev has a vision that can be summed up in one word: Owners",
-      "published_at": "2026-11-05T11:00:00+00:00",
-      "audio_url": "https://traffic.megaphone.fm/PDP1158596730.mp3",
-      "details": "What does it mean to build wealth as an individual investor in today’s society, especially as gains continue to get concentrated into smaller groups of VCs or institutional investors? Robinhood’s CEO and co-founder Vlad Tenev has a vision that can be summed up in one word: Ownership. In this episode, Sarah Guo chats with Vlad to get a closer look at how Robinhood has evolved from a simple app to buy stocks at zero commission into a global conglomerate that allows customers to own across a wide variety of surfaces and asset classes. Vlad explains how Robinhood is helping users extend ownership amidst the current economy and ongoing AI revolution through Trump accounts, tokenization of privates, and newer product offerings like Robinhood Chain, Agentic Trading, and Agentic Credit Card. He also talks about how his new mathematical superintelligence startup, Harmonic, is revolutionizing the field and how he hopes it will decentralize new discoveries and inventions. Vlad and Sarah also discuss how prediction markets could tie into the ownership conversation, whether financial infrastructure can be optimized to enable even higher volumes of high-frequency trading, and his advice for maintaining a level head when facing the vagaries of a changing financial market. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @vladtenev | @RobinhoodApp | @HarmonicMath Chapters: 00:46 – Intro to Vlad Tenev, His Background, and Robinhood Today 12:25 – A Revolutionary Future for Mathematics 18:49 – Robinhood’s Vision for Tokenization 26:06 – Monetizing Knowledge via Prediction Markets 28:48 – Impacts of Agentic Trading and Democratizing Trading 33:48 – Safeguarding Financial Infrastructure for a New Load of HFTs 38:30 – Ownership of Private Companies in the AI Revolution 48:34 – Robinhood and Trump Accounts 50:47 – Keeping a Steady Hand and Head as a Leader 53:48 – Conclusion",
-      "dedupe_key": "podcast:ce6d8d6320d832571106d33f5fc5d5b28db03be7",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-      "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
-      "published_at": "2026-11-05T09:00:00+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Merge builds product and business tools with OpenAI technology",
-      "url": "https://openai.com/index/merge-builds-with-openai",
-      "summary": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.",
-      "published_at": "2026-11-05T08:00:00+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] It's Swapping Season",
-      "url": "https://latent.space/p/ainews-it-s-swapping-season/",
-      "summary": "As much as there are headlines about changing sides all over the timeline today, there have been major moves in AI as well: Cat Wu leaving Anthropic/Claude Code team where she was Head of Product since inception (our podcast here) and is joining OpenAI to lead Core Products PM (p",
-      "published_at": "2026-11-05T06:24:09+00:00",
-      "details": "As much as there are headlines about changing sides all over the timeline today, there have been major moves in AI as well: Cat Wu leaving Anthropic/Claude Code team where she was Head of Product since inception (our podcast here) and is joining OpenAI to lead Core Products PM (post). Sharon Zhou (CEO of Lamini, acquired by AMD last year to be Lisa Su’s VP of AI) is leaving AMD for Anthropic (post). Factory is acquiring HumanLayer (Factory). Dex is returning to AIE CODE next week! Meta is acquiring Conductor (Blogpost) - the pioneers of the form factor that everyone copied this year. Charlie gave everyone a preview of the next form factor. Speaking of AIE CODE, this week is the last chance for Latent Space paying subscribers to make use of your $400 subscriber discount (new tickets only, no refunds) - while all talks are put on YouTube for free as always, you should come anyway if the conference theme and speakers resonate with you because literally everyone is aligned to push the frontier on all three themes next week! AI News for 11/03/2026-11/04/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapOpenAI's Autonomous Cyber Pipeline Patches 948 Linux Kernel Privilege-Escalation BugsPipeline result: OpenAI says its security researchers built an autonomous pipeline for vulnerability discovery, exploitation and patching. In a single run with an upcoming cyber model, it validated and generated patches for 948 local privilege escalation (LPE) vulnerabilities in the Linux kernel, at a total API cost of $1.2M (announcement). Novel techniques: OpenAI says the agents discovered and used at least 10 Linux exploitation techniques that its team and consulted experts consider novel. It argues this shows models going beyond applying known methods (thread). Disclosure path: OpenAI says it is working with Linux maintainers and Patch the Planet partners on reports and patches (details). Scale framing: Eric Wallace says researchers typically find about 20 Linux LPEs a year. He says the model found about 1,000 in one week using about $1M of tokens, and that OpenAI is now putting \"a significant amount\" of frontier compute toward pro bono open-source patching (post). Greg Brockman cites about $1,000 per vulnerability (post). Cost trajectory: One comparison puts GPT‑5.6 Sol at 166 vulnerabilities for about $500k in July 2026, against 948 for about $1.2M with the new model (comparison). One commenter estimates the real internal cost is far below the API list price; this is an unverified estimate (estimate). Context: The run used an unreleased model, separate from the rumored GPT‑6.2 Sol and Astra models covered below (note). Open-Weight Model Wave: Kimi K3.1 Pro, Ripple-65B, SWE-2 Flash, Hy4Kimi K3.1 Pro open weights: Moonshot released weights for its flagship (release). Modal describes it as a post-training update to K3, with expanded RL for coding, financial research and long-horizon agentic work. It accepts text and images and has 1M context (Modal). Specs: The model has 2.8T total parameters with 104B active (Ollama). One commenter credits gated sparse attention for gains in intelligence and efficiency over K3 (comment). Independent signal: On Agent Arena it ranks #1 among open models and #13 overall, with +5.1% net improvement across more than 17.5K agentic sessions. That is +4.2pp over K3, and it is #1 open in Bash reliability and steerability (Arena). One user reports that on an internal SRE-agent eval it uses more tokens but delivers \"shockingly good\" quality (report). Availability: vLLM and SGLang shipped Day-0 support across AMD, NVIDIA, Rubin and TPU, and SGLang also supports Trainium 2/3 (SemiAnalysis). Hosted access is also live on Ollama Cloud with zero data retention, Databricks and SkyPilot (Databricks). Ripple-65B Preview (Ricursive): This is a 65B dense model pretrained from scratch. Ricursive claims it is the best US open-weight model on agentic coding, ahead of larger MoEs including Muse Spark Open-816B, Beam-501B, Inkling-975B and Nemotron 3 Ultra-550B (launch). Claimed results: It scores 80.5% on Terminal-Bench 2.1 against Beam-501B's 80.1%; Beam activates 23B parameters per token. Ricursive reports 12T training tokens, 1M context and an Apache 2.0 license (summary). Cost claims: Ricursive cites a $32M budget, which it says covers full R&D including the scaling ladder, data work and the final runs (footnote). Prime Intellect ran the pretraining clusters and cites 16x pretraining compute efficiency (Prime Intellect). Architecture/ablations: The model uses value residuals and sliding window attention (notes). On the scaling ladder, a new architecture on the same data as Olmo3 gave about a 3x gain, and a new dataset on the same architecture gave about 4x (analysis). Skepticism: Critics note it still loses to the 284B V4 Flash (critiqu",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-      "published_at": "2026-11-05T02:00:00+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Bringing AI Coding Agents to the Whole Enterprise",
-      "url": "https://www.youtube.com/shorts/gmBvFy9YPeY",
-      "summary": "AI development isn’t just for engineers anymore. IT can build tools and automate work for every team. Jake Stauch on how Serval helps:",
-      "published_at": "2026-11-05T01:51:21+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Flipsnack grows product signups with conversion optimization",
-      "url": "https://openai.com/ads/customers/flipsnack",
-      "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-      "published_at": "2026-11-05T00:45:15+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "Agility Robotics",
-      "source_type": "rss",
-      "title": "Agility Becomes First U.S. Publicly Listed Pure-Play Humanoid Robotics Company, Begins Trading Today on Nasdaq as AGLT | Agility",
-      "url": "https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt",
-      "summary": "",
-      "published_at": "2026-11-05T00:00:00+00:00",
       "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
     },
     {
