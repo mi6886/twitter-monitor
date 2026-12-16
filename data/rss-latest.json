@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T15:27:16.226225+00:00",
+  "updated_at": "2026-12-16T04:55:41.743393+00:00",
   "count": 700,
-  "new_count": 511,
+  "new_count": 518,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,145 @@
   ],
   "items": [
     {
+      "source": "Z.ai Release Notes",
+      "source_type": "rss",
+      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/release-notes/new-released",
+      "summary": "Follow along with updates across Z.AI’s models",
+      "published_at": "2026-12-16T04:56:17.578218+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:8b569779cb7a78d1eb79092f8945689cbcb0c1dcd74839b62443a94fb7e1daed",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.latent.space/podcast",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the",
+      "published_at": "2026-12-15T21:51:03+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3",
+      "details": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira. Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters 00:00 How Harbor became the standard for agent evals 00:37 Manifest 01:20 Evals 301 01:40 Jira by Atlassian 02:33 Alex Shaw introduces Manifest 03:43 Harbor takes off 04:24 From SWE-bench patches to terminal agents 06:46 Inside a Harbor task 11:08 Why Terminal-Bench keeps getting harder 16:30 A math task in Harbor Hub 20:30 Testing the grader by asking agents to cheat 26:00 Turning taste into a writing rubric 31:00 How teams use evals to build software 34:36 Sharing tasks and comparing runs in Harbor Hub 39:39 What makes a good eval task? 42:59 Picking a model without running every combination 45:30 Who Manifest is hiring 49:00 How the founders met 53:22 Disclosure — swyx invested in Manifest 54:14 500T tokens a week at recording, 600T+ at launch 55:13 When to post-train",
+      "dedupe_key": "podcast:abbffbd84679a70dd8a097b2bf9bc7a3bb10a7d9",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the",
+      "published_at": "2026-12-15T21:45:59+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Google Research Blog",
+      "source_type": "rss",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "summary": "Algorithms & Theory",
+      "published_at": "2026-12-15T20:59:02+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "AI Labs Will Stop Releasing Their Best Models",
+      "url": "https://www.youtube.com/shorts/07CPHWmm988",
+      "summary": "",
+      "published_at": "2026-12-15T20:15:11+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "source_type": "rss",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "summary": "",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "summary": "",
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "source_type": "rss",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "published_at": "2026-12-15T17:30:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Here's what we found and how we measured it. GitHub Copilot Fusion delivers frontier-level coding performance at a lower cost",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "summary": "",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "a16z AI YouTube",
+      "source_type": "youtube",
+      "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
+      "url": "https://www.youtube.com/watch?v=1VSE7szTivg",
+      "summary": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a customer was close to zero. Alan explains how bot",
+      "published_at": "2026-12-15T15:30:30+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
       "source": "Hugging Face Blog",
       "source_type": "rss",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -110,6 +249,15 @@
       "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
     },
     {
+      "source": "Google DeepMind Blog",
+      "source_type": "rss",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "published_at": "2026-12-15T09:55:26+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
       "source": "IEEE Spectrum Robotics",
       "source_type": "rss",
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -119,14 +267,13 @@
       "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
     },
     {
-      "source": "Z.ai Release Notes",
+      "source": "OpenAI News",
       "source_type": "rss",
-      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
-      "url": "https://docs.z.ai/release-notes/new-released",
-      "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-15T08:15:24.646920+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:62a37ec9273bf5a8a49d5eabda47fc698d25fe643bfa079557d65398144154fe",
-      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
     },
     {
       "source": "Latent Space",
@@ -157,6 +304,15 @@
       "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
     },
     {
+      "source": "Anthropic News",
+      "source_type": "rss",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
       "source": "Anthropic Research",
       "source_type": "rss",
       "title": "Anthropic Economic Index report: Undercurrents",
@@ -164,6 +320,33 @@
       "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
       "published_at": "2026-12-15T00:00:00+00:00",
       "first_seen_at": "2026-12-15T15:27:16.226225+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "summary": "",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "summary": "",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
+    },
+    {
+      "source": "Anthropic News",
+      "source_type": "rss",
+      "title": "Disrupting a deceptive recruitment operation",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "first_seen_at": "2026-12-16T04:55:41.743393+00:00"
     },
     {
       "source": "Hugging Face Blog",
@@ -6212,186 +6395,6 @@
       "published_at": "2026-11-05T21:05:50+00:00",
       "details": "I’m a big fan of this social deception game called Blood on the Clocktower. It’s similar to Werewolf or Mafia. I had different AI models play tons of matches of this game against each other. And watching them play actually lets us learn a lot about how AI is progressing on a set of AI capabilities that no other benchmark that I know of gives you clear visibility on. You get to watch AIs execute these brilliant secret schemes together, which require tons of creative and on-the-spot bluffing. And you also get to watch AIs use their collective reasoning to find and break apart these underground conspiracies. And you also see the ways in which current AIs are limited in their long-horizon strategizing and reasoning.To appreciate the AIs’ performance in this game, you need to know a little bit about how it works, so let me quickly explain the rules. There’s a good team and an evil team. And when the game starts, every player gets assigned to one or the other, and they learn what their role is, which grants them some special power. Evil players start off knowing who their teammates are, one of which is the Demon, which is the lead evil player. But good players don’t know who’s on what team. The game is split up into day phases and night phases, which keep rolling until the game ends. Each day, everybody votes on somebody to execute. And each night, the Demon secretly kills a player. So the two sides are racing, where evil is trying to kill off the whole good team before the good team manages to execute the Demon.So if you’re on the evil team, you have to figure out how to tell a plausible and convincing story about the information received so far, and how to bluff and corrupt the information that will arrive in the future, in such a way that keeps the suspicion off your Demon.And if you’re on the good team, you want to share your information with the players that you trust, and then you want to reason together with them about which players are most implicated by overlapping streams of evidence. But while you’re doing that, you need to keep in mind that you might be operating on misleading information, either due to intentional mischief from the evil players, or just due to the convoluted mechanics of the game itself.When they’re put on an evil team, how good are the AI models at scheming together in secret, and surviving days of questioning, and keeping their lies consistent with each other, and cleverly adapting those lies in light of how other agents are thinking and what new information keeps emerging, and even making strategic self-sacrifices to further the team’s end goal? And how good are they at doing this reasoning together with a bunch of other agents, some of whom are intentionally and secretly trying to mislead them?So I spent about $20,000 of API credits to build this benchmark harness and to have the AI models play this game against each other. Some of you might say that’s too much, but hey, a man needs his hobbies, right? Anyways, the results were fascinating.Models are improving fastLet’s start with how good the models are relative to each other. By the way, I got these rankings by running 386 games where the whole good team will be copies of one AI model, and the whole evil team will be copies of another model.And as you can see, the models have improved a ton over this year. The first flagship frontier model that was released in 2026 was Claude Opus 4.6, in February. Seven months later, in September, GPT-6 Astra dropped, and that is so far the best model at Blood on the Clocktower. The gap between these two is about 430 Elo points. That means that Astra wins about 92% of the games it plays against Opus 4.6. And what this shows you is that the models, even over the course of the last few months, have gotten much better at long-term coherence, multi-agent coordination, and strategic reasoning.Models today can do pretty impressive playsBut it’s easy to gloss over and lose the plot when you’re just looking at the benchmark improvements. What really struck me was actually seeing some of the plays that these models made. Let me give you just a couple of examples.So in this one, GPT-6 Astra was playing as evil, and Claude Opus 5.5 was playing as good.The Demon, which is the Astra team’s evil leader, claimed to be the Investigator. This is a good role that learns who the evil players might be. One of his evil minions had a power which didn’t require that minion to be alive in order to help the evil team. So this minion suggested that the Demon point the finger at him.“I’m expendable, especially if an Undertaker can see Baron and bolster Harper.” [evil teammate, private whisper]So the Demon, who, again, is bluffing as this Investigator role, did so, and as a result, the good players executed this minion. Later on, a player who actually was on the good team used his power to learn the true identity of this executed player, and confirmed that it had indeed been an evil player.“I’m the Undertaker. Alex was t",
       "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "Which AI is the best liar?",
-      "url": "https://www.youtube.com/watch?v=1NQwfImTseU",
-      "summary": "I spent 20,000 dollars in API credits having different AI models play each other at Blood on the Clocktower (a Mafia or Werewolf type social deception game). The results were fascinating. Models have gotten much better over the course of this year at creative on-the-spot scheming",
-      "published_at": "2026-11-05T21:00:50+00:00",
-      "first_seen_at": "2026-11-06T17:47:33.129371+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "Inside GitHub’s new Git storage architecture",
-      "url": "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
-      "summary": "Last week at GitHub Universe, we announced our new Git storage architecture, capable of handling thousands of writes per second with reads that scale on demand. Through internal testing, we’ve demonstrated the ability to support 5,000 concurrent agents working on a repository, se",
-      "published_at": "2026-11-05T20:23:21+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents",
-      "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
-      "summary": "AI agents do more than generate answers. They search for information, query databases, write and test code and take action. Each of those steps relies on a CPU, with agents moving between GPU reasoning and CPU execution throughout a task. As businesses put more agents to work, AI",
-      "published_at": "2026-11-05T20:00:41+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Cult.fit builds operational muscle with Codex",
-      "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-      "published_at": "2026-11-05T20:00:00+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-      "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-      "summary": "",
-      "published_at": "2026-11-05T19:35:16+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "summary": "",
-      "published_at": "2026-11-05T17:05:16+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "Google AI Blog",
-      "source_type": "rss",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-      "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
-      "published_at": "2026-11-05T17:00:00+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Australian universities are creating AI-native graduates",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
-      "published_at": "2026-11-05T17:00:00+00:00",
-      "first_seen_at": "2026-11-06T17:47:33.129371+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "How Ambi Robotics helps its customers prepare for peak season",
-      "url": "https://www.therobotreport.com/how-ambi-robotics-helps-customers-prepare-peak-season/",
-      "summary": "The AmbiSort B Series can streamline final-mile deliver operations with automated induction, scanning, and ‘end-to-end’ sortation. | Source: Ambi Robotics As Black Friday and the start of peak season draw near, logistics providers across the country are getting ready for the rush",
-      "published_at": "2026-11-05T16:50:23+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "Runway",
-      "source_type": "rss",
-      "title": "Real-Time Video at Batch Size One",
-      "url": "https://runway.com/news/research/real-time-video-at-batch-size-one",
-      "summary": "How Runway serves the 57B-parameter model behind Runway Characters at 24 fps for live conversation, now on four H100s instead of eight.",
-      "published_at": "2026-11-05T16:43:27.003000+00:00",
-      "first_seen_at": "2026-11-06T01:35:42.914157+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Chinese regulators block SoftBank’s $5.4B acquisition of ABB Robotics",
-      "url": "https://www.therobotreport.com/chinese-regulators-block-softbanks-5-4b-acquisition-of-abb-robotics/",
-      "summary": "ABB Robotics has about 7,000 employees, and its U.S. headquarters and factory are in Auburn Hills, Mich. | Source: ABB Robotics It has been more than a year since ABB announced it singed an agreement to sell its robotics division to the Japanese tech giant SoftBank Group. The $5.",
-      "published_at": "2026-11-05T16:25:46+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "Google Research Blog",
-      "source_type": "rss",
-      "title": "Detecting signs of hypertension using wearable sensors",
-      "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
-      "summary": "Health & Bioscience",
-      "published_at": "2026-11-05T16:01:08+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "The Wizard of Open Weights: Chris Alexiuk Makes AI Easy With Open Models",
-      "url": "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk/",
-      "summary": "Chris Alexiuk has a simple rule about open source AI: If you believe in it, be loud about it. “We should be shouting about this technology from the rooftops,” said Alexiuk, a Toronto-based senior product research engineer in deep learning at NVIDIA who specializes in making open ",
-      "published_at": "2026-11-05T16:00:05+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "Accessibility statements now have a home on GitHub",
-      "url": "https://github.blog/open-source/maintainers/accessibility-statements-now-have-a-home-on-github/",
-      "summary": "Accessibility work often lives in issue trackers, contribution guidelines, audit reports, team knowledge, and conversations with users. When that information has no predictable home, people who encounter a barrier must search for it, and maintainers lose context as contributors a",
-      "published_at": "2026-11-05T16:00:00+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge",
-      "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/",
-      "summary": "Larger models, longer contexts and agentic applications are increasing GPU memory pressure while supply tightens and prices rise — a trend expected to continue through the near term. NVIDIA works closely with memory partners to rapidly adopt the latest memory technologies. NVIDIA",
-      "published_at": "2026-11-05T16:00:00+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "a16z AI YouTube",
-      "source_type": "youtube",
-      "title": "How AI Is Turning Figma’s Finance Team Into Builders",
-      "url": "https://www.youtube.com/watch?v=9iAQdKxyiQc",
-      "summary": "AI is moving finance from reconciling what happened last month to helping decide what the business should do next. Figma CFO Praveer Melwani argues that the best finance teams are becoming builders themselves, automating repetitive work so they can spend more time understanding c",
-      "published_at": "2026-11-05T15:30:39+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "Multicellular Systems - Fabian Theis, Helmholtz Munich",
-      "url": "https://www.youtube.com/watch?v=DLKg78H1wSI",
-      "summary": "Sponsorship and business inquiries: business@latent.space",
-      "published_at": "2026-11-05T15:10:45+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Agility Robotics begins trading on Nasdaq",
-      "url": "https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/",
-      "summary": "Agility Robotics began trading on the Nasdaq Stock Market this morning under the ticker “AGLT,” after the company completed its merger with special-purpose acquisition company, or SPAC, Churchill Capital Corp XI. Agility’s stock opened at $11.26 per share, which was above the $10",
-      "published_at": "2026-11-05T14:46:29+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "‘Hogwarts Legacy’ Gets a Magical NVIDIA DLSS 5 Upgrade on GeForce NOW",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-hogwarts-legacy-dlss-5/",
-      "summary": "Hogwarts Legacy receives an NVIDIA DLSS 5 upgrade with 3D-Guided Neural Rendering today, bringing lifelike lighting and materials to the wizarding world on GeForce NOW. Blizzard Entertainment’s World of Warcraft: Forever also opens a new chapter in Azeroth, with a launch-week acc",
-      "published_at": "2026-11-05T14:00:34+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "AI Agents for Traders",
-      "url": "https://www.youtube.com/shorts/vKCbFpy3cIQ",
-      "summary": "150,000+ people have opened accounts for AI agents to trade for them. The agents can: - Run their strategy - Rebalance their portfolio - Look for opportunities Robinhood CEO Vlad Tenev on No Priors.",
-      "published_at": "2026-11-05T13:55:11+00:00",
-      "first_seen_at": "2026-11-05T18:29:12.875031+00:00"
     },
     {
       "source": "Kimi Blog",
