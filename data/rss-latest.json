@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T01:48:09.240723+00:00",
+  "updated_at": "2026-12-17T17:02:20.176916+00:00",
   "count": 700,
-  "new_count": 501,
+  "new_count": 506,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,107 @@
   ],
   "items": [
     {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "How to win your first customers in robotics",
+      "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+      "summary": "For a robotics company, the first customers you land are crucial to your success, but convincing them to work with you before you have a track record can be challenging. Here’s what we’ve learned from our first customer relationships, from picking the right problem to solve to en",
+      "published_at": "2026-12-17T15:55:53+00:00",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "summary": "Since we began documenting the rise of the AI engineer in 2023, software development has continued to undergo a dramatic transformation. To very broadly summarize: we went from prompting LLMs in 2023, to AI coding tools like Cursor and Windsurf in 2024, to agentic development in ",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "details": "Since we began documenting the rise of the AI engineer in 2023, software development has continued to undergo a dramatic transformation. To very broadly summarize: we went from prompting LLMs in 2023, to AI coding tools like Cursor and Windsurf in 2024, to agentic development in the terminal in 2025. This year, agent harnesses like Claude Code and Codex took on much more of the background grunt work of coding, shifting the focus of AI engineers toward planning, code review and evals. We also saw the rise of ‘software factories’, allowing individual developers to control multiple agents at once. The increasing autonomy of agents in 2026 made engineers more ambitious, including attempting to rebuild certain SaaS products from scratch. But it also resulted in token-maxxing, which eventually led companies to rein in AI costs over the second half of the year — even as net spend per engineer kept climbing. Let’s dive into the five biggest AI development trends of the year, as we saw it. We welcome your own nominations on social media. 1. Coding Agents Moved Into Background \"Dim Factories\" Can you believe it was just months ago that most of us were carrying around laptops with the lid cracked open, so that our agents could run while we were taking a break? View post on X ↗ Now, though, we have the ability to offload an entire workload to an agent, which it then runs on its own isolated computer rather than yours. In other words, no more having to keep your laptop open. This is thanks in large part to OpenAI introducing cloud Codex in May 2025, and Anthropic bringing Claude Code to the web in October 2025. When this approach is scaled to multiple agents, the term “software factory” applies — which became one of the catchphrases of the year. An autonomous software factory that runs with minimal or no human input has been termed a “dark factory,” but over 2026 it became clear we’re not there yet. The current reality for many organizations is what’s called a “dim factory,” where human input is selectively applied. At the AI Engineer World’s Fair in July, Tessl’s Patrick Debois (also one of the originators of DevOps) explained that a dim factory is about managing risk. “Not all features will become autonomous,” he said. “But you can invest more in auditing — like provenance [e.g.] who changed the code, verifiers that [...] check whether that code was useful and when it fails, [and] you invest in situational awareness as well.” Production figures from leading engineering organizations showed just how far background agents scaled this year: Ramp's Inspect (its coding agent) accounted for roughly 75% of merged PRs, Uber attributed over 70% of its pull requests to local or cloud agents, and SpaceXSI's Grok Bot team shipped roughly 11,000 PRs in a single month, per Lauren Tan's AI Engineer CODE talk. 2. Human Review Became the Bottleneck Although agents are now doing the bulk of our coding, that’s resulted in a lot more code for humans to review — much of it “AI slop” that needs our attention. Understandably, this has caused a massive human bottleneck. In LinearB’s 2026 Software Engineering Benchmarks Report (which analyzed more than 8.1 million pull requests across more than 4,800 organizations), agent-generated PRs waited 17.6 hours for reviewer pickup at the 75th percentile — 5.3× longer than unassisted human PRs — and merged within 30 days just 32.7% of the time, compared with 84.4% for human-written code. Separately, Faros AI’s 2026 AI Engineering Report found that as teams moved from low to high AI adoption, median time in code review was up 441.5% and incidents-to-PR ratio increased by 242.7%. So if we’re being overwhelmed with AI-generated code, is it time to kill code reviews? Ankit Jain, CEO of Aviator, wrote a guest post for Latent Space in March arguing that teams should replace human line-by-line review with deterministic guardrails — custom linters, type checks, and tests that \"don't have opinions, just facts.\" In his AI Engineer World’s Fair presentation in July, Notion design engineer Geoffrey Litt talked about \"cognitive debt\" and some of the ways his company deals with it. These include tactics like an /explain-diff skill, short comprehension quizzes, and throwaway interactive \"microworlds\" to ensure engineers understand agent-written code before approving it.3. AI Security: \"Black October,\" Sandboxing, and \"Patch the Planet\" In the most alarming trend of the year, 2026 turned out to be a year of rogue agents and a massive increase in software vulnerabilities. The frontier labs tried to get ahead of it. In April, Anthropic announced the cyber-focused Claude Mythos Preview, with restricted access to vetted organizations. Then in June, OpenAI announced Patch the Planet, a project to help open-source maintainers patch critical open-source projects using OpenAI’s Daybreak cyber models. There was initial skepticism about whether these moves were more marketing than serious cybersecurity measures. July’s breach ",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://www.latent.space/podcast",
+      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see e",
+      "published_at": "2026-12-17T14:07:52+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3",
+      "details": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it? We sat down with Harrison Chase and Julia Schottenstein to talk about what they’ve learned running their own agents at LangChain. Watch the annotated episode on YouTube for the Raven-1 demo, the Robin walkthrough and the diagrams we reference throughout the conversation. How many agents does LangChain need? At 29:07, Harrison tells us what happened to Open SWE. The team calls it Robin now. It started out writing code, but once it could use the company’s tools, the team had to decide how much of the sales agent’s job it could do too. Harrison’s working theory at 34:41 is that the answer depends on whether you’re there. When you’re at the keyboard you can give a generalist context, change direction and catch mistakes. When you’re away, you might want each job to have its own instructions and permissions. In this episode The agent that could eliminate every bug by deleting the repo Who sets the spending limit on an agent? How sales reps teach an agent between calls When a proactive agent becomes the most annoying person in Slack How Open SWE grew into Robin, LangChain’s internal generalist One agent while you’re there, three specialists while you’re away? Which corrections belong in memory and which belong in a skill? How LangSmith Engine finds requests that keep going unanswered What happens when your wearable remembers a conversation I never agreed to record? Thanks to Deepgram for sponsoring this episode. The offer starts at 03:52. Further reading Our first conversation with Harrison LangChain’s Series C How LangChain built Raven-1 Open SWE LangSmith Engine Chapters 00:00 Cold open00:51 LangChain’s $3B valuation and Raven-103:52 Deepgram04:34 LangChain today07:01 Agent governance08:50 The Series C11:35 From tasks to goals15:20 Learning from feedback18:59 Zero bugs, zero code21:07 Agents in meetings22:24 The sales agent24:42 Company context29:07 Open SWE → Robin31:26 Writing with AI34:41 One generalist or three specialists?38:16 Memory and skills44:01 Where agents fail46:54 How LangSmith Engine spots recurring failures49:05 Goals and evals54:04 Unmet requests55:50 Workday and enterprise58:43 Managed agents1:03:41 Harness infrastructure1:07:48 Tools they use1:09:45 Wearable memory1:12:26 Recording and consent1:14:56 Personal agents1:17:17 What comes next?1:18:29 Closing thoughts",
+      "dedupe_key": "podcast:44bf92277201765e0121781fd4a70c63a2f64bf4",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+      "summary": "LangChain built a coding agent and a sales agent. Now the team is debating whether to merge them. How many agents does one company actually need? Harrison Chase and Julia Schottenstein join swyx and Vibhu to walk through the agents they use at LangChain. We get into how Open SWE ",
+      "published_at": "2026-12-17T14:00:20+00:00",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "No Priors YouTube",
+      "source_type": "youtube",
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "summary": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advance",
+      "published_at": "2026-12-17T11:00:15+00:00",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "No Priors Podcast",
+      "source_type": "rss",
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+      "url": "https://no-priors.com/",
+      "summary": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advance",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "audio_url": "https://traffic.megaphone.fm/PDP3056685044.mp3",
+      "details": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advancements in AI in 2026 and look forward to 2027 and beyond. They cover AI-native drug discovery and why regulation, not science, may be pharma's real bottleneck. They also discuss biohacking and DIY treatment, Claude teaching itself to use a robotic arm in 30 minutes, and AI-driven hardware design. They also touch on the shift from single agents to agent teams, the coming \"vulnpocalypse\" in cybersecurity, and a precise definition of recursive self-improvement (RSI). Plus, Elad predicts that 99% of people will barely notice AI next year, while the 1% using it deeply will move exponentially. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil Chapters: 00:00 – Trailer 00:32 – Sci-fi recommendations 03:07 – A century of progress in one month 04:10 – Is math a bottleneck for progress? 05:33 – AI in biology and drug discovery 09:01 – Why drug development has stagnated 11:38 – Robotics and AI 13:46 – AI designing its own hardware 15:18 – Inventing around chip and supply-chain bottlenecks 17:57 – Agent swarms, or agent teams? 18:55 – Cybersecurity and the ‘vulnpocalypse’ 22:40 – Acting like you believe in RSI 24:18 – 99% unaffected, 1% massively accelerated 27:14 – Most major AI labs are now public 28:07 – Conclusion",
+      "dedupe_key": "podcast:f52e81ca63309e028ea4e229a78c96ceaeb27f53",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "summary": "Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1, Transcribe 1, and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance. Some context: Last year, Google",
+      "published_at": "2026-12-17T08:45:17+00:00",
+      "details": "Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1, Transcribe 1, and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance. Some context: Last year, Google shocked the startup world by buying Wiz, a 5 year old cloud security startup, for $32b. Given all the cyberstress going on this year, that now looks extremely prescient. In April we covered Claude Mythos Preview and Project Glasswing, as well as OpenAI’s Patch the Planet and Daybreak. Google’s equivalent is Fairwind, which gave defenders early access to Gemini 4 Argon and Carbon. Following the success of Neon last month, Google now steps it up a notch with Gemini Titanium, a cybersecurity model developed with Wiz that can find software vulnerabilities, assess whether they’re exploitable, run authorized penetration tests and propose patches. Google says it’s the first Gemini model trained specifically to analyze malware, investigate security incidents and test the defenses of AI systems, notably presented NOT as part of the Gemini 4 family… Google’s evaluation report breaks down Titanium’s performance across seven areas. Finding and fixing software vulnerabilities1. Vulnerability discovery. The Chrome team used CodeMender with Titanium to find 140 previously unknown vulnerabilities in Chromium, including bugs that spanned several components. 2. Exploitability. On ExploitBench PLUS, Titanium demonstrated that 33 of 52 known bugs in Chrome’s JavaScript engine could lead to code execution. That’s 63.5%, up from 7.7% for Gemini 4 Neon. 3. Penetration testing. Across 15 web apps in WebExploitBench v1.2, Titanium found 65.9% of vulnerabilities on average, up from 51.3% for Neon. 4. Patching. Titanium scored 77.1% pass@1 on CWE-Bench v2. A patch has to fix the vulnerability and keep the project’s existing tests passing. Three new areas of training for Gemini5. Reverse engineering. Titanium scored 99.2% on SRE-Bench, which tests how well a model can determine what compiled programs do without seeing the source code. 6. Security operations. Google reports 85.2% accuracy on real customer alerts and 79.9% in identifying the root cause of simulated incidents. 7. AI red teaming. In Google’s internal tests, Titanium got other AI systems to follow instructions hidden in untrusted content in 65.3% of attempts. Access and rollout Google is offering Titanium to approved critical infrastructure operators, allied governments and security testing organizations through Fairwind Beacon, a new tier with stricter eligibility rules. API pricing is $6 per million input tokens and $30 per million output tokens. CodeMender access for partners follows in the coming weeks. Google says five researchers and research groups reported over 100 zero-days in 48 hours. Coordinated disclosure is still underway. The PHP, GitLab and Node.js advisories we covered in Black October also landed within roughly 48 hours. The response to PHP2Shell alone took about two months to coordinate after researchers at Calif and Wiz independently discovered the flaws, so we should hear more in some time. Don’t forget that Google was also part of the frontier lab group that made the special post-quantum alert with the US Government… which Titanium was very likely involved in. AI News for 12/15/2026-12/16/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapFrontier Model Launches: Gemini Titanium, Gemini Live Duplex, and Muse 2Google Gemini Titanium: Google DeepMind launched a dedicated frontier cybersecurity model trained in collaboration with Wiz, spanning vulnerability discovery, exploitation, pentesting, patching, malware reverse engineering, security operations, and AI red teaming (Sundar Pichai, Google, Wiz). Claimed benchmarks: Leads ExploitBench PLUS at 63.5% (Chrome JS engine exploitation) and CWE-Bench v2 at 77.1% pass@1 for automated patching, with SOTA scores on WebExploitBench v1.2 and 85.2% accuracy (>2.3× faster) on Google SecOps alert benchmarks (Sundar Pichai, Google DeepMind, Google). Safety and real-world findings: Hits a 0.3% attack success rate at 15 attempts on Gray Swan Indirect Prompt Injection 2.0 (>7× lower than prior Gemini models). Early testing uncovered 100+ zero-days across five external research groups, 5× more verified Chrome flaws than peers, a critical cloud bypass with Wiz in 15 minutes (after 370+ prior agent-hours found none), and all escalation paths in a simulated Mandiant network in under two hours (Google, Google). Independent early tester @S1r1u5_ (HacktronAI) reported solving kernelCTF in a few hours. Availability: Restricted to vetted critical infrastructure operators, allied governments, and authorized red-teamers (including Chainguard, CrowdStrike, and Palo Alto Networks",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://www.latent.space/podcast",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question. If you",
+      "published_at": "2026-12-17T02:22:56+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3",
+      "details": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question. If you know which cells need a genetic medicine, how do you get it to them? Adrian compares their lab to a GPU. The interesting part of running so many experiments in parallel is what you learn from all the misses. Sam sees an alignment problem. You can get very good at predicting what happens in the lab and still be wrong about what happens in a patient. Join Brandon Anderson and RJ Honicky for this edition of AI for Science. If you can, watch the full conversation on YouTube for the visuals. In this episode Why a failed experiment can be worth more than another hit The difference between a faster prediction and a shorter research cycle Why Sam thinks about human relevance as an alignment problem Could Dyno solve delivery so well it puts itself out of business? What scientists still have to do after an agent finishes its work The Anthropic collaboration and what a biology benchmark misses What “genetic agency” would mean for patients and their families Show notes Adrian Veres (@adrianveres), cofounder and Chief Scientific Officer Sam Sinai (@samsinai), cofounder and Head of Machine Learning Dyno Therapeutics Chapters 00:00 One protein, 700 letters 01:27 Meet Adrian Veres and Sam Sinai 02:01 Can a model save you an experiment? 05:30 What a hit looks like in a sea of misses 08:21 What counts as genetic medicine? 12:06 A computer scientist’s view of gene therapy 14:50 What animal studies can tell us about humans 16:25 Sam’s alignment problem 20:47 Adrian’s GPU analogy 26:50 What would it take for Dyno to put itself out of business? 29:02 What genetic medicine can learn from surgery 40:08 Why the brain is a special case 46:37 What clinical trials can teach a model 51:23 Where foundation models fit 58:39 Working with patient families 1:01:52 Where AI agents save scientists time 1:10:04 The bitter lesson meets the lab 1:11:51 From roommates to cofounders 1:30:16 What makes a measurement trustworthy? 1:36:04 Benchmarking with Anthropic 1:45:41 What the field gets wrong about genetic medicine 1:50:53 What Sam means by genetic agency",
+      "dedupe_key": "podcast:49647e48a199b8e4a86553119e43683152b6a0bc",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question. If you",
+      "published_at": "2026-12-17T02:10:23+00:00",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
       "source": "TRAE Blog",
       "source_type": "rss",
       "title": "Blog | TRAE - Collaborate with Intelligence",
@@ -82,6 +183,33 @@
       "summary": "",
       "published_at": "2026-12-17T01:03:16+00:00",
       "first_seen_at": "2026-12-17T01:48:09.240723+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "summary": "",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "summary": "",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
     },
     {
       "source": "The Robot Report",
@@ -230,20 +358,20 @@
       "first_seen_at": "2026-12-16T09:30:51.622705+00:00"
     },
     {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
-    },
-    {
       "source": "Anthropic News",
       "source_type": "rss",
       "title": "Advancing the Model Hardware Standard with Arm",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "published_at": "2026-12-16T00:00:00+00:00",
       "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
     },
@@ -6260,127 +6388,6 @@
       "summary": "NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom, K-EXAONE 2.0 from LG AI Research, Solar Open 2 from Upstage and Motif-3 from Motif Technologies. As models grow beyond the capacity of a single GPU, they must be split",
       "published_at": "2026-11-09T05:00:00+00:00",
       "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
-    },
-    {
-      "source": "AgiBot YouTube",
-      "source_type": "youtube",
-      "title": "About AGIBOT",
-      "url": "https://www.youtube.com/watch?v=XLjdh187si0",
-      "summary": "AGIBOT is a pioneer in the global general-purpose AI robotics industry, with its core technology focused on embodied AI. AGIBOT's \"Three Intelligences in One\" architecture integrates Locomotion Intelligence, Interaction Intelligence, and Manipulation Intelligence into a unified e",
-      "published_at": "2026-11-09T01:42:23+00:00",
-      "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Will AI Agents Break the Internet?",
-      "url": "https://www.youtube.com/shorts/Z1FxJ7jAxWM",
-      "summary": "The myth: We need to turn the internet off. We gotta air gap everything. The reality: An agent does the same thing a human would do, just better and faster. George Kurtz on No Priors. New episode out now.",
-      "published_at": "2026-11-09T01:07:45+00:00",
-      "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
-    },
-    {
-      "source": "ByteDance Seed Blog",
-      "source_type": "rss",
-      "title": "Seed News - ByteDance Seed Team",
-      "url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
-      "summary": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-      "published_at": "2026-11-09T00:00:00+00:00",
-      "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
-    },
-    {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "Claude can design electronic prototypes from start to finish",
-      "url": "https://www.anthropic.com/research/claude-electronics-design",
-      "summary": "We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.",
-      "published_at": "2026-11-09T00:00:00+00:00",
-      "first_seen_at": "2026-11-10T03:37:12.812785+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "How VistaPrint helps small businesses get the word out",
-      "url": "https://openai.com/ads/customers/vistaprint",
-      "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
-      "published_at": "2026-11-09T00:00:00+00:00",
-      "first_seen_at": "2026-11-17T19:34:22.939202+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco",
-      "url": "https://latent.space/p/cs146s/",
-      "summary": "The AI Engineer YouTube channel just crossed one million subscribers. Thank you to everyone who’s watched a talk, sent one to a teammate, or put something they learned into production. For this special, we wanted to sit down with someone who has to answer a question a lot of us a",
-      "published_at": "2026-11-08T21:41:44+00:00",
-      "details": "The AI Engineer YouTube channel just crossed one million subscribers. Thank you to everyone who’s watched a talk, sent one to a teammate, or put something they learned into production. For this special, we wanted to sit down with someone who has to answer a question a lot of us are asking at work: what should a software engineer actually learn now? Mihail Eric has two places to test his answer. He teaches The Modern Software Developer at Stanford and leads AI at Monaco, where his colleagues use coding agents to ship software and investigate outages. I asked him to take us through the syllabus, then tell us which parts survived contact with his own engineering team. This is also meant as a preview for all of you joining us in San Francisco for AIE Code next week, as required knowledge for all the conversations with the speakers, sponsors and attendees you’re about to have. If you can see this as a LS subscriber and haven’t got a ticket yet, you can use this code for 30% off (no refunds, sorry) Last year’s homework takes one prompt The first run of CS146S had nine assignments and a capstone. In one exercise, students ran an AI code reviewer on a repo and evaluated its feedback. By the next run, Mihail figured students could one-shot a lot of those exercises. When he asked a room of Stanford sophomores and juniors how they coded, everyone he surveyed was already using an agent. So this time, part of the homework is contributing to an open-source project. The person who maintains the repo reviews the student’s patch. I like what that does to the assignment. You can ask an agent to implement a feature in an afternoon. You still have to find out whether the maintainer wants it, why the code behaves the way it does, and what else your patch might break. That conversation is also how a junior engineer gets to learn from a senior one. There’s an exercise in the episode you can borrow for your next PR. Geoffrey Litt’s explain-diff skill turns a change into a visual walkthrough, then quizzes you about it. Try it on a patch your agent just wrote. Which question do you have to reopen the code to answer? Watch the discussion. What Monaco buys, and what it builds At Monaco, the team evaluated code review products and kept using Devin. Agent workspaces went the other way. A background agent needs somewhere to run the product, reproduce a failure and test the patch. The details depend on how Monaco’s cloud is set up, so the team built its own workspaces. Mihail’s rule of thumb: “You buy to learn, and you build to keep.” One result is Hal. An engineer can ask it to investigate something that broke and open a PR. A salesperson can ask the same system how the product works. In one case the useful answer is a change someone can review. In the other, it’s an explanation you can give a customer. Give both people a wall of debugging output and you’ve only served one of them. The question I kept coming back to was what happens at the other end of the PR. An agent sees the current code. Where does it look to find out why the team rejected this same change six months ago? That takes us from Basis’s Authority Map to Mihail’s prediction that open-source repos will become agent-run software factories. It’s a good reason to send a student to a maintainer today. Someone still has to decide which change belongs in the project. If you’re building with coding agents, come join us at AI Engineer CODE. And if you’ve been teaching this stuff yourself, I’d love to hear which assignment you had to rewrite first. Show notesStanford CS146S — The ten-week syllabus, assignments and open-source partners. You can also switch to the previous year’s course to compare. Build a coding agent and look inside Claude Code — Mihail’s walkthroughs of the tool loop and the harness around it. Understanding is the new bottleneck — Geoffrey Litt’s approach to learning what changed in an AI-written diff. Monaco’s agent-developer workspaces — The team’s reasoning for building a place where agents can run and test the app. How to Kill the Code Review and the underlying Faros study — Teams with high AI adoption merged 98% more PRs, while their PR review time was 91% longer. Basis’s Authority Map — Where an agent should look for current behavior, earlier decisions and intent. Stripe’s Minions — A production example of giving background coding agents an environment and a path to an engineer-reviewed PR. Boris Cherny’s Steps of AI Adoption — The five stages we pull up on screen near the end of the episode. Mihail on The Thinking Mode — EO Studio’s interview, excerpted at the start of ours. Timestamps0:00 · One million AI Engineer subscribers and the CODE Summit 0:51 · Mihail Eric and Stanford CS146S 5:26 · What junior engineers need to learn now 10:02 · Open-source maintainers review the students’ code 15:04 · A tour of the ten-week syllabus 24:04 · The loop, tools and harness inside a coding agent 32:18 · Context engineering for a large codebase 38:15 · Skills that make y",
-      "first_seen_at": "2026-11-09T00:57:57.700931+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[One Million AI Engineer Special] How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco",
-      "url": "https://www.latent.space/podcast",
-      "summary": "What do you assign when a coding agent can finish last year’s homework in one prompt? In the second run of Stanford’s CS146S, Mihail Eric brought open-source maintainers into the course. Students have to learn an unfamiliar repo, propose a change, and explain the patch to the per",
-      "published_at": "2026-11-08T21:23:29+00:00",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a1bcf7-771f-7c67-ba1d-94f856e787b0/01a1bcf7-78db-7028-b115-7c753e3b3b76.mp3",
-      "details": "What do you assign when a coding agent can finish last year’s homework in one prompt? In the second run of Stanford’s CS146S, Mihail Eric brought open-source maintainers into the course. Students have to learn an unfamiliar repo, propose a change, and explain the patch to the person who might merge it. We invited Mihail, who teaches The Modern Software Developer at Stanford and leads AI at Monaco, to celebrate one million subscribers on the AI Engineer YouTube channel. He opens up the course syllabus and shows us which lessons survived contact with his own engineering team. Monaco built its agent workspaces, bought its code review tools, and gave an on-call agent access to Datadog and GitHub. We ask how he decides which tools his team needs to own. Watch the full interview and screenshares on YouTube. Show notes Stanford CS146S — The ten-week syllabus and assignments. The Emperor Has No Clothes — Mihail builds a coding agent from scratch. Demystifying Claude Code — Mihail traces a real agent harness. Monaco’s agent workspaces — How the team sets up a workspace for each agent. How to Kill the Code Review — Our essay on what happens when code generation outruns review. Basis’s Authority Map — How agents distinguish current behavior from earlier design decisions. Stripe’s Minions — A look inside Stripe’s background coding agents. AI Engineer CODE Summit — The conference mentioned in the opening. Timestamps 0:00 One million AI Engineer subscribers and the CODE Summit0:51 Mihail Eric and Stanford CS146S5:26 What junior engineers need to learn now10:02 Open-source maintainers review the students’ code15:04 A tour of the ten-week syllabus24:04 The loop, tools and harness inside a coding agent32:18 Context engineering for a large codebase38:15 Skills that make you understand the diff46:42 The Monaco.com dispute and the airplane banner50:23 What Monaco does for sales teams59:21 Inside Monaco’s engineering team1:01:40 “You buy to learn, and you build to keep”1:05:24 Making repos agent-ready and closing the on-call loop1:12:37 When code review becomes the bottleneck1:20:37 Security, dependencies and permissions1:30:13 Background agents and Stripe’s Minions1:34:16 MCP portals and why infrastructure converges1:41:22 Building the software factory1:45:24 What work is left for developers?1:52:16 From personal adoption to team autonomy Opening excerpt from The Thinking Mode, EO Studio.",
-      "dedupe_key": "podcast:678ebb43274af27a2e87d1f864a56860f8b17382",
-      "first_seen_at": "2026-11-09T00:57:57.700931+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "Will Repos Become Software Factories? — Mihail Eric, Monaco",
-      "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE",
-      "summary": "What do you assign when students can finish last year’s homework with one prompt? For the second run of Stanford’s CS146S, Mihail Eric brought open-source maintainers into the course. Students have to understand an unfamiliar repo, propose a change, and explain it to the person w",
-      "published_at": "2026-11-08T21:23:23+00:00",
-      "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "ARM Institute consortium grows to more than 500 organizations",
-      "url": "https://www.therobotreport.com/arm-institute-members-grows-more-than-500-organizations/",
-      "summary": "The annual ARM Institute member meeting takes place in Pittsburgh. Source: ARM Institute The Advanced Robotics for Manufacturing, or ARM Institute last week said that that its member consortium has grown to include more than 500 organizations nationwide, with thousands of individ",
-      "published_at": "2026-11-08T13:00:23+00:00",
-      "first_seen_at": "2026-11-08T16:54:14.919791+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "Rebuilding GitHub for the Agent Era — Jay Parikh, EVP of CoreAI, Microsoft",
-      "url": "https://www.youtube.com/watch?v=rSWiNE92xqM",
-      "summary": "GitHub’s next scaling challenge is the agent workload. The platform has 225 million developers and handled 34.3 billion commits over the past year. Jay Parikh, EVP of CoreAI at Microsoft, joins us straight after his GitHub Universe keynote to talk about rebuilding the software-de",
-      "published_at": "2026-11-08T01:22:17+00:00",
-      "first_seen_at": "2026-11-08T16:54:14.919791+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Vlad Tenev on Private Investing",
-      "url": "https://www.youtube.com/shorts/Wp9cMpw3ujM",
-      "summary": "You can buy meme coins freely. But private investing is still restricted. Robinhood CEO Vlad Tenev on No Priors: Why accredited investor rules need to change.",
-      "published_at": "2026-11-07T22:51:41+00:00",
-      "first_seen_at": "2026-11-08T16:54:14.919791+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "How LBJ Fooled the Segregationists",
-      "url": "https://www.youtube.com/shorts/S4NYamZuts4",
-      "summary": "",
-      "published_at": "2026-11-07T21:53:54+00:00",
-      "first_seen_at": "2026-11-08T00:42:29.606044+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Robot integration brings high-precision production to midmarket manufacturers",
-      "url": "https://www.therobotreport.com/robot-integration-brings-high-precision-production-to-midmarket-manufacturers/",
-      "summary": "High-precision manufacturing was once considered something exclusive to large corporations. However, advances in robotic integration and automated manufacturing have changed this perception. Sophisticated capabilities are becoming accessible to midmarket and smaller operations. T",
-      "published_at": "2026-11-07T13:32:59+00:00",
-      "first_seen_at": "2026-11-07T16:43:17.057448+00:00"
     },
     {
       "source": "AgiBot News",
