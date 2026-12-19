@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T00:37:27.330809+00:00",
+  "updated_at": "2026-12-19T15:40:14.114003+00:00",
   "count": 700,
-  "new_count": 512,
+  "new_count": 473,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -64,6 +64,16 @@
     "Coze Changelog"
   ],
   "items": [
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "summary": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API. Dec 2 — Gemini 4 Liv",
+      "published_at": "2026-12-19T06:17:33+00:00",
+      "details": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2] Dec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16] Dec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task. Multimodal delegation. In Responses mode, a request can include up to 8 sampled video frames and 15 seconds of the user's most recent audio (the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent. Delegation docsVoice context compaction. At 90% of the 128K context window, GPT-Live starts a replacement voice engine in the same session, with up to 8,192 tokens of conversation history. Previous video frames are lost in the summary. Session docsDecisions as triggers. The training shows how to monitor the input or output transcript continuously for UI updates, guardrails or when to force a delegation. The same course covers prompt-to-voice generation and evaluating conversation quality separately from actual task completion. TrainingWhat does an hour of conversation cost? On Artificial Analysis's benchmark, the estimated costs per hour of input audio are: Gemini Live Duplex 1 (Medium): $8.12 GPT-Live-1.2 (Astra High): $7.50 Gemini 4 Live (High): $4.15 Gemini Live 1 (High): $3.59 Meta Muse Realtime Voice: $1.41 Inkling Interaction: API price undisclosed. Free playground offers 15 six-minute sessions a day. OpenAI's base session pricing works out to $3/hour for audio, $4.20/hour with video and $1.20/hour on standby, with backend reasoning and tools billed separately. Standby can be configured after 5–60 seconds of inactivity. Mike Cannon-Brookes on the pod Special highlight of today’s pod with Atlassian CEO Mike Cannon-Brookes — one of our growing lists of public company CEOs to grace the pod. We’ve covered the company from their IPO at $300m ARR. Now with $7.8B ARR in FY27, their AI story is both new and surprisingly timeless: Context is king, Collaboration is still the solution, Teamwork (between humans and agents) is how we orchestrate, plan, and deliver the most important work of our lives. He also endorses the No AI Slop manifesto we featured last month. Here’s our discussion: AI Twitter RecapModel Launches: Gemini Helium, GPT-Live-1.2 and Muse Glimmer 1.5Gemini Helium: Google DeepMind released Gemini Helium as a faster, token-efficient successor to Gemini 4 Hydrogen for high-volume workloads, coding, and parallel subagent swarms (announcement, details). Pricing and specs: Priced at $1.50/$7.50 per 1M input/output tokens with a 95% cached-input discount ($0.075), matching Hydrogen, with a 1M context window (1M max output) and five thinking levels including a restored minimal mode and default high (specs, breakdown, ValsAI). Claimed results: Matches Hydrogen's top score at default high using over 40% fewer output tokens, finishes coding turns up to 2x faster at xhigh, and in live internal coding tests cuts developer edit reverts by 40%, unrequested actions by over 50%, and fabricated claims by nearly half (DeepMind). Independent evals: Scores 55 at xhigh on Artificial Analysis Intelligence Index v5.1—tying Claude Opus 5.5 (max)",
+      "first_seen_at": "2026-12-19T15:40:14.114003+00:00"
+    },
     {
       "source": "Z.ai Release Notes",
       "source_type": "rss",
@@ -178,7 +188,7 @@
     {
       "source": "a16z AI YouTube",
       "source_type": "youtube",
-      "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
+      "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
       "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
       "summary": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evolved from a niche corner of finance into a major so",
       "published_at": "2026-12-18T15:30:34+00:00",
@@ -250,6 +260,15 @@
       "published_at": "2026-12-18T03:39:31+00:00",
       "details": "In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures, its attempt to do something similar for biology. 2.3 million leads → 270 conjectures The technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel: 2.3 million estimated unique research leads generated by Claude agents. 331,000 flagged as promising and investigated by other agents. 60,000 posted to a forum for human review; scientists engaged with about 2,000. 690 highly ranked leads reviewed by 17 scientists. 270 manually curated for the study, about 0.012% of the original leads. Agents checked the literature, sought supporting data and narrowed claims to the evidence. Claude and the scientists ranked leads on impact, likelihood of being true, novelty and quality. Anthropic reports experimental evidence for four selected early examples. We still do not know the catalog’s overall experimental success rate. Methods44 conjectures about genetic codes alone The genetic codes section includes new amino acids, unusual DNA modifications, codons that change meaning, and possible exceptions to the familiar three-letter units that encode proteins. A pair of marine protists may encode 85% of their mitochondrial prolines using four-base codons. One of the most consequential is a possible 23rd genetically encoded amino acid in soil bacteria. The genomic and public protein data suggest a candidate beyond the 22 known amino acids. The entry also publishes limitations: several blind tests fell short of their thresholds, and a modification after the protein was made could account for the observation. It remains an open conjecture. Each catalog entry includes the potential significance, supporting evidence, limitations and references. One Model 7 agent beats 100 Opus 5.5 agentsFigure S7b, highlighted by @kimmonismus and @scaling01, shows that in 24 hours a single unreleased Model 7 agent generated more top-rated leads than 100 Opus 5.5 agents. Ten Model 7 agents roughly matched 100 Mythos 5.2 agents. What counts as a top-rated lead? Model 7 rated each lead two or three times, blinded to its generating model, using around 50 scientist-assessed examples as guidance. The five-point rubric runs from minor observations (1) to insights on one family or pathway (2), new mechanisms (3), findings that alter a domain or major process (4), and discoveries with implications across biology (5). Ratings of 4 or 5 count as top-rated. The score measures the impact if the claim is true. In a separate rederivation test, models received the underlying evidence with species names hidden. Model 7 recovered the central claim in 99.7% of attempts, versus 97% for Model 4 and 91% for Mythos 5.2. Without the data, Model 7 recovered only one conjecture. This demonstrates how well the models can infer the claims from the available evidence. Experimental testing is still needed. Up to $100M for researchers to test these conjectures The grant FAQ and program terms spell out how the next stage works: $120,000 cash per initial grant, including up to $20,000 of institutional overhead, plus $100,000 in Claude credits valid for 12 months. One grant per conjecture, with rolling reviews starting January 2027. Eligible universities and nonprofits worldwide can apply, including postdocs and students with PI approval. Other labs can independently pursue any of the ideas. Claude assists the application review, while Anthropic’s scientists decide based on research rigor, feasibility, team expertise, commitment to open results and biosecurity. Additional funding may be requested after public progress. Grantees are asked to publish results within six months, including inconclusive findings. Their institutions retain the results and intellectual property, and Anthropic has no publication-approval rights. Dario’s compressed 21st century In 2024’s Machines of Loving Grace, Dario Amodei predicted that powerful AI could compress 50–100 years of biological and medical progress into 5–10 years. He singled out the latency of physical experiments and the need for sequential results as constraints, even with massive parallelism. In September, Anthropic opened its own biology lab to begin testing Claude’s ideas. Just this Sunday on 60 Minutes, Dario described Claude mining genomic data for therapeutic insights. In math, much of the verification work can happen in Lean. In biology, experiments take time, equipment, and scientists. The scale of the catalog makes the grant program especially interesting: the next measure of progress is how many of these conjectures independent labs can validate, and how quickly. Effectively crowdsourcing verification is a very clever solution, but one does wonder how science as an academic pursuit works if you effectively throw a million monkeys on typewrite",
       "first_seen_at": "2026-12-18T16:35:57.517409+00:00"
+    },
+    {
+      "source": "Anthropic News",
+      "source_type": "rss",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_at": "2026-12-19T15:40:14.114003+00:00"
     },
     {
       "source": "Hugging Face Blog",
@@ -669,15 +688,6 @@
       "first_seen_at": "2026-12-16T09:30:51.622705+00:00"
     },
     {
-      "source": "Anthropic News",
-      "source_type": "rss",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
-    },
-    {
       "source": "Agility Robotics",
       "source_type": "rss",
       "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI | Agility",
@@ -685,6 +695,15 @@
       "summary": "",
       "published_at": "2026-12-16T00:00:00+00:00",
       "first_seen_at": "2026-12-18T00:43:18.015362+00:00"
+    },
+    {
+      "source": "Anthropic News",
+      "source_type": "rss",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
     },
     {
       "source": "OpenAI News",
@@ -6370,24 +6389,6 @@
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
       "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
       "published_at": "2026-11-10T13:00:00+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "published_at": "2026-11-10T12:02:28+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Helping caregivers use AI in everyday life",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-      "published_at": "2026-11-10T12:00:00+00:00",
       "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
     },
     {
