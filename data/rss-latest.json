@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T16:35:57.517409+00:00",
+  "updated_at": "2026-12-19T00:37:27.330809+00:00",
   "count": 700,
-  "new_count": 505,
+  "new_count": 512,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,89 @@
   ],
   "items": [
     {
+      "source": "Z.ai Release Notes",
+      "source_type": "rss",
+      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/release-notes/new-released",
+      "summary": "Follow along with updates across Z.AI’s models",
+      "published_at": "2026-12-19T00:38:03.054813+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:2dacb3e76225d4b50d04c74cc539c99973cd5a8bac2aa8d5e0d5b8fcbb05ecbe",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "Google Research Blog",
+      "source_type": "rss",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "summary": "Machine Intelligence",
+      "published_at": "2026-12-18T22:05:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "summary": "Boston Dynamics brought Atlas to Hyundai Motor Group Metaplant America (HMGMA) for a week-long proof-of-concept deployment. | Credit: Boston Dynamics Boston Dynamics’ Atlas humanoid robot completed 98% of an end-to-end automotive parts-sequencing trial at Hyundai’s Georgia facili",
+      "published_at": "2026-12-18T20:44:04+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "How powerful is the AI we can’t use?",
+      "url": "https://www.youtube.com/shorts/wbRudJPOFG4",
+      "summary": "",
+      "published_at": "2026-12-18T20:08:27+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "Google Research Blog",
+      "source_type": "rss",
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "summary": "Algorithms & Theory",
+      "published_at": "2026-12-18T19:40:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "Runway",
+      "source_type": "rss",
+      "title": "Imagine Documentaries on Archival Footage, Authenticity and Generative Tools | Runway Customer Stories",
+      "url": "https://runway.com/news/customers/imagine-documentaries",
+      "summary": "How Imagine puts Runway’s tools to work on archival and pre-visualization while keeping authenticity at the center of the work.",
+      "published_at": "2026-12-18T18:00:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "summary": "This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie, the company’s “always-on, autonomous agent for enterprise work.” Databric",
+      "published_at": "2026-12-18T17:59:00+00:00",
+      "details": "This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie, the company’s “always-on, autonomous agent for enterprise work.” Databricks also announced $4 billion in strategic funding at a $236B valuation. For a company that initially began in the big data era of the 2010s, it has been growing remarkably well in the AI era — it’s surpassed an $8 billion revenue run-rate, an increase of more than 70% year-over-year. Crucially, Databricks says the latest funding will be used to advance Genie and Unity Ontology, an indication that Databricks is going all-in on enterprise agents. This is no longer just a data lakes company! Unity Ontology architecture; diagram by Databricks To understand how Genie and Unity Ontology work together, we spoke with Genie product lead, Ken Wong. Using Genie and Unity Ontology When Wong starts every work day, he does a “vibe check” with his agent. Because Genie is connected to Databricks’ product usage data and Slack, it will correlate business data with Slack conversations — across both internal channels and external discussions with customers. “Over the last…let’s call it three months, [Genie] has developed this understanding of how these conversations map to individuals and topics that I care about,” he explained. “And it'll actually draft up emails and Slacks for me to go ping different groups inside the organization about these different hot topics.” He joked that Genie is more articulate than him, but more importantly “has a much more complete view of the business than I do.” That wider view is courtesy of Unity Ontology. The Databricks “Data + AI Platform”; diagram via Databricks website Databricks describes Unity Ontology as “an open, governed context layer that every business can own.” On the open sourcing, Databricks stated that an initial implementation of Unity Ontology has been released “on a branch in Unity Catalog OSS,” the company’s existing governance platform. The two products together “bring data, AI, and enterprise context under one open governance model.” Also part of the overall package is Ontology Manager (the control plane), the Unity Ontology MCP, and various APIs. Databricks plans to support ontology import and export in formats including RDF, OWL, OKF and Apache Ossie. The context layer market Back in June, we had Databricks cofounders Matei Zaharia and Reynold Xin on the podcast to discuss how the company is moving beyond the lakehouse into a full data-and-AI operating system. That was shortly after Genie Ontology was launched, alongside Genie One, which expanded the original Genie beyond conversational analytics. Since that time, Databricks has become more focused on the context layer. After noting customer feedback on the initial releases in June, Databricks clearly saw an opportunity for its software to be a central hub for AI data and agents. Per CEO Ali Ghodsi’s tweet this week, that eventually led to the decision to open source the ontology. When announcing Unity Ontology, CTO Zaharia wrote that “context layers are increasingly the bottleneck for enterprise AI and are so important that we believe they will need to be open and easily extendable by every company.” The fact that Databricks is open-sourcing its context layer is a hint that this is already a competitive market. Snowflake, Palantir, Microsoft and NVIDIA offer the closest comparisons to Databricks’ Unity Ontology. Of these, only NVIDIA has also open-sourced its product. But as the table below shows, the context layer market is broader. Atlassian’s Teamwork Graph, for example, focuses on connecting work across apps. This market will continue to heat up as the AI era matures. That’s because as frontier AI models become more and more interchangeable, it’s not just the harness layer that businesses will want to swap out or customize. It’ll be the context layer, too. Especially since managing your business data will be a key differentiator in enterprise AI.The Unity Ontology approach to context layers Of all Databricks’ competitors, the one most associated with ontologies is Palantir. Fundamentally, Palantir aims to build a “digital twin” of how a business operates. Whereas Databricks’ Unity Ontology is more like a self-updating knowledge base, which both Genie and external agents can use. View post on X ↗ How Unity Ontology gathers and manages contextual data has similarities to Google’s search engine. Like Google with its PageRank algorithm, Unity Ontology automatically learns organizational knowledge and ranks its authority. Rather unimaginatively, Databricks named its system OntoRank. Just like its namesake, OntoRank ranks pieces of information based in part on how much they’re referenced and used. There are differences. When ranking a piece of data, OntoRank takes into account its organizational context. “So we support, natively, concepts like an ",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "Runway",
+      "source_type": "rss",
+      "title": "Datta Gives Every Candidate a Real-Time Technical Interview with Runway Characters | Runway Customer Stories",
+      "url": "https://runway.com/news/customers/datta",
+      "summary": "Datta built Clara, a real-time video interviewer, on Runway Characters. 92.5% of candidates would recommend it and recruiters save up to 46% of validation time.",
+      "published_at": "2026-12-18T17:53:43.839000+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "Google Research Blog",
+      "source_type": "rss",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "summary": "Health & Bioscience",
+      "published_at": "2026-12-18T16:53:57+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
       "source": "TRAE Blog",
       "source_type": "rss",
       "title": "Blog | TRAE - Collaborate with Intelligence",
@@ -75,16 +158,6 @@
       "first_seen_at": "2026-12-18T16:35:57.517409+00:00"
     },
     {
-      "source": "Z.ai Release Notes",
-      "source_type": "rss",
-      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
-      "url": "https://docs.z.ai/release-notes/new-released",
-      "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-18T16:36:40.766708+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:fd3fa3f3b2956d1bd2a0d11658c371dba17f375706e9e0f095c0dceb7205cc94",
-      "first_seen_at": "2026-12-18T16:35:57.517409+00:00"
-    },
-    {
       "source": "GitHub Blog",
       "source_type": "rss",
       "title": "Adding custom CodeQL queries to Code Scanning",
@@ -92,6 +165,15 @@
       "summary": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning. In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be benefi",
       "published_at": "2026-12-18T16:00:00+00:00",
       "first_seen_at": "2026-12-18T16:35:57.517409+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
     },
     {
       "source": "a16z AI YouTube",
@@ -126,11 +208,29 @@
     {
       "source": "OpenAI News",
       "source_type": "rss",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "published_at": "2026-12-18T08:00:00+00:00",
       "first_seen_at": "2026-12-18T16:35:57.517409+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
     },
     {
       "source": "Hugging Face Blog",
@@ -161,6 +261,42 @@
       "first_seen_at": "2026-12-18T16:35:57.517409+00:00"
     },
     {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
       "source": "GitHub Blog",
       "source_type": "rss",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -186,6 +322,15 @@
       "summary": "",
       "published_at": "2026-12-17T19:24:18+00:00",
       "first_seen_at": "2026-12-18T00:43:18.015362+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+      "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+      "summary": "MeRA gives CreateMe precise control over how fabric is shaped and joined, all without sewing. | Source: CreateMe This week, CreateMe Technologies launched its first direct-to-consumer T-shirt built on its MeRA robotic production line. Instead of being held together by stitches, t",
+      "published_at": "2026-12-17T19:18:33+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
     },
     {
       "source": "Hugging Face Blog",
@@ -235,9 +380,18 @@
     {
       "source": "The Robot Report",
       "source_type": "rss",
+      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+      "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+      "summary": "This is a transcript from our recent conversation on The Robot Report Podcast with Nagesh Puppala, VP of Robotics at Intel. Listen to the full audio conversation here. Mike Oitzman, The Robot Report: What products are you responsible for at Intel, and what are you watching in rob",
+      "published_at": "2026-12-17T16:27:38+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
       "title": "How to win your first customers in robotics",
       "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
-      "summary": "For a robotics company, the first customers you land are crucial to your success, but convincing them to work with you before you have a track record can be challenging. Here’s what we’ve learned from our first customer relationships, from picking the right problem to solve to en",
+      "summary": "Amy’s Kitchen became Chef Robotics’ first customer in 2022 and subsequently expanded its robot deployments. | Credit: Chef Robotics For a robotics company, the first customers you land are crucial to your success, but convincing them to work with you before you have a track recor",
       "published_at": "2026-12-17T15:55:53+00:00",
       "first_seen_at": "2026-12-17T17:02:20.176916+00:00"
     },
@@ -383,7 +537,7 @@
       "source_type": "rss",
       "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
       "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-      "summary": "Agility Robotics today released its first public earnings report since it debuted on the Nasdaq in November. The company said it expects total expenses of $183 million in 2026, with “negligible” revenue. Looking ahead, Agility has $300 million in committed orders for Digit, subje",
+      "summary": "Digit 5 includes Agility’s proprietary human detection software and functional safety behaviors to allow it to work safely around people. | Source: Agility Robotics Agility Robotics today released its first public earnings report since it debuted on the Nasdaq in November. The co",
       "published_at": "2026-12-16T23:35:43+00:00",
       "first_seen_at": "2026-12-17T01:48:09.240723+00:00"
     },
@@ -560,6 +714,15 @@
       "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
     },
     {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "AI for Scientific Discovery: How Researchers Use Claude",
+      "url": "https://www.anthropic.com/research/working-papers/2026-05",
+      "summary": "A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
       "source": "Latent Space",
       "source_type": "rss",
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
@@ -585,7 +748,7 @@
       "source_type": "rss",
       "title": "Human delivery drivers are showing Spot the way",
       "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
-      "summary": "Boston Dynamics today announced a partnership with Veho to test its Spot quadruped for last-mile delivery. A pilot is currently underway in Boston neighborhoods. Interestingly, both companies have been down this road before. Nearly a decade ago, Boston Dynamics tested an earlier,",
+      "summary": "The conveyor on top of Spot will be outfitted with stop sensors, making it possible to split a single payload into multiple deliveries. | Credit: Boston Dynamics Boston Dynamics today announced a partnership with Veho to test its Spot quadruped for last-mile delivery. A pilot is ",
       "published_at": "2026-12-15T21:08:36+00:00",
       "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
     },
@@ -666,7 +829,7 @@
       "source_type": "rss",
       "title": "ABB wants AI developers to put its robots to work",
       "url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
-      "summary": "ABB Robotics is making it easier for AI developers to get their hands dirty with industrial robots. ABB Robotics today introduced OmniCore RobotDriver, a software library that enables developers to control its industrial robots and collaborative robots using some of the newer pro",
+      "summary": "OmniCore RobotDriver gives developers native C++ and Python interfaces, as well as an official ROS 2 driver. | Credit: ABB Robotics ABB Robotics is making it easier for AI developers to get their hands dirty with industrial robots. ABB Robotics today introduced OmniCore RobotDriv",
       "published_at": "2026-12-15T17:51:13+00:00",
       "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
     },
@@ -747,7 +910,7 @@
       "source_type": "rss",
       "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
       "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
-      "summary": "Anyware Robotics and Saddle Creek Logistics Services are expanding automation at Saddle Creek’s Modesto, Calif., facility. Two Pixmo mobile manipulators are now performing double duty, unloading cases from trailers and containers and stacking them on pallets for storage. The robo",
+      "summary": "Anyware Pixmo robots can perform multiple operations on the warehouse floor, including trailer unloading and palletizing/depalletizing. | Credit: Anyware Robotics Anyware Robotics and Saddle Creek Logistics Services are expanding automation at Saddle Creek’s Modesto, Calif., faci",
       "published_at": "2026-12-15T14:00:00+00:00",
       "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
     },
@@ -883,7 +1046,7 @@
       "source_type": "rss",
       "title": "Meet the robots helping FedEx deliver packages through the holidays",
       "url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
-      "summary": "Alongside the many human workers in FedEx facilities and delivering packages this holiday season, there are also robots making the job easier. FedEx is using AI-powered robots to load and unload packages into trailers, and is even exploring autonomous trucking technology to bette",
+      "summary": "On the left, Berkshire Grey’s Scoop system, and on the right, Dexterity’s Mech system. | Source: FedEx Alongside the many human workers in FedEx facilities and delivering packages this holiday season, there are also robots making the job easier. FedEx is using AI-powered robots t",
       "published_at": "2026-12-14T21:06:41+00:00",
       "first_seen_at": "2026-12-16T20:07:58.555786+00:00"
     },
@@ -1101,7 +1264,7 @@
       "source_type": "rss",
       "title": "Why cataract surgery is an eye-opening challenge for robots",
       "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-      "summary": "Surgeons perform an estimated 3.8 million cataract procedures annually in the U.S. and more than 20 million worldwide. Cataract surgery is one of the world’s most common operations, and robotic assistance for the procedure is still in early clinical testing. Dr. Jean-Pierre Hubsc",
+      "summary": "Horizon’s Polaris surgical system brings together advanced robotics and intelligent imaging. | Source: Horizon Surgical Systems Surgeons perform an estimated 3.8 million cataract procedures annually in the U.S. and more than 20 million worldwide. Cataract surgery is one of the wo",
       "published_at": "2026-12-11T18:52:13+00:00",
       "first_seen_at": "2026-12-12T03:55:53.101475+00:00"
     },
@@ -1191,7 +1354,7 @@
       "source_type": "rss",
       "title": "How Hai Robotics doubled its contracted robots in three months",
       "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-      "summary": "Hai Robotics announced this week that more than 20,000 HaiClimber robots had been contracted for customer projects worldwide as of the end of November 2026. This is double the figure announced at its 10,000-robot milestone in August 2026. “Reaching the next 10,000 in just months ",
+      "summary": "HaiPick Climb in operation at Sportswear company ANTA’s warehouse. | Source: Hai Robotics Hai Robotics announced this week that more than 20,000 HaiClimber robots had been contracted for customer projects worldwide as of the end of November 2026. This is double the figure announc",
       "published_at": "2026-12-10T23:49:12+00:00",
       "first_seen_at": "2026-12-11T04:05:57.621586+00:00"
     },
@@ -1293,7 +1456,7 @@
       "source_type": "rss",
       "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
       "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-      "summary": "Teradyne Robotics A/S, a Denmark-based subsidiary of Teradyne, is suing Chinese collaborative robot arm maker Dobot and several of its European distributors. The lawsuit alleges infringement of patents related to Universal Robots’ technology. Universal Robots, owned by Teradyne, ",
+      "summary": "With Gen 7, UR said its customers and partners can deploy advanced AI-powered applications into industrial operations with the same world-class robot experience operators, technicians, engineers and integrators prefer to work with every day. | Source: Universal Robots Teradyne Ro",
       "published_at": "2026-12-10T16:27:27+00:00",
       "first_seen_at": "2026-12-11T04:05:57.621586+00:00"
     },
@@ -6226,169 +6389,6 @@
       "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
       "published_at": "2026-11-10T12:00:00+00:00",
       "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Opening the datasets behind our AI weather models",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "published_at": "2026-11-10T11:13:04+00:00",
-      "first_seen_at": "2026-11-13T18:20:51.988125+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Introducing Businesses in ChatGPT",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-      "published_at": "2026-11-10T10:00:00+00:00",
-      "first_seen_at": "2026-11-11T01:17:02.722976+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Closing the AI guidance gap in education",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-      "published_at": "2026-11-10T09:00:00+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "first_seen_at": "2026-11-11T18:19:59.104452+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-      "published_at": "2026-11-10T07:00:00+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] Fable 5.2 retakes World #1 LLM spot as $ANT IPO roadshow begins",
-      "url": "https://latent.space/p/ainews-fable-5-2-retakes-world-1-llm-spot-as-ant-ipo-roadshow-begins/",
-      "summary": "On Friday, we asked Jamin Ball what comes next for Anthropic’s IPO. On Monday the roadshow started and Anthropic shipped the long-anticipated next-version of Claude Fable and Mythos. Of course, it is the new top model in the world, taking back Opus 5.5’s #1 spot from Gemini 4 Car",
-      "published_at": "2026-11-10T06:34:44+00:00",
-      "details": "On Friday, we asked Jamin Ball what comes next for Anthropic’s IPO. On Monday the roadshow started and Anthropic shipped the long-anticipated next-version of Claude Fable and Mythos. Of course, it is the new top model in the world, taking back Opus 5.5’s #1 spot from Gemini 4 Carbon which had its brief moment in the sun (10 days). View post on X ↗ Fable comes with a 20% per token price cut… but is more token hungry, as both SemiAnalysis GDPx and Artificial Analysis agree: Fable 5.1 cost $10 per million input tokens and $50 per million output tokens. Fable 5.2 costs $8 and $40. Yet on GDPx, a benchmark of professional tasks, SemiAnalysis paid $88.15 per task, up from $67.16. The run logs give a clue. Where Opus 5.5 and Fable 5.1 would try about 20 test cases, 5.2 sometimes wrote hundreds or thousands and spun up subagents to check its work independently. All that checking helped Fable take first place at 16.4%. You pay for the checks either way. Which effort setting should you put in production? On FrontierCode 2.0, Anthropic reports that Fable at High matched Opus 5.5 at Max for about half the cost per task… but don’t talk about Fable at Max.AI News for 11/07/2026-11/09/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!AI Twitter RecapTop Story: Claude Fable 5.2 / Mythos 5.2 Benchmarks, Economics, Restrictions, and First ImpressionsWhat happenedAnthropic shipped Claude Fable 5.2 and Claude Mythos 5.2, claiming both are \"a step above Opus 5.5 in almost all the capabilities we evaluated.\" It tops most independent leaderboards. It also arrives with deliberate RSI nerfs, heavier per-task costs and restricted subscription access. Launch claims. @claudeai announced the pair as built for \"the most daunting technical challenges,\" with gains in coding, reasoning and vision. @marktenenholtz flagged unusual system-card phrasing: \"The model that underlies Claude Fable 5.2 and Claude Mythos 5.2.\" That implies a single shared base model. Vendor-reported headline numbers, per @kimmonismus: Up to 30% faster output than the 5.1 models. On FrontierCode 2.0, Fable 5.2 at High matched Opus 5.5 at Max for about half the cost per task, and at Xhigh it was the top released model. 1,000 Fable 5.2 agents formalized the existing proof of Fermat's Last Theorem in 30 hours. Opus 5.5 completed 26% in 18 hours on the same setup. Mythos 5.2 accurately modeled 28 of 34 gene-therapy capsids. Alignment was at or above recent Claude models, with external pre-release testing. Default effort. Medium is the default effort in the Claude apps and Claude Code. Pricing. $8/$40 per 1M input/output tokens, 20% below Fable 5.1's $10/$50 (@jaminball, @arena). The rest of the spec, per Artificial Analysis: Cache writes cost $10 (5-minute TTL) or $16 (1-hour TTL); cache reads cost $0.20. 1M-token context with text and image input. Five effort levels: low, medium, high, xhigh, max. Long-horizon demos from Anthropic. An OS was built from an empty folder by 1,000+ subagents over 8 days. It boots on a laptop and has its own kernel, disk/keyboard/network drivers, persistent storage, windowing, login, an installer and built-in Claude (@kimmonismus). Fable designed three working electronic devices from a short prompt (@kimmonismus). It proposed untested chemical synthesis routes. It improved on listed solutions to 72 open optimization problems. @RLanceMartin published the safety-bounded scaling write-up for the 1,000-agent FLT run. Subscription access. Ultra and Team Premium users get Fable \"resets\" scaled by tenure: 1 reset under 6 months, 2 for 6–12 months, 3 above 12 months, usable until March 8 (@ClaudeDevs; echoed by @bcherny and @edwinarbus). Pro and Team Standard get a one-week trial capped at half the weekly limit, plus one reset. Fable can only consume 50% of a weekly limit. Data retention. Fable 5.2 requires data retention by default so Anthropic's safety classifiers can run. Zero data retention is available only to eligible enterprise customers (@code). Rollout, day one: Cursor (@cursor_ai). GitHub Copilot / VS Code, where it \"solved more tasks than Fable 5.1 while using fewer steps and tool calls\" (@code). Perplexity Computer (Pro/Max) and Search (Max) (@perplexity_ai). @AravSrinivas made it his \"new default.\" Factory (@factory). Hermes Agent via Nous Portal and OpenRouter (@Teknium). Arena (@arena) and DesignArena (@grx_xce). Official model-selection guide. @ClaudeDevs published guidance on Fable vs Opus vs Sonnet vs Haiku. It covers when to raise effort instead of switching models, and when to push subagents to smaller models. Independent evals (facts)Artificial Analysis Intelligence Index v5 (@ArtificialAnlys, breakdown): Fable 5.2 is #1 at 65 (max). Fable 5.2 (max) — Index score 65 Gemini 4 Carbon (high) — Index score 60 Opus 5.5 (max) — Index score 59 GPT-6 Astra (max) — Index score",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "Agility Robotics",
-      "source_type": "rss",
-      "title": "Agility Robotics Files Customary Registration Statements Following Completion of Business Combination | Agility",
-      "url": "https://www.agilityrobotics.com/content/agility-robotics-files-customary-registration-statements-following-completion-of-business-combination",
-      "summary": "",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "first_seen_at": "2026-11-13T18:20:51.988125+00:00"
-    },
-    {
-      "source": "Anthropic News",
-      "source_type": "rss",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-      "summary": "",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Decision Models in Hugging Face",
-      "url": "https://huggingface.co/blog/decision",
-      "summary": "",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "url": "https://openai.com/index/cogent-security",
-      "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "first_seen_at": "2026-11-11T18:19:59.104452+00:00"
-    },
-    {
-      "source": "Google DeepMind Research",
-      "source_type": "rss",
-      "title": "PARDIG: Global Precipitation Estimates Learned from1 Sparse Satellite Observations",
-      "url": "https://deepmind.google/research/publications/279138/",
-      "summary": "",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "first_seen_at": "2026-12-04T10:40:55.971265+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "NVIDIA launches GR00T 2 and Isaac Lab 3.0 at CoRL",
-      "url": "https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/",
-      "summary": "A range of developers, including RLWRLD, Skild AI, and Flexion, are already using NVIDIA’s latest technology. | Source: NVIDIA NVIDIA Corp. today introduced GR00T 2, its updated open frontier world action model, and Isaac Lab 3.0, the latest version of its open-source robot learn",
-      "published_at": "2026-11-09T21:52:05+00:00",
-      "first_seen_at": "2026-11-10T03:37:12.812785+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Personal AI Agents vs. Enterprise Security",
-      "url": "https://www.youtube.com/shorts/0sUu1fC73pQ",
-      "summary": "Email and Slack changed how we work. Personal AI agents could be next. Serval co-founder Jake Stauch: “Your agent will talk to other agents at work.” But how do you secure agents as cyber risk rises?",
-      "published_at": "2026-11-09T20:58:55+00:00",
-      "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "How Robert Moses Ruled New York Without Being Elected",
-      "url": "https://www.youtube.com/shorts/bkzWrrsRyqA",
-      "summary": "",
-      "published_at": "2026-11-09T20:37:38+00:00",
-      "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
-    },
-    {
-      "source": "Google Research Blog",
-      "source_type": "rss",
-      "title": "Exploring the world's languages with Language Explorer",
-      "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
-      "summary": "Natural Language Processing",
-      "published_at": "2026-11-09T20:29:39+00:00",
-      "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "published_at": "2026-11-09T19:51:47+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics Tech Blog",
-      "source_type": "rss",
-      "title": "Make a Robot Arm Feel Weightless with NVIDIA Holoscan 5",
-      "url": "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5/",
-      "summary": "Picture guiding a robot arm by hand while its motors supply just enough torque to support its weight and keep the robot upright. This simple interaction, a useful starting point for robots that learn by demonstration, manipulate objects, or work alongside people, depends on a gra",
-      "published_at": "2026-11-09T19:09:32+00:00",
-      "first_seen_at": "2026-11-09T21:16:16.179349+00:00"
     },
     {
       "source": "AgiBot News",
