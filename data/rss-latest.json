@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T00:27:17.305736+00:00",
+  "updated_at": "2026-12-21T20:02:25.197652+00:00",
   "count": 700,
-  "new_count": 503,
+  "new_count": 514,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,14 +65,163 @@
   ],
   "items": [
     {
+      "source": "TRAE Blog",
+      "source_type": "rss",
+      "title": "TRAE Blog 页面更新",
+      "url": "https://www.trae.ai/blog",
+      "summary": "官网更新页发生变化，请打开原页面查看最新内容。",
+      "published_at": "2026-12-21T20:03:09.197887+00:00",
+      "dedupe_key": "page:TRAE Blog:75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
       "source": "Z.ai Release Notes",
       "source_type": "rss",
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-21T00:27:43.158156+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:3574ceff45f75bc1505205e611765adf461e3f68440dbff6ed1abf135b8348cb",
-      "first_seen_at": "2026-12-21T00:27:17.305736+00:00"
+      "published_at": "2026-12-21T20:03:08.769070+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:fdf6a1e0ae35204f5df99ad127f6d6615189929e863f4b1d55af6ebb50c5cdac",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "summary": "Open video on YouTube ↗Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about",
+      "published_at": "2026-12-21T19:58:55+00:00",
+      "details": "Open video on YouTube ↗Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software. YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies. A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth. Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats. The 4-million-line chart the internet made fun of A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written by AI. The better question is why a startup accelerator needs that much code at all. The answer is that YC has quietly been a software company for most of its history. Paul Graham wrote Hacker News in 2007 and built the first tool for reviewing applications in Lisp. Garry Tan later built Bookface, the private social network that most YC founders use every day. Then came Work at a Startup, Startup School and cofounder matching. Jared compares YC to Google. Funding companies like Airbnb, Coinbase and Stripe pays for everything else, so YC can give useful software away for free. The limit was always how much a small team could build. YC’s software team grew by about one person a year, to roughly a dozen people by late 2025. Then everyone spent Christmas break building with Claude Code. When they came back in January, the same team could build a whole lot more. Jump to the YC software discussion →The AI tools YC built for its founders Most of what YC has built since early 2025 is still private, which is part of why the chart confused people. The big project is to make Bookface the place YC founders go to run their companies, with tools for sales, marketing, customer research, fundraising, hiring and legal paperwork. For each tool, YC tracks what percentage of companies in the latest batch rely on it to get that job done. Over the next year, it plans to build public versions. One of the newest tools is a sales CRM just for YC founders. YC has funded companies that compete with Salesforce, so Jared is careful about who the CRM is for. Very early startups make bad customers for software vendors, so nobody serves them well. YC’s CRM is meant to get them started. As they grow, they’ll move on to bigger CRMs. A big chunk of those 4 million lines of code goes toward automating YC’s legal and financial back office. Every batch brings about 250 companies that need to incorporate, issue founder stock, open bank accounts and sign their investment documents. Partner Pete Koomen, who cofounded Optimizely, leads that work, and Jared thinks it’s now the most automated back office of any venture firm. Jump to the founder tools discussion →Why YC partners are writing code again Every YC partner was once a YC founder, and most wrote a lot of code in the early days of their companies. As those companies grew, they hired engineering teams and stepped away from the keyboard. With Claude Code, most of them are coding again. Garry Tan has shipped millions of lines himself this year, and Jared, Pete and Diana Hu are building too. Jared says that has made YC better at its job. Paul Graham once told him that working on Hacker News at night gave him empathy for founders, because he was dealing with the same outages and full disks they were. Now partners spend the day in office hours with founders who are building with coding agents, then go home and do the same thing. It also makes YC, now effectively a midsize software company, an ideal early customer for its own startups. Garr",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "summary": "",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "The 2026 robotics year in review",
+      "url": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+      "summary": "The Robot Report Podcast · 2026: The Year in Review In Episode 275 of The Robot Report Podcast, the editorial team — Steve Crowe, Mike Oitzman, and Brianna Wessling — reflect on the past year in robotics, discussing key milestones, investment trends, and the state of AI and human",
+      "published_at": "2026-12-21T17:32:40+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "summary": "The open source Git project just released Git 2.98. The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released. If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance relea",
+      "published_at": "2026-12-21T17:30:16+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "summary": "For the first time, we tell the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. In this episode • Why YC’s codeba",
+      "published_at": "2026-12-21T16:00:18+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "summary": "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura Coursen (@lecoursen), a technical writer at GitHub, built a Copilot skill to find and ",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://www.latent.space/podcast",
+      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
+      "details": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube. In this episode Why YC’s codebase blew past 4 million lines How Bookface evolved into a suite of software for founders Most YC partners are writing code again YC becoming an early customer of its own startups Building AI avatars of YC partners GPU access for YC startups and data centers in space How founders can go from zero to $2M ARR during a YC batch Why founders can now pivot several times in one batch Hard tech’s growing share of YC startups Chapters 0:00 Cold open0:48 Introducing Jared Friedman1:45 The viral YC codebase chart4:49 How YC built its internal software6:03 Inside Bookface12:43 Software tools for founders17:28 YC partners writing code20:57 YC as a customer24:38 AI avatars of YC partners36:37 GPU access43:19 StarCloud46:10 AI-native startup batches49:11 Faster pivots57:48 Agent Phone1:01:46 Hard tech’s rise Jared Friedman · Y Combinator",
+      "dedupe_key": "podcast:c5b85e3cb1ab75fe7c81c41d2a8bad8b70dac169",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "a16z AI YouTube",
+      "source_type": "youtube",
+      "title": "Former Roblox CPO and YouTube VP on the Future of Consumer AI",
+      "url": "https://www.youtube.com/watch?v=8KrSnQMZtqY",
+      "summary": "a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, YouTube, Google Assistant, and Roblox, Manuel explai",
+      "published_at": "2026-12-21T15:30:02+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "Boston Dynamics YouTube",
+      "source_type": "youtube",
+      "title": "Happy Holidays from Boston Dynamics | 2026",
+      "url": "https://www.youtube.com/shorts/jEkPH-bhyNg",
+      "summary": "Happy Holidays, from our family to yours!",
+      "published_at": "2026-12-21T15:03:06+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "Anthropic News",
+      "source_type": "rss",
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
     },
     {
       "source": "Lex Fridman Podcast",
@@ -82,14 +231,14 @@
       "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, sub",
       "published_at": "2026-12-20T22:41:25+00:00",
       "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
-      "details": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Boris’s X: https://x.com/bcherny Katelyn’s X: https://x.com/katelyn_lesse Boris’s Website: https://borischerny.com/ Katelyn’s Website: https://katelynlesse.com Claude: https://claude.ai Claude Code: https://claude.com/product/claude-code Anthropic: https://anthropic.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Plaud: AI-powered note-taking devices and software. Go to https://plaud.ai/lex Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (03:04) – Sponsors, Comments, and Reflections (09:50) – Engineering behind Claude & Claude Code (11:19) – Claude writes 100% of Claude Code (25:00) – Strategies of working with Claude (35:46) – 10x to 100x programming productivity gains (1:01:24) – Multi-agent AI systems (1:14:03) – The Bitter Lesson (1:26:00) – Hiring engineers and advice for young people (1:31:57) – Claude vs competition (1:49:45) – AI swarms (1:59:22) – AI effect on jobs and meaning (2:09:40) – Harness engineering (2:29:39) – Nature of intelligence PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
+      "details": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Boris’s X: https://x.com/bcherny Katelyn’s X: https://x.com/katelyn_lesse Boris’s Website: https://borischerny.com/ Katelyn’s Website: https://katelynlesse.com Claude: https://claude.ai Claude Code: https://claude.com/product/claude-code Anthropic: https://anthropic.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Plaud: AI-powered note-taking devices and software. Go to https://plaud.ai/lex Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (03:04) – Sponsors, Comments, and Reflections (09:50) – Engineering behind Claude & Claude Code (11:19) – Claude writes 100% of Claude Code (25:00) – Strategies of working with Claude (35:46) – 10x to 100x programming productivity gains (1:01:24) – Multi-agent AI systems (1:14:03) – The Bitter Lesson (1:26:00) – Hiring engineers and advice for young people (1:31:57) – Claude vs competition (1:49:45) – AI swarms (1:59:22) – AI effect on jobs and meaning (2:09:40) – Harness engineering (2:29:39) – Nature of intelligence PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/0t3NFoql3jFVlFW5iTWfIN – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
       "dedupe_key": "podcast:25a425bc8bca9f7dba8bb9aabc267700bfa36f0c",
       "first_seen_at": "2026-12-21T00:27:17.305736+00:00"
     },
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb See below for timestamps, transcript, and to give feedback, sub",
       "published_at": "2026-12-20T21:24:17+00:00",
@@ -105,16 +254,6 @@
       "first_seen_at": "2026-12-21T00:27:17.305736+00:00"
     },
     {
-      "source": "TRAE Blog",
-      "source_type": "rss",
-      "title": "Blog | TRAE - Collaborate with Intelligence",
-      "url": "https://www.trae.ai/blog",
-      "summary": "Ideas, insights, and everything we're building at TRAE.",
-      "published_at": "2026-12-20T15:56:37.563608+00:00",
-      "dedupe_key": "page:TRAE Blog:2650331128ac47226ea1899e966eecb6d71959520c1b4d48e4c38fac14cdf55e",
-      "first_seen_at": "2026-12-20T15:56:12.049299+00:00"
-    },
-    {
       "source": "Latent Space",
       "source_type": "rss",
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
@@ -123,6 +262,15 @@
       "published_at": "2026-12-19T06:17:33+00:00",
       "details": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2] Dec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16] Dec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task. Multimodal delegation. In Responses mode, a request can include up to 8 sampled video frames and 15 seconds of the user's most recent audio (the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent. Delegation docsVoice context compaction. At 90% of the 128K context window, GPT-Live starts a replacement voice engine in the same session, with up to 8,192 tokens of conversation history. Previous video frames are lost in the summary. Session docsDecisions as triggers. The training shows how to monitor the input or output transcript continuously for UI updates, guardrails or when to force a delegation. The same course covers prompt-to-voice generation and evaluating conversation quality separately from actual task completion. TrainingWhat does an hour of conversation cost? On Artificial Analysis's benchmark, the estimated costs per hour of input audio are: Gemini Live Duplex 1 (Medium): $8.12 GPT-Live-1.2 (Astra High): $7.50 Gemini 4 Live (High): $4.15 Gemini Live 1 (High): $3.59 Meta Muse Realtime Voice: $1.41 Inkling Interaction: API price undisclosed. Free playground offers 15 six-minute sessions a day. OpenAI's base session pricing works out to $3/hour for audio, $4.20/hour with video and $1.20/hour on standby, with backend reasoning and tools billed separately. Standby can be configured after 5–60 seconds of inactivity. Mike Cannon-Brookes on the pod Special highlight of today’s pod with Atlassian CEO Mike Cannon-Brookes — one of our growing lists of public company CEOs to grace the pod. We’ve covered the company from their IPO at $300m ARR. Now with $7.8B ARR in FY27, their AI story is both new and surprisingly timeless: Context is king, Collaboration is still the solution, Teamwork (between humans and agents) is how we orchestrate, plan, and deliver the most important work of our lives. He also endorses the No AI Slop manifesto we featured last month. Here’s our discussion: AI Twitter RecapModel Launches: Gemini Helium, GPT-Live-1.2 and Muse Glimmer 1.5Gemini Helium: Google DeepMind released Gemini Helium as a faster, token-efficient successor to Gemini 4 Hydrogen for high-volume workloads, coding, and parallel subagent swarms (announcement, details). Pricing and specs: Priced at $1.50/$7.50 per 1M input/output tokens with a 95% cached-input discount ($0.075), matching Hydrogen, with a 1M context window (1M max output) and five thinking levels including a restored minimal mode and default high (specs, breakdown, ValsAI). Claimed results: Matches Hydrogen's top score at default high using over 40% fewer output tokens, finishes coding turns up to 2x faster at xhigh, and in live internal coding tests cuts developer edit reverts by 40%, unrequested actions by over 50%, and fabricated claims by nearly half (DeepMind). Independent evals: Scores 55 at xhigh on Artificial Analysis Intelligence Index v5.1—tying Claude Opus 5.5 (max)",
       "first_seen_at": "2026-12-19T15:40:14.114003+00:00"
+    },
+    {
+      "source": "OpenAI Developer Blog",
+      "source_type": "rss",
+      "title": "GPT-6.3 Astra for Developers",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "summary": "Explore GPT-6.3 Astra in Codex and the OpenAI API with demos of coding, persistent mode, 3D modeling, frontend design, and native audio and video understanding.",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
     },
     {
       "source": "Google Research Blog",
@@ -189,12 +337,30 @@
       "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
     },
     {
+      "source": "IEEE Spectrum Robotics",
+      "source_type": "rss",
+      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.ICRA 2027: 24–28 May 2007, SEOULRSS ",
+      "published_at": "2026-12-18T17:30:01+00:00",
+      "first_seen_at": "2026-12-21T20:02:25.197652+00:00"
+    },
+    {
       "source": "Google Research Blog",
       "source_type": "rss",
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
       "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
       "summary": "Health & Bioscience",
       "published_at": "2026-12-18T16:53:57+00:00",
+      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "published_at": "2026-12-18T16:00:00+00:00",
       "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
     },
     {
@@ -205,15 +371,6 @@
       "summary": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning. In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be benefi",
       "published_at": "2026-12-18T16:00:00+00:00",
       "first_seen_at": "2026-12-18T16:35:57.517409+00:00"
-    },
-    {
-      "source": "Google AI Blog",
-      "source_type": "rss",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "first_seen_at": "2026-12-19T00:37:27.330809+00:00"
     },
     {
       "source": "a16z AI YouTube",
@@ -6244,157 +6401,6 @@
       "first_seen_at": "2026-11-11T18:19:59.104452+00:00"
     },
     {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "url": "https://openai.com/index/jiostar-vijay-seshadri",
-      "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-      "published_at": "2026-11-11T00:00:00+00:00",
-      "first_seen_at": "2026-11-12T02:17:35.620046+00:00"
-    },
-    {
-      "source": "Lex Fridman Podcast",
-      "source_type": "rss",
-      "title": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
-      "url": "https://lexfridman.com/podcast/",
-      "summary": "Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defense Tech News. Michael Kofman is a world-class military analyst specializing in the R",
-      "published_at": "2026-11-10T23:52:44+00:00",
-      "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_preston_stewart_michael_kofman.mp3",
-      "details": "Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defense Tech News. Michael Kofman is a world-class military analyst specializing in the Russian and Ukrainian militaries. He is a senior fellow at the Carnegie Endowment and he hosts The Russia Contingency podcast on the War on the Rocks platform. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep504-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/preston-stewart-michael-kofman-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Michael’s X: https://x.com/KofmanMichael Michael’s Podcast: https://warontherocks.com/premium/therussiacontingency/ Preston’s YouTube: https://youtube.com/@prestonstewart Preston’s X: https://x.com/prestonstew_ SPONSORS: To support this podcast, check out our sponsors & get discounts: GiveDirectly: Direct donations to people living in extreme poverty. Go to https://givedirectly.org/lex Fin: AI agent for customer service. Go to https://fin.ai/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinkLMNT.com/lex Wispr Flow: AI-powered voice dictation app. Go to https://wisprflow.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (00:43) – Sponsors, Comments, and Reflections (08:20) – State of the war in Ukraine (21:59) – Drone warfare and the kill zone (59:09) – Who is winning the war? (1:10:46) – Military analysis of Russia’s 2022 invasion (1:26:34) – Battle of Bakhmut (1:42:17) – War optimism and bad information (2:02:26) – Prigozhin’s mutiny (2:16:40) – Putin vs Zelenskyy (2:34:38) – Trump (2:43:33) – Paths to peace in Ukraine (2:54:13) – Nature of war PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/7ywcdUyAXA3dNFKU4xjFeY – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
-      "dedupe_key": "podcast:9c4b9945186276e8023a919dbacc12cc1e0a3418",
-      "first_seen_at": "2026-11-11T01:17:02.722976+00:00"
-    },
-    {
-      "source": "Lex Fridman YouTube",
-      "source_type": "youtube",
-      "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
-      "url": "https://www.youtube.com/watch?v=2hJkprFnzhY",
-      "summary": "Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defense Tech News. Michael Kofman is a world-class military analyst specializing in the R",
-      "published_at": "2026-11-10T23:52:20+00:00",
-      "first_seen_at": "2026-11-11T01:17:02.722976+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "Designing for Agents — Zeno Rocha, Resend",
-      "url": "https://www.latent.space/podcast",
-      "summary": "Today’s podcast comes from a real life mystery: We are big fans of Cloudflare’s developer platform, and Cloudflare Email is a convenient tool especially when all your domains are already on Cloudflare. So why do agents keep suggesting we use Resend despite having an existing “hom",
-      "published_at": "2026-11-10T20:05:17+00:00",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a1c6f7-44d3-72a3-8e65-ffcfae742084/01a1c6f7-4605-726f-ac19-31f9b1763da0.mp3",
-      "details": "Today’s podcast comes from a real life mystery: We are big fans of Cloudflare’s developer platform, and Cloudflare Email is a convenient tool especially when all your domains are already on Cloudflare. So why do agents keep suggesting we use Resend despite having an existing “home bias” and much larger incumbent player? Well, we got the guy who “does AEO for resend” - the CEO of AEO, Zeno Rocha, who has been writing about AEO since 2024 and Agent Experience since Feb 2025, on the pod today: In a recent AEO study, Claude Code picked Resend first in 64 of the 102 email recommendations the researchers could extract. SendGrid came first seven times, yet showed up 55 times as an alternative. If the developer asks an agent to implement email and accepts the patch, how often does anyone get around to trying the second choice? The study breaks down the results by model and app. Our more recent comprehensive AEO study was a bit more competitive, with Postmark coming up top for most models. Zeno Rocha, Resend’s co-founder and CEO, joined us to walk through what happens on both sides of that pull request. He says Resend had 4.3 million users and 120,000 paying customers when we recorded. He discovered one of them, Warner Bros. Discovery, by sorting through short .com domains in the customer database on a Saturday. The developer gets there before the model Resend’s first useful bit of distribution was an email template. While Zeno and his team were building the sending API, developers kept telling them how painful it was to get the email itself to look right. So they released React Email. You could build a template with it and send it through SendGrid. They even documented how. By the time a developer needed a different provider, some of Resend’s code was already in the repo. React Email Now try the same journey as an agent comparing providers. Resend’s pricing page has a slider. A person can drag it to the right volume and read off the price. Add .md to the URL and the agent gets a table it can read in one request. That’s the kind of change I liked in our Supabase interview too. You can ask whether a model has heard of your product. You can also open your own pricing table and see whether it can answer a customer’s question. 80 tools, or two? When we recorded, Resend’s MCP server had grown from roughly 20 tools or fewer at launch to more than 80. Zeno wants someone working in a chat client to be able to do what they can do in the dashboard. Sending an email gets the demo working. Inviting a teammate, checking usage and managing billing account for some of the long tail. The design looks especially interesting alongside Cloudflare’s Code Mode server, which exposes its API through two tools, search() and execute(). Zeno describes opening the collapsed tool calls in his own sessions to see what the agent actually did. In one, the result was too large to fit in context. Reducing the tool count wouldn’t by itself make that response any smaller. For someone designing an MCP server, that’s a cheap experiment worth borrowing: expand the result of a call you make every day and see how much of it the model actually needs. What happens after “send”? Getting an agent to pick the SDK still leaves the entire business of delivering the mail. Take click tracking. A provider can rewrite links through a shared tracking domain so it can count clicks. If one customer uses that domain for phishing and it gets blocklisted, links in another customer’s perfectly legitimate emails can suffer too. Zeno explains why Resend introduced custom tracking domains and why he wants to keep the free tier even though spammers can sign up for it. Custom tracking domains · Resend’s $3M safety commitment Watch the domain setup and pricing walkthroughs if you build developer tools. Stay for the last stretch if you know Zeno from Dracula. We get into what it’s like to build a company with a family and how much of a founder’s job comes down to finding a name that other people actually use. Show notesZeno’s original Dracula announcement — the editor theme he launched in 2013. Zeno on what Claude Code chooses — his reading of the recommendation study and the differences between model versions. Resend’s MCP server — the integration behind the tool-count discussion. Anthropic on writing tools for agents — concrete approaches to returning less data when a tool result fills the context window. Resend’s anti-abuse handbook — what happens when a new sender signs up and where the team intervenes. Chapters0:00 Cold open0:59 From Dracula to email5:02 When agents pick the API6:54 Getting into the inbox13:28 What tracking measures17:05 Paying for trust19:44 The DNS hurdle23:55 React Email’s wedge27:01 Measuring adoption31:58 Owning the mail stack37:55 Designing the MCP46:29 CLI, SDKs and craft52:41 Mail for agents58:28 Writing for machines1:06:00 Winning recommendations1:12:14 Enterprise and pricing1:16:51 Building with a family1:23:26 Naming a category Resend - Zeno Rocha",
-      "dedupe_key": "podcast:00470ef1bc7ad3e35debfdb2056d85019b1f7e2b",
-      "first_seen_at": "2026-11-11T01:17:02.722976+00:00"
-    },
-    {
-      "source": "Latent Space YouTube",
-      "source_type": "youtube",
-      "title": "Designing for Agents — Zeno Rocha, Resend",
-      "url": "https://www.youtube.com/watch?v=bdIoODXsu8k",
-      "summary": "A coding agent opens a pull request and picks an email provider for you. How did it choose? Resend co-founder and CEO Zeno Rocha explores answer engine optimization (AEO) through a concrete example: which email provider does Claude Code recommend, and how does that change across ",
-      "published_at": "2026-11-10T19:57:24+00:00",
-      "first_seen_at": "2026-11-11T18:19:59.104452+00:00"
-    },
-    {
-      "source": "Google AI Blog",
-      "source_type": "rss",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-      "published_at": "2026-11-10T19:00:00+00:00",
-      "first_seen_at": "2026-11-11T01:17:02.722976+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "NaiveAI Promises 2,100 Tokens per Second. How Well Does It Code?",
-      "url": "https://latent.space/p/naiveai/",
-      "summary": "Editor’s note: With this post, we are launching a new series focused on trying new models and products with unbiased reviews. Reach out with suggestions to tips@latent.space.Naive-N0.5-Flash is a new open-weights model built for AI coding tasks and tuned to generate as many token",
-      "published_at": "2026-11-10T18:56:32+00:00",
-      "details": "Editor’s note: With this post, we are launching a new series focused on trying new models and products with unbiased reviews. Reach out with suggestions to tips@latent.space.Naive-N0.5-Flash is a new open-weights model built for AI coding tasks and tuned to generate as many tokens per second as possible. It was developed by a Chinese company called NaiveAI, with the aim of speeding up engineering and research workflows so that teams can experiment, iterate and solve complex problems faster. The model is an evolution of Xiaomi’s MiMo-V2.5, which NaiveAI has trained further for long-context reasoning and paired with its own NaiveRT inference engine. Naive-N0.5-Flash arrives with a bold pitch: a model built largely by AI and trained to do AI research itself, with recursive self-improvement as the long-term goal. To see what changed, it helps to know where it started. MiMo-V2.5 is a 310B-parameter sparse Mixture-of-Experts model with 15B active parameters, trained on 48T tokens. Its language backbone inherits the hybrid design of MiMo-V2-Flash, which mixes sliding-window attention (SWA) with global self-attention. NaiveAI's recipe starts from those weights. Through continued, multi-stage training, the team adapted the checkpoint to DeepSeek Sparse Attention layers. According to the NaiveAI technical blog, this took roughly 3.25T additional tokens on top of MiMo's original 48T. About 3T of those additional tokens were trained at a fixed 1M context length and with a constant learning rate. Benchmarking NaiveAI vs. DeepSeek and Z.ai We benchmarked the ultrafast mode of Naive-N0.5-Flash against DeepSeek V4.1 Flash 1017 and GLM 5.3 Flash, and then gave all three the same app-building prompts. The trade-off, we discovered, is that Naive-N0.5-Flash takes longer to reason through harder problems, yet it still delivers answers faster overall. However, that comes at a slightly higher cost per question — although that may be an acceptable price for applications where speed comes first. Most popular models on OpenRouter as of the end of October 2026.DeepSeek V4.1 Flash 1017 and GLM 5.3 Flash are two of the most popular models in OpenRouter. Both belong to the Flash model class and demonstrate excellent capabilities in AI-assisted coding. As of this writing, performance statistics for NaiveAI models are not yet available on Artificial Analysis. Therefore, we report the Intelligence Index scores of the models used in our comparison: Model Intelligence Index DeepSeek V4.1 Flash 1017 (Max): 45 GLM-5.3-Flash: 43 Naive-N0.5-Flash: not yet available Published benchmark results offer some insight into the new model's capabilities. They place its coding ability between the two comparison models, and ahead of both on NL2Repo-Bench. The table below shows benchmark scores reported in the official model cards and technical blog posts of the respective models. Sources: GLM-5.3-Flash – Technical Blog, DeepSeek V4.1 Flash 1017 – Model Card, Naive AI – Research. ModelNL2Repo-BenchDeepSWE v1.1Agent's Last Exam (ALE) GLM-5.3-Flash 56.3 63.4 26.3 DeepSeek V4.1 Flash 1017 68.2 77.035.4 Naive-N0.5-Flash 71.9 67.8 32.4 Our own evaluations below look at the differences between these models in more detail. Speed and verbosity experimentsSpeed is the headline feature.1 NaiveAI promises faster research iteration than comparable models, which matters to developers and AI researchers who need to test ideas quickly.2 We evaluated each model on 10 randomly sampled, text-only questions at each of three difficulty levels: 10 easy questions from MATH-500, 10 medium questions from GPQA-Diamond and 10 hard questions from HLE-Diamond. That makes 30 questions per model. All experiments used the same maximum completion-token limit of 256K. For each request, we recorded response speed (tokens per second, TPS), the total number of completion tokens, and end-to-end response time. The code for the experiments is at https://github.com/gbeltramo/llm-verbosity. The tables below report the mean and median across all 30 successful requests for each configuration. Throughput figures come from different sources: OpenRouter for DeepSeek V4.1 Flash 1017 and GLM 5.3 Flash, and server-side measurements for Naive-N0.5-Flash. They should be compared with that in mind. Graphic by Gabriele BeltramoKey observationsNaive-N0.5-Flash reports exceptionally high throughput, approaching or passing 1,000 tokens per second in both thinking configurations. Because its figures are server-side and the other models' figures come from OpenRouter, we do not claim an exact speed multiple over DeepSeek V4.1 Flash 1017 or GLM 5.3 Flash. Thinking has a large effect on verbosity. On the hard HLE questions, Naive-N0.5-Flash with thinking on averaged about 108,500 completion tokens, roughly nine times the GLM 5.3 Flash (high) average and 11 times the DeepSeek V4.1 Flash 1017 (high) average. The medians tell a different story from the means. Across all 30 questions, the median completion for Naive-N0.5",
-      "first_seen_at": "2026-11-11T01:17:02.722976+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Dynamic Creatures partners with Sixth Wall Studio to bring Hasbro characters to life with robots",
-      "url": "https://www.therobotreport.com/dynamic-creatures-partners-sixth-wall-studio-bring-hasbro-characters-life-with-robots/",
-      "summary": "On the left, Roberta Thomson, the CEO of Sixth Wall Studio, and on the right, Marc Theerman, co-founder and CEO of Dynamic Creatures. | Source: Dynamic Creatures Dynamic Creatures today said it has partnered with Sixth Wall Studio, an AI studio launched by Hasbro in June 2026. Th",
-      "published_at": "2026-11-10T18:31:17+00:00",
-      "first_seen_at": "2026-11-11T01:17:02.722976+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "Git security vulnerabilities announced",
-      "url": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
-      "summary": "Editor’s note (November 17, 2026): This post has been updated with additional CVE information and updated guidance for GitHub Enterprise Server users. Please see the release information below for the versions that include the fixes. Today, the Git project is releasing new version",
-      "published_at": "2026-11-10T18:00:00+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "MiniMax Blog",
-      "source_type": "rss",
-      "title": "MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era - MiniMax Research",
-      "url": "https://www.minimax.io/blog/minimax-h3-image",
-      "summary": "Today, we're releasing MiniMax H3-Image, an open-weight image generation model built on H3. It supports text-to-image generation, reference-based generation, and image editing.",
-      "published_at": "2026-11-10T16:23:20+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Why predictive maintenance matters more as factories add robots",
-      "url": "https://www.therobotreport.com/why-predictive-maintenance-matters-more-as-factories-add-robots/",
-      "summary": "Robot data combined with predictive analytics can improve uptime and productivity, says ATS. Source: Pexels, Advanced Technology Services Factories are adding more robots because they can handle repetitive, precise, and physically demanding work at high speed. As robotics take on",
-      "published_at": "2026-11-10T16:13:40+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "source_type": "rss",
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "summary": "",
-      "published_at": "2026-11-10T16:03:47+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "NVIDIA Expands Open Source Commitment With OpenShell Contribution and New AI Infrastructure",
-      "url": "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/",
-      "summary": "Kubernetes, the open source system that manages how applications run across thousands of AI factories, has become the foundation for AI, and the demands on it are only growing. To help meet them, NVIDIA is deepening its commitment to open source at KubeCon + CloudNativeCon, the f",
-      "published_at": "2026-11-10T16:00:03+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics Tech Blog",
-      "source_type": "rss",
-      "title": "Running AV Reasoning Models Within Onboard Compute and Latency Limits",
-      "url": "https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/",
-      "summary": "Autonomous vehicle (AV) developers need reasoning models that can operate within the compute and latency constraints of an onboard system. Larger models provide a foundation for developing these capabilities, but moving them into a vehicle requires additional work to reduce model",
-      "published_at": "2026-11-10T16:00:00+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "a16z AI YouTube",
-      "source_type": "youtube",
-      "title": "Why HubSpot’s Co-Founder Is Betting Against the SaaSpocalypse",
-      "url": "https://www.youtube.com/watch?v=s4lXP9IuHjk",
-      "summary": "As frontier AI labs expand into applications, where should startups build? a16z Partner Joe Schmidt joins HubSpot co-founder and CTO Dharmesh Shah to explore why the software opportunity is growing, and how founders can stay off the “Yellow Brick Road” the labs are racing down. D",
-      "published_at": "2026-11-10T15:30:23+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Intel and Altera expand collaboration to simplify sensor integration for physical AI",
-      "url": "https://www.therobotreport.com/intel-altera-expand-collaboration-simplify-sensor-integration-physical-ai/",
-      "summary": "Altera and Intel are collaborating to accelerate the development of intelligent systems across industries. Intel Corp. and Altera Corp. today said they are jointly developing flexible, real-time, sensor-bridge reference systems for edge and physical AI applications including robo",
-      "published_at": "2026-11-10T14:47:10+00:00",
-      "first_seen_at": "2026-11-10T18:27:11.983271+00:00"
-    },
-    {
       "source": "AgiBot News",
       "source_type": "rss",
       "title": "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
@@ -6447,15 +6453,6 @@
       "summary": "We love Figure 02. It is an incredible robot.",
       "published_at": "2026-09-30T00:00:00+00:00",
       "first_seen_at": "2026-09-30T16:38:21.773089+00:00"
-    },
-    {
-      "source": "OpenAI Developer Blog",
-      "source_type": "rss",
-      "title": "Agents API multi-agent orchestration",
-      "url": "https://developers.openai.com/api/docs/guides/agents-api/multi-agent",
-      "summary": "Delegate work across agents with the managed Codex harness.",
-      "published_at": "2026-09-23T00:00:00+00:00",
-      "first_seen_at": "2026-09-24T23:53:43.771756+00:00"
     },
     {
       "source": "Vidu Product Updates",
