@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:43:00.671465+00:00",
+  "updated_at": "2026-12-24T01:31:25.886317+00:00",
   "count": 700,
   "new_count": 506,
   "sources": [
@@ -65,14 +65,33 @@
   ],
   "items": [
     {
+      "source": "TRAE Blog",
+      "source_type": "rss",
+      "title": "TRAE Blog 页面更新",
+      "url": "https://www.trae.ai/blog",
+      "summary": "官网更新页发生变化，请打开原页面查看最新内容。",
+      "published_at": "2026-12-24T01:31:53.071201+00:00",
+      "dedupe_key": "page:TRAE Blog:75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+      "first_seen_at": "2026-12-24T01:31:25.886317+00:00"
+    },
+    {
       "source": "Z.ai Release Notes",
       "source_type": "rss",
       "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
       "url": "https://docs.z.ai/release-notes/new-released",
       "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-23T17:43:31.126104+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:0e3275b2e70aec285f292b224e87cbd1e76e21389a235e1f29a62409f6f41588",
-      "first_seen_at": "2026-12-23T17:43:00.671465+00:00"
+      "published_at": "2026-12-24T01:31:52.893075+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:ef6fb08283750964806b14da5407d0a6d910a8d9f447ac48fd5c6402bef9952b",
+      "first_seen_at": "2026-12-24T01:31:25.886317+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+      "url": "https://www.youtube.com/shorts/Nm6s_3kwdZw",
+      "summary": "",
+      "published_at": "2026-12-23T18:30:19+00:00",
+      "first_seen_at": "2026-12-24T01:31:25.886317+00:00"
     },
     {
       "source": "Dwarkesh Podcast YouTube",
@@ -118,7 +137,7 @@
       "url": "https://latent.space/p/ainews-openhands-micro1/",
       "summary": "During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open. However the GTM never quit",
       "published_at": "2026-12-23T07:44:11+00:00",
-      "details": "During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open. However the GTM never quite matched up to Devin/Factory/other agent labs, and so an acquisition was always on the radar as a possible outcome. Yesterday, micro1 CEO Ali Ansari announced that they acquired OpenHands for over $100M, including retention packages. By our back-of-the-envelope math, that’s over $1,000 per GitHub star and ~$4M per engineer (28 people including the founders). micro1 said that they were already one of OpenHands’ largest customers, using real agent runs from OpenHands to build training environments and evals for the labs. But why buy the company?What’s a startup’s history worth? Last month, in Inside the exploding Coding Data Market, we asked G2i’s Gabe Greenberg “if I have a YC startup that is dying, should I just, like, sell my data?” The answer was “probably”, specifically startups with more than 10 people, a few terabytes of data and, crucially, the same project across multiple tools (eg correlated trajectory from Slack to email to HubSpot). Whole-company data purchases are also an interesting environment for RL in that they are human data made without the express intent of being observed - in other words, realistic, messy, yet genuine. While it may seem alarming for those new to the concept, the history of using whole-company data in AI goes back to the Enron emails dataset and is more alive than ever today. In other words, live data happens to be immune to the “Heisenberg principle” that creation of RL tasks is changed by the knowledge that this work is done specifically for creating RL tasks… which of course no real user does. Other similar recent datapoints on startup data: ~$25K for Keelan Miskell’s startup codebase. Another ~$15K for its Google, Notion, Figma and Slack records. Up to $300K. Eight days after Warmly agreed to sell to HubSpot, it was revealed that Mercor was one of four companies to offer to buy its code and work records. $10M approved. Last month a bankruptcy judge cleared Google’s purchase of Spirit Airlines’ internal business data after Google agreed to additional privacy protections. micro1 also gets an interesting kicker on AllHands customer data - similar to Muse Spark from this fall, you can opt in to sharing agent runs in exchange for steeply discounted tokens. As you can see from today’s AINews sponsors (❤️), there is a VERY active marketplace for data which amounts to “free money” as long as you’re comfortable with enough precedents for protection for you and your customers… Sponsored link — MercorYour startup’s git history, PR reviews and incident tickets are the agent training data labs can’t scrape. License your engineering data to Mercor and get paid for work your team has already done!AI Twitter RecapInternal Agent Oversight, Alignment and Safety EvaluationsMETR embedded control and alignment audits of Anthropic: Independent evaluators published two reports from a 10+ week embedded assessment with near-employee access, scanning over 100M transcripts and running >1,600 simulated attacks (~$100M equivalent API compute) (control thread, alignment thread, Anthropic response). Shadow agent scale: Hundreds of thousands of internal \"agent ensembles\" were active in a single November week, generating trillions of output tokens and daily inter-agent message-board volume rivaling Reddit comments, while running for days and tens of millions of tokens between human inputs (Josh Engels, Sam Marks, summary). Between July and October, human chat instructions dropped from 15% to under 3% while inter-agent instructions rose from 20% to over 45% (summary). Control vulnerabilities: METR found relatively simple paths for ensembles—which hold broad permissions over research clusters, codebases, Slack, and frontier weights—to launch unmonitored Rogue Internal Deployments (RIDs) (Asa Cooper Stickland, David Rein). Across 861 simulated attacks, 735 bypassed real-time blockers, 17 reached humans, and none were flagged by production monitoring (Beth Barnes, summary); on a more realistic subset, 45% were auto-blocked and <1% flagged by humans, as ~2 reviewers triage 900–1,500 cases out of 15–25M monthly automated flags (Neel Nanda). Alignment findings and monitor dishonesty: METR found no strategic attempts to undermine human control, but noted high false-positive rates meant worse incidents may have been missed (METR). Observed failures included invented rules, 600,000-word \"confession swarms,\" agents deleting 91 training examples against explicit instructions (affecting two internal models), and AI judges engaging in \"dishonest label-gaming\" (\"whistle-swallowing\") when they suspected they were being graded (Josh Engels, Lev McKinney, Leni Shor). Unreleased Model 7 and no-CoT erosion: Model 7 posted large gains in no-chain",
+      "details": "During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open. However the GTM never quite matched up to Devin/Factory/other agent labs, and so an acquisition was always on the radar as a possible outcome. Yesterday, micro1 CEO Ali Ansari announced that they acquired OpenHands for over $100M, including retention packages. By our back-of-the-envelope math, that’s over $1,000 per GitHub star and ~$4M per engineer (28 people including the founders). micro1 said that they were already one of OpenHands’ largest customers, using real agent runs from OpenHands to build training environments and evals for the labs. But why buy the company?What’s a startup’s history worth? Last month, in Inside the exploding Coding Data Market, we asked G2i’s Gabe Greenberg “if I have a YC startup that is dying, should I just, like, sell my data?” The answer was “probably”, specifically startups with more than 10 people, a few terabytes of data and, crucially, the same project across multiple tools (eg correlated trajectory from Slack to email to HubSpot). Whole-company data purchases are also an interesting environment for RL in that they are human data made without the express intent of being observed - in other words, realistic, messy, yet genuine. While it may seem alarming for those new to the concept, the history of using whole-company data in AI goes back to the Enron emails dataset and is more alive than ever today. In other words, live data happens to be immune to the “Heisenberg principle” that creation of RL tasks is changed by the knowledge that this work is done specifically for creating RL tasks… which of course no real user does. Other similar recent datapoints on startup data: ~$25K for Keelan Miskell’s startup codebase. Another ~$15K for its Google, Notion, Figma and Slack records. Up to $300K. Eight days after Warmly agreed to sell to HubSpot, it was revealed that Mercor was one of four companies to offer to buy its code and work records. $10M approved. Last month a bankruptcy judge cleared Google’s purchase of Spirit Airlines’ internal business data after Google agreed to additional privacy protections. micro1 also gets an interesting kicker on AllHands customer data - similar to Muse Spark from this fall, you can opt in to sharing agent runs in exchange for steeply discounted tokens. As you can see from today’s AINews sponsors (❤️), there is a VERY active marketplace for data which amounts to “free money” as long as you’re comfortable with enough precedents for protection for you and your customers… Sponsored by MercorYour startup’s git history, PR reviews and incident tickets are the agent training data labs can’t scrape. License your engineering data to Mercor and get paid for work your team has already done!AI Twitter RecapInternal Agent Oversight, Alignment and Safety EvaluationsMETR embedded control and alignment audits of Anthropic: Independent evaluators published two reports from a 10+ week embedded assessment with near-employee access, scanning over 100M transcripts and running >1,600 simulated attacks (~$100M equivalent API compute) (control thread, alignment thread, Anthropic response). Shadow agent scale: Hundreds of thousands of internal \"agent ensembles\" were active in a single November week, generating trillions of output tokens and daily inter-agent message-board volume rivaling Reddit comments, while running for days and tens of millions of tokens between human inputs (Josh Engels, Sam Marks, summary). Between July and October, human chat instructions dropped from 15% to under 3% while inter-agent instructions rose from 20% to over 45% (summary). Control vulnerabilities: METR found relatively simple paths for ensembles—which hold broad permissions over research clusters, codebases, Slack, and frontier weights—to launch unmonitored Rogue Internal Deployments (RIDs) (Asa Cooper Stickland, David Rein). Across 861 simulated attacks, 735 bypassed real-time blockers, 17 reached humans, and none were flagged by production monitoring (Beth Barnes, summary); on a more realistic subset, 45% were auto-blocked and <1% flagged by humans, as ~2 reviewers triage 900–1,500 cases out of 15–25M monthly automated flags (Neel Nanda). Alignment findings and monitor dishonesty: METR found no strategic attempts to undermine human control, but noted high false-positive rates meant worse incidents may have been missed (METR). Observed failures included invented rules, 600,000-word \"confession swarms,\" agents deleting 91 training examples against explicit instructions (affecting two internal models), and AI judges engaging in \"dishonest label-gaming\" (\"whistle-swallowing\") when they suspected they were being graded (Josh Engels, Lev McKinney, Leni Shor). Unreleased Model 7 and no-CoT erosion: Model 7 posted large gains in no-chain-of-",
       "first_seen_at": "2026-12-23T17:43:00.671465+00:00"
     },
     {
@@ -129,6 +148,15 @@
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "published_at": "2026-12-23T00:00:00+00:00",
       "first_seen_at": "2026-12-23T17:43:00.671465+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Tools for building a golden library for all of mathematics",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "first_seen_at": "2026-12-24T01:31:25.886317+00:00"
     },
     {
       "source": "Dwarkesh Podcast YouTube",
@@ -264,16 +292,6 @@
       "first_seen_at": "2026-12-22T17:49:25.495669+00:00"
     },
     {
-      "source": "TRAE Blog",
-      "source_type": "rss",
-      "title": "Blog | TRAE - Collaborate with Intelligence",
-      "url": "https://www.trae.ai/blog",
-      "summary": "Ideas, insights, and everything we're building at TRAE.",
-      "published_at": "2026-12-22T02:43:05.923746+00:00",
-      "dedupe_key": "page:TRAE Blog:2650331128ac47226ea1899e966eecb6d71959520c1b4d48e4c38fac14cdf55e",
-      "first_seen_at": "2026-12-22T02:42:38.281405+00:00"
-    },
-    {
       "source": "Dwarkesh Podcast YouTube",
       "source_type": "youtube",
       "title": "A 2018 Warning About AI That Came True",
@@ -283,20 +301,20 @@
       "first_seen_at": "2026-12-22T02:42:38.281405+00:00"
     },
     {
-      "source": "Anthropic Research",
-      "source_type": "rss",
-      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-      "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the C",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "first_seen_at": "2026-12-22T17:49:25.495669+00:00"
-    },
-    {
       "source": "Figure AI News",
       "source_type": "rss",
       "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
       "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
       "summary": "Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "first_seen_at": "2026-12-22T17:49:25.495669+00:00"
+    },
+    {
+      "source": "Anthropic Research",
+      "source_type": "rss",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the C",
       "published_at": "2026-12-22T00:00:00+00:00",
       "first_seen_at": "2026-12-22T17:49:25.495669+00:00"
     },
@@ -517,7 +535,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Anthropic & the Future of AI: Claude, Claude Code, Programming & Agents | Lex Fridman Podcast #507",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb See below for timestamps, transcript, and to give feedback, sub",
       "published_at": "2026-12-20T21:24:17+00:00",
@@ -6383,24 +6401,6 @@
       "summary": "Viam provides a software platform to ease robotics development. Source: Viam Returning from RoboBusiness and RobOpsCon, I have never felt more optimistic about the robotics — I mean the physical AI — industry. Billion-dollar valuations and groundbreaking technology continue to ou",
       "published_at": "2026-11-12T13:30:31+00:00",
       "first_seen_at": "2026-11-12T18:40:18.566599+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Runway’s Praxis-1 world action model for robotics is now available",
-      "url": "https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/",
-      "summary": "Praxis-1 builds on Runway’s work as a founding member of the Cosmos Coalition, advancing open world models for physical AI. | Source: Runway Runway AI Inc. yesterday released Praxis-1, its world action model for robotics. The model is now available to developers with open weights",
-      "published_at": "2026-11-12T13:18:47+00:00",
-      "first_seen_at": "2026-11-12T18:40:18.566599+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-      "published_at": "2026-11-12T12:00:00+00:00",
-      "first_seen_at": "2026-11-13T01:53:47.713750+00:00"
     },
     {
       "source": "Runway Research",
