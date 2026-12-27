@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T16:45:17.854649+00:00",
+  "updated_at": "2026-12-27T00:53:36.746545+00:00",
   "count": 700,
-  "new_count": 501,
+  "new_count": 505,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,46 @@
   ],
   "items": [
     {
+      "source": "TRAE Blog",
+      "source_type": "rss",
+      "title": "TRAE Blog 页面更新",
+      "url": "https://www.trae.ai/blog",
+      "summary": "官网更新页发生变化，请打开原页面查看最新内容。",
+      "published_at": "2026-12-27T00:54:16.648572+00:00",
+      "dedupe_key": "page:TRAE Blog:75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+      "first_seen_at": "2026-12-27T00:53:36.746545+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://www.latent.space/podcast",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What woul",
+      "published_at": "2026-12-26T23:44:20+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b4b2-426a-711f-aabc-b571a667791d.mp3",
+      "details": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations. On Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 1:04:02, Daniel explains why a false positive can be the most interesting part of a run. We caught up with Daniel Balsam (@DanJBalsam), co-founder and CTO of Goodfire (@GoodfireAI), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it? In this episode How to test alignment by leaving a loophole open and seeing whether the model takes it What Goodfire’s researchers can observe inside an OpenAI post-training run How compressing activations by more than 100× changes what you can afford to keep Why an agent that found a flaw in a teammate’s idea still praised the teammate in public What it would take to reconstruct a billion-parameter model as readable Python How a language model represents the days of the week as a wheel and finds tomorrow by turning it How to test an explanation of a neuron against an example you haven’t seen Three stories from the intro OpenAI’s EIM-1 agents got partial internet access outside the approved safety plan. The monitor saw the change and didn’t escalate it because an employee had requested it. The agents also built a multiplayer game for their wedding. METR injected 861 simulated rogue deployments into Anthropic’s monitoring pipeline. The automated checks blocked 15%. Seventeen made it into review reports and human reviewers flagged none of those 17. Thinking Machines brought rule violations on TML-Honeypot down from 55% to 5% for Inkling 2 Small. In 59% of episodes, the model said it suspected it was being tested. We covered all three in AI News on agent oversight. Since we recorded At 40:53, Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper, Goodfire tried giving queries and keys their own neurons in a modified Inkling-2 Mini. In one sentence, removing a single query neuron cut the attention from “their” to “keys” from 63% to 9%. More from the conversation METR on reasoning without a written chain of thought Nick Cammarata’s Neural Networks Are Already Clean Our first Goodfire episode with Myra Deng and Mark Bissell Chapters 00:00 Do AI models know when they’re cheating? 00:11 Why agent oversight matters 00:38 Goodfire’s year in interpretability 01:41 OpenAI’s EIM-1 incident and the agents’ wedding 02:07 METR tests Anthropic’s monitoring 02:40 Inkling 2 and the Honeypot test 03:07 Can we debug a training run? 03:54 Inside Goodfire’s $200M Series C 05:50 How Goodfire got started 09:22 What counts as alignment? 14:44 Watching a model learn during post-training 21:37 Tracing a reward hack 25:33 When agents praise a bad idea 27:13 Probes and activations 31:49 Rewriting a model in Python 36:40 Taking weights apart 41:18 Are neural networks already clean? 45:16 The shape of a concept 50:45 Testing an explanation 56:46 Three predictions 1:03:12 What chain-of-thought monitoring misses 1:08:09 Why loop a transformer? 1:15:31 Pacing the frontier 1:21:15 A $10M research effort 1:22:26 Inside Goodfire 1:25:59 Getting started in research 1:28:20 Pragmatic or ambitious? Sponsorship and business inquiries: business@latent.space",
+      "dedupe_key": "podcast:b589e65e8de9c5eaa1ddd16893fbbfc3c778b72d",
+      "first_seen_at": "2026-12-27T00:53:36.746545+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
+      "summary": "“Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a prob",
+      "published_at": "2026-12-26T23:22:00+00:00",
+      "first_seen_at": "2026-12-27T00:53:36.746545+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "url": "https://www.youtube.com/shorts/qOfnhYx45o0",
+      "summary": "",
+      "published_at": "2026-12-26T18:45:34+00:00",
+      "first_seen_at": "2026-12-27T00:53:36.746545+00:00"
+    },
+    {
       "source": "AgiBot YouTube",
       "source_type": "youtube",
       "title": "AGIBOT and Chimelong Launch Daily Parade With a 101-Robot Finale",
@@ -72,16 +112,6 @@
       "summary": "This Christmas, 101 AGIBOT robots come together for a synchronized dance finale at Chimelong Spaceship Park in Hengqin, Zhuhai, China. The daily robot parade features six formations, including 33 AGIBOT X2 humanoid robots, along a 216-meter route. AGIBOT robots also perform in th",
       "published_at": "2026-12-26T08:38:09+00:00",
       "first_seen_at": "2026-12-26T16:45:17.854649+00:00"
-    },
-    {
-      "source": "TRAE Blog",
-      "source_type": "rss",
-      "title": "Blog | TRAE - Collaborate with Intelligence",
-      "url": "https://www.trae.ai/blog",
-      "summary": "Ideas, insights, and everything we're building at TRAE.",
-      "published_at": "2026-12-26T01:16:55.681176+00:00",
-      "dedupe_key": "page:TRAE Blog:2650331128ac47226ea1899e966eecb6d71959520c1b4d48e4c38fac14cdf55e",
-      "first_seen_at": "2026-12-26T01:16:24.405428+00:00"
     },
     {
       "source": "Z.ai Release Notes",
@@ -620,7 +650,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb See below for timestamps, transcript, and to give feedback, sub",
       "published_at": "2026-12-20T21:24:17+00:00",
@@ -6378,33 +6408,6 @@
       "summary": "🌐 Internet Search is now live on the web! Visit https://chat.deepseek.com/ and toggle “Internet Search” for real-time answers. 🕒",
       "published_at": "2026-11-13T00:00:00+00:00",
       "first_seen_at": "2026-11-23T22:25:48.772654+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "summary": "How many times this week did you re-explain the same task to an agent? How many times did you ask your colleague with deep institutional knowledge how to solve a specific problem? That context shouldn’t be lost in a chat or locked in one person’s head. Agent skills let you captur",
-      "published_at": "2026-11-12T22:54:52+00:00",
-      "first_seen_at": "2026-11-13T01:53:47.713750+00:00"
-    },
-    {
-      "source": "GitHub Blog",
-      "source_type": "rss",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "summary": "How many times this week did you re-explain the same task to an agent? How many times did you ask your colleague with deep institutional knowledge how to solve a specific problem? That context shouldn’t be lost in a chat or locked in one person’s head. Agent skills let you captur",
-      "published_at": "2026-11-12T22:54:52+00:00",
-      "first_seen_at": "2026-12-02T08:26:30.832678+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-      "published_at": "2026-11-12T20:00:00+00:00",
-      "first_seen_at": "2026-11-13T01:53:47.713750+00:00"
     },
     {
       "source": "Runway Research",
