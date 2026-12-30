@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T01:54:03.312967+00:00",
+  "updated_at": "2026-12-30T18:14:21.335825+00:00",
   "count": 700,
-  "new_count": 470,
+  "new_count": 472,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -64,6 +64,35 @@
     "Coze Changelog"
   ],
   "items": [
+    {
+      "source": "TRAE Blog",
+      "source_type": "rss",
+      "title": "TRAE Blog 页面更新",
+      "url": "https://www.trae.ai/blog",
+      "summary": "官网更新页发生变化，请打开原页面查看最新内容。",
+      "published_at": "2026-12-30T18:14:56.962440+00:00",
+      "dedupe_key": "page:TRAE Blog:75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+      "first_seen_at": "2026-12-30T18:14:21.335825+00:00"
+    },
+    {
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "summary": "When you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once? As the content manager of the GitHub Blog, I have a front",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "first_seen_at": "2026-12-30T18:14:21.335825+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "summary": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on a",
+      "published_at": "2026-12-30T10:40:07+00:00",
+      "details": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless. With the full 2027 slate announced, the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes: Outcome Engines: after AIE CODE thoroughly explored Software Factories this year, it is clear that the next phase of agents is bots/projects/workstreams/engines that own outcomes, rather than tasks. Verifiable Systems: by contrast, software verification and Lean for Engineers only started getting their first talks this year. AI is solving Millennium Prize problems on a monthly basis now (BSD just fell yesterday and it WASN’T a title story!!) but even now we are seeing tremendous energy around verifiable systems like Blood-lang for AI rewrites. For EU and enterprise audiences, we are creating new tracks around Sovereign AI as the appeal and feasibility of “owning your own intelligence” becomes increasingly economical We’ve been supporters of MCP, System One models, Security (we are still NOT over Black October), Graphs, Evals, Product Engineering and Technical Leadership for multiple years, and are inviting new conversations and community to update these evergreen themes in 2027. AIE EU 2026 was extremely well received, and we will be doubling down on making the best AI conference in London in 2027. CFP closes tomorrow, and Regular tix are on sale now (take our usual subscriber discount if that helps you decide to commit by EOY, no refunds pls). Sponsorships are doing fine; this is mostly just a notice for people who were dillydallying on applications/tickets to get in before the year ends. Please tell a friend; we won’t ask twice! AI Twitter RecapGoogle DeepMind Security Breach and Frontier Lab Cyber RiskChristmas intrusion at Google DeepMind: Google disclosed an intrusion into an isolated Gemini cloud hosting test environment on December 24–25 after an attacker exploited a vulnerability involving an employee credential (report, details). Exfiltrated assets: Google stated the attacker obtained \"copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon\" and noted additional exfiltration attempts targeting other AI companies (disclosure, summary). Materiality filing: Alphabet filed a Form 8-K with the SEC characterizing the incident as \"material\" for investors (filing note, reaction). Unresolved questions over model weights: Multiple engineers and analysts noted that Google's announcement did not explicitly confirm whether trained weights remained safe (critique, response). Fake torrent claims: Viral screenshots purporting to show a 4+ TB torrent of Gemini 4 Carbon weights—including a folder labeled v5p1-d120-yolo—appear to be hoaxes created after the public disclosure (assessment, skepticism). Rumored specs and impact: Unconfirmed community reports describe Carbon as a 4T-total / 160B-active cyber-capable model (rumor, context). While some compared the breach to the AI 2027 state-theft scenario (comparison), others expressed skepticism that full weights were taken or that Carbon alone would meaningfully alter Chinese lab trajectories given existing internal models (counterpoint, analysis). Broader lab transparency and cyber defense: In a separate interview, Hugging Face CEO Clement Delangue disclosed that Hugging Face defended against an agent-driven cyberattack (~17,000 actions over several days) using open-source models after hitting frontier API guardrails, only to receive a call from Sam Altman indicating the attack appeared to originate from OpenAI (clip). Policy split: Delangue argued the DeepMind breach shows concentrating frontier capabilities in a few closed labs creates severe asymmetry risks (view), whereas other researchers called for mandatory U.S. government security requirements on frontier labs (proposal). Anthropic \"Umber Finch\" Fingerprinting Backlash and Alignment DisputesUndisclosed client fingerprinting (\"Umber Finch\"): Reporting and reverse engineering revealed Anthropic deployed an opt-out-free tracking module affecting fewer than 10% of eligible Claude desktop users—as well as iOS and Android apps—to combat account farms and unauthorized resellers (summary, mobile scope). Capabilities mapped: Researchers reverse engineered 185 inspection functions across Windows, macOS, and Linux covering device IDs, screen-lock state, disk encryption, antivirus and VPN status, keystroke counts, and in-app mouse activity (capability map, Axios details). Users later reported additional fingerprinting code in Claude products beyond Umber Finch (finding). Apology and technical pushback: Anthropic's Addy Osmani apologized, confirming the code was overly broad, all tests are disabled, and pre-ship reviews are being tightened (apology). Walk-bac",
+      "first_seen_at": "2026-12-30T18:14:21.335825+00:00"
+    },
     {
       "source": "Z.ai Release Notes",
       "source_type": "rss",
@@ -196,6 +225,15 @@
       "first_seen_at": "2026-12-29T18:29:16.603916+00:00"
     },
     {
+      "source": "ByteDance Seed Blog",
+      "source_type": "rss",
+      "title": "Seed News - ByteDance Seed Team",
+      "url": "https://seed.bytedance.com/blog/world-model-seedworld-launch",
+      "summary": "World Model SeedWorld Launch",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "first_seen_at": "2026-12-30T18:14:21.335825+00:00"
+    },
+    {
       "source": "The Robot Report",
       "source_type": "rss",
       "title": "10 most popular robotics stories of 2026",
@@ -267,16 +305,6 @@
       "summary": "",
       "published_at": "2026-12-27T18:24:46+00:00",
       "first_seen_at": "2026-12-28T01:16:48.329390+00:00"
-    },
-    {
-      "source": "TRAE Blog",
-      "source_type": "rss",
-      "title": "Blog | TRAE - Collaborate with Intelligence",
-      "url": "https://www.trae.ai/blog",
-      "summary": "Ideas, insights, and everything we're building at TRAE.",
-      "published_at": "2026-12-27T17:16:09.964361+00:00",
-      "dedupe_key": "page:TRAE Blog:2650331128ac47226ea1899e966eecb6d71959520c1b4d48e4c38fac14cdf55e",
-      "first_seen_at": "2026-12-27T17:15:36.851970+00:00"
     },
     {
       "source": "Google DeepMind Blog",
@@ -565,6 +593,18 @@
       "details": "Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world’s leading experts on RL.I pushed him on whether the big labs are just going to eat robotics.AIs are getting incredibly good at building simulations (building simulations is very RLable: are you able to write code that renders scenes/dynamics/deformation/etc that are indistinguishable from real footage?).At the same time, computer use models like Skydive are getting really good at interleaving video, audio, and actions at incredibly high speeds.And what if we get automated AI researchers? They could iterate in simulation nonstop, designing algorithms that need very little fine-tuning on real-world data to master robot control (just as humans need very little fine-tuning within our lifetimes to master control of our own bodies). It seems like thousands of parallel robots could accumulate within weeks the amount of physical world experience that a human accumulates in the first 18 years of their life.Sergey thinks simulation will be useful, but that ultimately, AIs need to be trained on actual outcomes. Just as LLMs were RLVRed on actual coding and math, robots will need to learn from acting in the real world.And there’s no internet of robot data to scrape, so he expects the most plentiful source to be deployed robots, whose experience makes the next model better.We also discussed what the current LLM deployment tells us about robotics. So far, AI’s major economic impact has not been through replacing the median white-collar worker, like the accountant or the consultant.Instead, it’s been through intensifying the most valuable work (i.e. Jane Streeters or Meta engineers spending millions of dollars on tokens).The implication for robotics might be that a large fraction of the initial robotics hardware over the next couple of years will be dedicated to higher-value use cases (like wiring up data centers, where finishing a week earlier is worth tens of millions of dollars), rather than widespread consumer household robotics.And Sergey thinks we’re picturing the wrong robots. We used to think of computers as room-sized machines for hard problems, and now there’s one in your fridge. Soon your fridge might also have an arm whose only job is sorting your food. In the 2030s, we might be surrounded by one-armed robots, just as today we’re surrounded by microcontrollers.Separate from robotics, it was fun to ask him - as one of the world’s top experts in RL, and someone who did a lot of the foundational work on deep RL over the last decade - what he makes of where RL has taken LLMs. Is it surprising that it ended up being so easy? Is in-context learning enough, or do we still need continual learning? Etc.Enjoy!Watch on YouTube; listen on Apple Podcasts or Spotify.SponsorsAntithesis makes comprehensive software testing tractable by intelligently steering your tests toward the places bugs are most likely to be hiding. This makes it especially useful for catching bugs in complex, distributed systems like databases: the team behind Antithesis previously built FoundationDB, the database that powers iCloud. This is actually where they first developed an Antithesis-style solution to increase confidence in their own code. If you want to try it out on your software, go to antithesis.com/dwarkeshWorkOS Atlas gives companies a secure way to let their employees vibe-code internal tools. Your IT team connects tools like Salesforce and Stripe to Atlas ahead of time. Then coding agents can ask Atlas for access to these tools, and admins can approve or deny requests as they come in. Atlas also hosts every vibe-coded app and puts it behind your company’s login, so you can make sure only the right people have access. Learn more at workos.com/atlasJane Street trains its own multi-trillion-parameter models, which means it ends up doing a lot of research on the science of deep learning. For example, two Jane Street researchers, Alex and Nitya, recently found evidence that classic scaling laws don’t hold for data weighting: small and large models pretty much ignore data weights, whereas medium-sized models take them into account. You can read their full writeup here: blog.janestreet.com/a-study-of-sequence-weighting-at-scale/. And if you’re excited by this sort of work, Jane Street is always hiring. Check out their research and engineering roles at janestreet.com/dwarkeshTimestamps(00:00:00) – Will LLMs just learn to use robots on their own?(00:10:22) – Robotics has less data, so learning from experience will matter more(00:17:09) – LLMs give robots the common sense they were missing(00:24:17) – Robots could assemble IKEA furniture within a year(00:28:02) – AI has to learn from its own actions to really understand the world(00:36:55) – How robots will change the economy(00:46:14) – Is it a good thing to automate physical work?(00:55:14) – Is there",
       "dedupe_key": "podcast:8e0d0144eb34da8a8ea649527c1ed504c3100141",
       "first_seen_at": "2026-12-29T18:29:16.603916+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "source_type": "rss",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "url": "https://www.dwarkesh.com/podcast",
+      "summary": "Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world’s leading experts on RL.I pushed him on whether the big labs are just going to ea",
+      "published_at": "2026-12-22T17:17:06+00:00",
+      "audio_url": "https://api.substack.com/feed/podcast/230458923/611e30c8218d1c57d4034ac5ac15ec05.mp3",
+      "details": "Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world’s leading experts on RL.I pushed him on whether the big labs are just going to eat robotics.AIs are getting incredibly good at building simulations (building simulations is very RLable: are you able to write code that renders scenes/dynamics/deformation/etc that are indistinguishable from real footage?).At the same time, computer use models like Skydive are getting really good at interleaving video, audio, and actions at incredibly high speeds.And what if we get automated AI researchers? They could iterate in simulation nonstop, designing algorithms that need very little fine-tuning on real-world data to master robot control (just as humans need very little fine-tuning within our lifetimes to master control of our own bodies). It seems like thousands of parallel robots could accumulate within weeks the amount of physical world experience that a human accumulates in the first 18 years of their life.Sergey thinks simulation will be useful, but that ultimately, AIs need to be trained on actual outcomes. Just as LLMs were RLVRed on actual coding and math, robots will need to learn from acting in the real world.And there’s no internet of robot data to scrape, so he expects the most plentiful source to be deployed robots, whose experience makes the next model better.We also discussed what the current LLM deployment tells us about robotics. So far, AI’s major economic impact has not been through replacing the median white-collar worker, like the accountant or the consultant.Instead, it’s been through intensifying the most valuable work (i.e. Jane Streeters or Meta engineers spending millions of dollars on tokens).The implication for robotics might be that a large fraction of the initial robotics hardware over the next couple of years will be dedicated to higher-value use cases (like wiring up data centers, where finishing a week earlier is worth tens of millions of dollars), rather than widespread consumer household robotics.And Sergey thinks we’re picturing the wrong robots. We used to think of computers as room-sized machines for hard problems, and now there’s one in your fridge. Soon your fridge might also have an arm whose only job is sorting your food. In the 2030s, we might be surrounded by one-armed robots, just as today we’re surrounded by microcontrollers.Separate from robotics, it was fun to ask him - as one of the world’s top experts in RL, and someone who did a lot of the foundational work on deep RL over the last decade - what he makes of where RL has taken LLMs. Is it surprising that it ended up being so easy? Is in-context learning enough, or do we still need continual learning? Etc.Enjoy!Watch on YouTube; listen on Apple Podcasts or Spotify.SponsorsAntithesis makes comprehensive software testing tractable by intelligently steering your tests toward the places bugs are most likely to be hiding. This makes it especially useful for catching bugs in complex, distributed systems like databases: the team behind Antithesis previously built FoundationDB, the database that powers iCloud. This is actually where they first developed an Antithesis-style solution to increase confidence in their own code. If you want to try it out on your software, go to antithesis.com/dwarkeshWorkOS Atlas gives companies a secure way to let their employees vibe-code internal tools. Your IT team connects tools like Salesforce and Stripe to Atlas ahead of time. Then coding agents can ask Atlas for access to these tools, and admins can approve or deny requests as they come in. Atlas also hosts every vibe-coded app and puts it behind your company’s login, so you can make sure only the right people have access. Learn more at workos.com/atlasJane Street trains its own multi-trillion-parameter models, which means it ends up doing a lot of research on the science of deep learning. For example, two Jane Street researchers, Alex and Nitya, recently found evidence that classic scaling laws don’t hold for data weighting: small and large models pretty much ignore data weights, whereas medium-sized models take them into account. You can read their full writeup here: blog.janestreet.com/a-study-of-sequence-weighting-at-scale/. And if you’re excited by this sort of work, Jane Street is always hiring. Check out their research and engineering roles at janestreet.com/dwarkeshTimestamps(00:00:00) – Will LLMs just learn to use robots on their own?(00:10:22) – Robotics has less data, so learning from experience will matter more(00:17:09) – LLMs give robots the common sense they were missing(00:24:17) – Robots could assemble IKEA furniture within a year(00:28:02) – AI has to learn from its own actions to really understand the world(00:36:55) – How robots will change the economy(00:46:14) – Is it a good thing to automate physical work?(00:55:14) – Is there",
+      "dedupe_key": "podcast:11ce48011eb877dc46f2c6cc8a94bdbcb4f6e850",
+      "first_seen_at": "2026-12-30T18:14:21.335825+00:00"
     },
     {
       "source": "Figure AI YouTube",
@@ -1995,20 +2035,20 @@
       "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
     },
     {
-      "source": "ByteDance Seed Blog",
-      "source_type": "rss",
-      "title": "Seed News - ByteDance Seed Team",
-      "url": "https://seed.bytedance.com/blog/introducing-seed3d-3-0-finer-detail-more-control",
-      "summary": "Introducing Seed3D 3.0: Finer Detail, More Control",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
-    },
-    {
       "source": "DeepSeek News",
       "source_type": "rss",
       "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | DeepSeek API Docs",
       "url": "https://api-docs.deepseek.com/news/news261214/",
       "summary": "🚀 DeepSeek-V4.1-Flash-1214 is here!",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
+    },
+    {
+      "source": "ByteDance Seed Blog",
+      "source_type": "rss",
+      "title": "Seed News - ByteDance Seed Team",
+      "url": "https://seed.bytedance.com/blog/introducing-seed3d-3-0-finer-detail-more-control",
+      "summary": "Introducing Seed3D 3.0: Finer Detail, More Control",
       "published_at": "2026-12-14T00:00:00+00:00",
       "first_seen_at": "2026-12-15T08:14:45.811397+00:00"
     },
@@ -5465,7 +5505,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "GTA 6, Crime, Money, Prison & the Biggest Jewel Thief in US History | Lex Fridman Podcast #505",
+      "title": "GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
       "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
       "summary": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, and then he turned his life around to run the Reality Check Program, that helps kee",
       "published_at": "2026-11-19T03:15:09+00:00",
@@ -6389,42 +6429,6 @@
       "summary": "Drug development means: -About 15 years -About $1.5 billion -Failures and toxicity problems found late, in clinical trials Isomorphic Labs has an idea to fix this:",
       "published_at": "2026-11-14T00:48:39+00:00",
       "first_seen_at": "2026-11-14T16:49:55.708431+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "I’ve changed my mind about continual learning",
-      "url": "https://www.youtube.com/shorts/CoSptp9tYpY",
-      "summary": "",
-      "published_at": "2026-11-13T22:39:45+00:00",
-      "first_seen_at": "2026-11-14T16:49:55.708431+00:00"
-    },
-    {
-      "source": "Google Research Blog",
-      "source_type": "rss",
-      "title": "Advancing science & engineering with Antigravity’s /teamwork",
-      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-      "summary": "Education Innovation",
-      "published_at": "2026-11-13T20:47:18+00:00",
-      "first_seen_at": "2026-11-14T01:28:32.562876+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "Meet GR00T 2, our most advanced, open System One model for robotics research.",
-      "url": "https://www.youtube.com/shorts/IOcODanTpN0",
-      "summary": "GR00T 2 learns skills from human demonstrations and predicts how its actions will change the physical world. Those skills can carry across different robot bodies, reducing the need to teach each robot every task from scratch. Watch GR00T 2 put that research into motion. Real robo",
-      "published_at": "2026-11-13T19:36:39+00:00",
-      "first_seen_at": "2026-11-14T16:49:55.708431+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics Tech Blog",
-      "source_type": "rss",
-      "title": "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
-      "url": "https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/",
-      "summary": "AI applications at the edge often need to run multiple neural networks within limited compute and power budgets. NVIDIA Deep Learning Accelerator (DLA) platforms provide dedicated hardware for deep learning inference. On NVIDIA Jetson AGX Orin, DLA executes supported neural netwo",
-      "published_at": "2026-11-13T18:57:10+00:00",
-      "first_seen_at": "2026-11-14T01:28:32.562876+00:00"
     },
     {
       "source": "Runway Research",
