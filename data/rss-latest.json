@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T18:29:16.603916+00:00",
+  "updated_at": "2026-12-30T01:54:03.312967+00:00",
   "count": 700,
-  "new_count": 505,
+  "new_count": 470,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,11 +65,60 @@
   ],
   "items": [
     {
+      "source": "Z.ai Release Notes",
+      "source_type": "rss",
+      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/release-notes/new-released",
+      "summary": "Follow along with updates across Z.AI’s models",
+      "published_at": "2026-12-30T01:54:38.188882+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:4c4e60185000d314fa4bdde6e97f88f4d168d9c90910c5b82efd67d5c3c1407c",
+      "first_seen_at": "2026-12-30T01:54:03.312967+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "AI Labs Should Be Forced to Release Their Secret Models",
+      "url": "https://www.youtube.com/shorts/e6GHlIMnPZ4",
+      "summary": "",
+      "published_at": "2026-12-29T23:10:53+00:00",
+      "first_seen_at": "2026-12-30T01:54:03.312967+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "10 robotics funding deals worth more than $1B in 2026",
+      "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+      "summary": "Venture funding for robotics companies nearly tripled in 2026, exceeding $60 billion, according to F-Prime Capital. Investor enthusiasm for robotics is clearly growing, but where is all that money going? Megarounds drove much of the growth in robotics investment in 2026. Of the $",
+      "published_at": "2026-12-29T22:19:22+00:00",
+      "first_seen_at": "2026-12-30T01:54:03.312967+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://www.latent.space/podcast",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around t",
+      "published_at": "2026-12-29T21:57:06+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c1c0-c9e7-7c18-9c91-2cc637efba91/01a2c3c7-787a-7707-9009-8a7db049e245.mp3",
+      "details": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio. Three moments to listen for 31:48 Which model would you pick if you sorted the leaderboard by time to first answer? 46:00 A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence? 1:07:24 An ambulance passes. The transcript looks fine. Did the caller hear the answer? Kwindla’s benchmark · His AI Engineer talk · Daily’s announcement In the intro, watch Skydive play 2048 and revisit our DevDay conversation with Ari Weinstein. Our sponsor · GiveDirectly sends cash directly to people living in poverty. Chapters 00:00 Skydive plays 204802:30 Ari Weinstein at DevDay03:45 Kwindla’s demos05:42 GiveDirectly06:32 Why people bet against video calls07:27 Daily joins Deepgram11:06 What a global network buys you14:44 Customer support finds a use for voice19:44 How long can a caller wait?22:15 Building a conversation in Pipecat25:54 Why GPT-4.1 stuck around27:43 Speech-to-speech versus a pipeline31:48 The AI Engineer concierge benchmark37:12 What disappears from a transcript?40:50 Two founders from the same YC batch43:47 What the early web got right46:00 Why voice agents can’t stop to compact47:04 Kwindla’s five software primitives50:55 When a simulated caller gets it wrong55:13 The Newton, the PalmPilot and the iPhone57:49 How to train for interruptions1:06:23 Getting the first sentence out1:07:24 An ambulance goes by mid-call1:11:20 Inside Apriel Voice1:13:12 An independent Pipecat Foundation",
+      "dedupe_key": "podcast:7daee5f5e1f6691983f6d7a73b645961969d9c27",
+      "first_seen_at": "2026-12-30T01:54:03.312967+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
+      "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+      "summary": "A voice agent says goodbye. You say goodbye. Who hangs up? That tiny decision tells you a lot about how hard it is to build software you can talk to. Kwindla Hultman Kramer (@kwindla), Daily cofounder, Pipecat creator and Head of Open Source at Deepgram, joins swyx to explain how",
+      "published_at": "2026-12-29T21:56:58+00:00",
+      "first_seen_at": "2026-12-30T01:54:03.312967+00:00"
+    },
+    {
       "source": "1X Technologies YouTube",
       "source_type": "youtube",
       "title": "2026 Update",
       "url": "https://www.youtube.com/watch?v=Y7LqSzkysgQ",
-      "summary": "A recap of the year. About 1X: 1X is an AI robotics company that develops safe, intelligent humanoid robots designed to work alongside humans. Founded in 2014, 1X is headquartered in both San Francisco Bay and Norway. Connect with 1X Website: www.1x.tech X: https://x.com/1x_tech ",
+      "summary": "A recap of the year. Learn more: https://www.1x.tech/discover/1x-2026-update#entry About 1X: 1X is an AI robotics company that develops safe, intelligent humanoid robots designed to work alongside humans. Founded in 2014, 1X is headquartered in both San Francisco Bay and Norway. ",
       "published_at": "2026-12-29T17:53:54+00:00",
       "first_seen_at": "2026-12-29T18:29:16.603916+00:00"
     },
@@ -78,7 +127,7 @@
       "source_type": "youtube",
       "title": "NEO Friends & Family Delivery",
       "url": "https://www.youtube.com/watch?v=8HwGn8u5sww",
-      "summary": "Deliveries have started. About 1X: 1X is an AI robotics company that develops safe, intelligent humanoid robots designed to work alongside humans. Founded in 2014, 1X is headquartered in both San Francisco Bay and Norway. Connect with 1X Website: www.1x.tech X: https://x.com/1x_t",
+      "summary": "Deliveries have started. Learn more: https://www.1x.tech/discover/1x-2026-update#entry About 1X: 1X is an AI robotics company that develops safe, intelligent humanoid robots designed to work alongside humans. Founded in 2014, 1X is headquartered in both San Francisco Bay and Norw",
       "published_at": "2026-12-29T17:44:06+00:00",
       "first_seen_at": "2026-12-29T18:29:16.603916+00:00"
     },
@@ -145,16 +194,6 @@
       "summary": "",
       "published_at": "2026-12-29T00:30:48+00:00",
       "first_seen_at": "2026-12-29T18:29:16.603916+00:00"
-    },
-    {
-      "source": "Z.ai Release Notes",
-      "source_type": "rss",
-      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
-      "url": "https://docs.z.ai/release-notes/new-released",
-      "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2026-12-28T21:20:15.143385+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:48049abd3335c98181d3b1b45e011a2a79ce97aae895e1ac80c525ee6f2ed719",
-      "first_seen_at": "2026-12-28T21:19:51.591376+00:00"
     },
     {
       "source": "The Robot Report",
@@ -6386,43 +6425,6 @@
       "summary": "AI applications at the edge often need to run multiple neural networks within limited compute and power budgets. NVIDIA Deep Learning Accelerator (DLA) platforms provide dedicated hardware for deep learning inference. On NVIDIA Jetson AGX Orin, DLA executes supported neural netwo",
       "published_at": "2026-11-13T18:57:10+00:00",
       "first_seen_at": "2026-11-14T01:28:32.562876+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast",
-      "source_type": "rss",
-      "title": "The avalanche that hit math is coming for AI development",
-      "url": "https://www.dwarkesh.com/p/rsi",
-      "summary": "Many thanks to Max Farrens, Gabe Fried, and Thomas Larsen for pairing with me through significant parts of writing and researching this essay. You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.If you asked me earlier this year how far away w",
-      "published_at": "2026-11-13T18:37:51+00:00",
-      "details": "Many thanks to Max Farrens, Gabe Fried, and Thomas Larsen for pairing with me through significant parts of writing and researching this essay. You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.If you asked me earlier this year how far away we are from superintelligence, I’d probably have said at least the better part of a decade. But over the last three months, I’ve updated my views a ton. I’ve been debating people about this question, both on and off the podcast. And I’ve been watching the progress of AI on verifiable domains and thinking about what that implies for AI research itself.I’ve now come to the view that we’re only a couple of years away, and possibly only a couple of months away, from AIs that are as good as the best humans at AI research. I’ve also come to believe that automating AI research will compress so much progress into a single year that, soon thereafter (so by 2030, but plausibly as early as next year), we’ll have AIs that are at least as good as the best human experts in every field. I know this is a wild claim, and it’s one that I myself didn’t believe even a couple of months ago. Let me walk you through how my thinking has changed.Before we get into more speculative arguments, I want to point out that we have a lot of evidence that AI is already dramatically speeding up further AI progress at the frontier.For example, METR, which is an independent evaluation organization, concluded after three months embedded inside Anthropic that Anthropic’s overall rate of progress on well-scoped tasks is 2x what it was a year ago, and that a “majority of this acceleration today is likely attributable to Anthropic’s extensive use of AI to do R&D.”OpenAI published a blog post about this in September, where they showed that the heaviest 10% of AI users among OpenAI’s researchers went from using around $1,000 a day of internal coding agents at the beginning of the summer to over $7,000 a day by the end of August.In September, Anthropic put out a similar post on its own AI uplift. They reported that, as of August, Claude “leads” more than 26% of Anthropic’s AI R&D work—up from under 1% as recently as February.1Math is a preview of what will happen to AI researchWhen I think about how big a deal it could be if AIs automate AI research, and how soon that could happen, a really important update for me has been just seeing how quickly AI capabilities in mathematics have exploded. Current AIs are slicing through well-scoped problems in mathematics like a hot knife through butter. It was only two years ago that I asked Dario why LLMs aren’t able to use their vast knowledge across so many different fields in order to connect different ideas and make new discoveries. And lo and behold, here we are: In a wholly verifiable domain like mathematics, AIs are doing this search-and-match discovery to such a great extent that hundreds of important results (which the top mathematicians and computer scientists in the world had spent decades trying to resolve) are being churned out as side quests to hype up future model releases.It’s crazy how fast we went from, in 2023, “This model can’t reliably add four-digit numbers,” to, in 2024, “This model can barely solve any problems in a high school math competition,” to, in 2025, “Oh, it can win a gold medal at the International Mathematical Olympiad,” to, earlier this year, “Wow, it’s solving open Erdős problems, but maybe just because no human has attempted to solve these particular problems, and a similar solution was already in the literature,” to, about a month ago, “Okay, it fucking solved a Millennium Prize problem in 88 hours.”There’s a line in the novel East of Eden: “And there is one sure thing about the fall of gods: they do not fall a little; they crash and shatter.”It’s true that progress has skewed disproportionately towards the verification-laden parts of math, like finding counterexamples (rather than coming up with new theories, say). Toby Ord posted a great essay about this recently. He writes, “While current AI systems are starting to automate mathematical proof, there is currently very little evidence that they can ask powerful questions or find profound new fields of mathematical enquiry.”But another way to say the same point would be: Current AI systems have solved a Millennium Prize problem, all without the ability to ask powerful questions or find profound new fields of mathematical inquiry.And this ability to solve well-scoped problems is going to be an even bigger deal for machine learning research than for mathematics, broadly construed. That’s because the goal of mathematics research is not just to prove or disprove long lists of conjectures, but to extend human understanding of mathematical concepts. Coming up with the idea of topology, group theory, or the Cartesian grid matters far more than knowing exactly how many one-unit-apart pairs you can make from n dots. We mainly care about such abstruse questions",
-      "first_seen_at": "2026-11-14T01:28:32.562876+00:00"
-    },
-    {
-      "source": "Dwarkesh Podcast YouTube",
-      "source_type": "youtube",
-      "title": "Recursive self-improvement has started",
-      "url": "https://www.youtube.com/watch?v=1NHPDzpfR6Y",
-      "summary": "If you asked me earlier this year how far away we are from superintelligence, I’d probably have said at least the better part of a decade. But over the last three months, from debating people on and off the podcast, I’ve updated my views a ton. Let me walk you through how my thin",
-      "published_at": "2026-11-13T18:37:05+00:00",
-      "first_seen_at": "2026-11-14T16:49:55.708431+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-      "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-      "summary": "",
-      "published_at": "2026-11-13T18:00:39+00:00",
-      "first_seen_at": "2026-11-13T18:20:51.988125+00:00"
-    },
-    {
-      "source": "IEEE Spectrum Robotics",
-      "source_type": "rss",
-      "title": "Video Friday: NASA PROMISEs a New Moon Rover",
-      "url": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
-      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.Humanoids 2026: 6–9 December 2026, S",
-      "published_at": "2026-11-13T17:30:03+00:00",
-      "first_seen_at": "2026-11-13T18:20:51.988125+00:00"
     },
     {
       "source": "Runway Research",
