@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T01:44:52.691099+00:00",
+  "updated_at": "2026-12-31T18:22:31.101669+00:00",
   "count": 700,
-  "new_count": 504,
+  "new_count": 503,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -64,6 +64,25 @@
     "Coze Changelog"
   ],
   "items": [
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "How could AI discover new laws of physics? - Terence Tao",
+      "url": "https://www.youtube.com/shorts/DOPeobaeRp4",
+      "summary": "",
+      "published_at": "2026-12-31T16:30:19+00:00",
+      "first_seen_at": "2026-12-31T18:22:31.101669+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "summary": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period. After the personnel moves of the past year, the future was less c",
+      "published_at": "2026-12-31T06:33:49+00:00",
+      "details": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period. After the personnel moves of the past year, the future was less certain, but the team continues to show that they can consistently ship at the frontier… just not releasing open weights by default. There’s nothing released on training detail, so just know that there is Images (tweet, blog, AA ranks #3 imagen model after OAI and MAI) View post on X ↗Audio (tweet, which AA ranks the #1 TTS model in the world, above Mistral Voxtral, Fish Audio, and ElevenLabs v4!!) View post on X ↗AI Twitter RecapAnthropic Enterprise and Privacy Backlash: Fingerprinting, ZDR Rollback and Research RefusalsAdditional device fingerprinting found in Claude Desktop: Following Anthropic's removal of Umber Finch, developers inspected recent macOS builds (20.3155.2 and 20.10192.1) and documented two additional fingerprinting systems—third-party fraud vendor Sift and an apparently in-house collector codenamed Glistening Summit (@gocacheme, @WildVariable01, @kimmonismus). Technical findings: Sift reportedly transmits 77–78 parameters—including persistent audio and GPU fingerprints, CPU thread count, device memory, screen resolution, and session IDs—to s-cdn.anthropic.com via a 1×1 GIF request prior to prompt submission; Anthropic's site lists Sift for all products except Claude for Government (@WildVariable01, @kimmonismus). Glistening Summit shares Umber Finch's device_check_token endpoint, reads 23 browser/device attributes, supports WebGL and Canvas fingerprinting, and embeds part of its collection logic in an encrypted WebAssembly module (@gocacheme, @WildVariable01). Sandbox HTTPS inspection: Separately, @lahmish warned that Claude Chat's code sandbox decrypts outbound HTTPS traffic through an Anthropic proxy that cannot be disabled even on Enterprise plans, exposing credentials such as AWS tokens in plaintext. Zero-Data-Retention (ZDR) revoked for Claude Opus 5.6: Anthropic reportedly ended broad ZDR guarantees on Opus 5.6, returning HTTP 400 errors on direct API accounts and 403 blocks on Google Cloud unless customers obtain an individual exception or accept 30-day prompt and output logging—extending up to 2 years for safety-flagged prompts, with safety scores stored for 7 years (@choblin29). Enterprise impact: Palantir's platform reportedly blocks any Anthropic model lacking ZDR, keeping Opus 5.6 locked out, while startups with client no-storage contracts such as day.ai cannot ship the model without per-customer exemptions; Twin Sun CEO Dave Lane called the change an \"erosion of trust\" (@choblin29). Competitive response: OpenAI is pitching encrypted Private Inference that its own staff cannot inspect as an alternative (@choblin29). AI research prompt bans and $100K refund dispute: Researcher @VictorTaelin stated that Anthropic refused to refund $100,000 he prepaid for Claude after banning AI-research prompts post-subscription, drawing widespread developer criticism (@GergelyOrosz, @kimmonismus). Safeguard false positives: Evaluators reported aggressive classifier triggers on Opus 5.6, including cryptanalysis blocks on Erdős math problems and bio-safety triggers on Dario Amodei's own essay (@scaling01). Developer migration: Multiple researchers and engineers cited the combination of refusals, ZDR changes, and vendor lock-in as catalysts for moving to self-hosted open weights like DeepSeek, local desktops like Unsloth, or OpenAI's GPT-6.3 Astra—which @Yuchenj_UW and @antirez rated ahead of Opus 5.6 for AI research and advanced technical work (@alexinexxx, @hwchase17). Multimodal and Open-Weight Model Releases: Qwen-Image-3.5, Kimi K3.2 Flash and Edge SpeechQwen-Image-3.5: Alibaba released a unified text-to-image, image-to-image, and multi-turn editing model claiming pixel-level stability across 100+ edit rounds, fusion of up to 10 reference images, native 4-channel RGBA transparency, multilingual rendering, and output resolutions up to 4.2 megapixels across 1:8 to 8:1 aspect ratios (@Alibaba_Qwen, @fal). Pricing: $0.008 per input image (1K and 2K) and $0.012 (1K) or $0.024 (2K) per output image—down from $40 per 1,000 1K outputs on Qwen-Image-3.0-Pro (@Alibaba_Qwen, @ArtificialAnlys). Independent evals: On Arena, Qwen-Image-3.5 debuted tied for #3 in Image Edit (1,481 pts, +118 over Qwen-Image-2.1) at a $0.01 median edit cost and #4 in Multi Image Edit (1,476 pts), moving Alibaba to #2 lab overall with major gains in Text Rendering (#3, +167) and Product/Branding (#4, +137) (@arena). On Artificial Analysis, it launched at #5 in Image Editing (up from #31 for 3.0-Pro, and #1 for adding/removing/replacing objects) and #8 in Text to Image (Physics jumping from #30 to #3) (@ArtificialAnlys). Availability: Live on QwenCloud and fal (@Alibaba_Qwen, @fal). Kimi K3.2 Flash and Life Science Plugin: Moonshot's 335B-parameter open-",
+      "first_seen_at": "2026-12-31T18:22:31.101669+00:00"
+    },
     {
       "source": "TRAE Blog",
       "source_type": "rss",
@@ -6413,24 +6432,6 @@
       "summary": "",
       "published_at": "2026-11-15T00:00:00+00:00",
       "first_seen_at": "2026-12-04T19:34:32.109860+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "How Cloudflare Thinks About AI Token Usage",
-      "url": "https://www.youtube.com/shorts/no6lv6pTJeU",
-      "summary": "“We don’t have a token leaderboard. We encourage people to focus on the output.” Cloudflare CTO Dane Knecht on how Cloudflare thinks about AI tokens:",
-      "published_at": "2026-11-14T23:51:00+00:00",
-      "first_seen_at": "2026-11-15T17:32:16.392024+00:00"
-    },
-    {
-      "source": "NVIDIA Robotics YouTube",
-      "source_type": "youtube",
-      "title": "From AI Factories to Intelligent Cities",
-      "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es",
-      "summary": "AI factories, physical AI, and agents, built with local partners are helping cities improve planning, operations, and public services. Learn how shared infrastructure and city-led governance support safer streets, more responsive operations, and stronger local AI innovation. #SCE",
-      "published_at": "2026-11-14T17:48:26+00:00",
-      "first_seen_at": "2026-11-15T17:32:16.392024+00:00"
     },
     {
       "source": "Runway Research",
