@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T18:14:21.335825+00:00",
+  "updated_at": "2026-12-31T01:44:52.691099+00:00",
   "count": 700,
-  "new_count": 472,
+  "new_count": 504,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -67,12 +67,42 @@
     {
       "source": "TRAE Blog",
       "source_type": "rss",
-      "title": "TRAE Blog 页面更新",
+      "title": "Blog | TRAE - Collaborate with Intelligence",
       "url": "https://www.trae.ai/blog",
-      "summary": "官网更新页发生变化，请打开原页面查看最新内容。",
-      "published_at": "2026-12-30T18:14:56.962440+00:00",
-      "dedupe_key": "page:TRAE Blog:75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
-      "first_seen_at": "2026-12-30T18:14:21.335825+00:00"
+      "summary": "Ideas, insights, and everything we're building at TRAE.",
+      "published_at": "2026-12-31T01:45:18.461863+00:00",
+      "dedupe_key": "page:TRAE Blog:2650331128ac47226ea1899e966eecb6d71959520c1b4d48e4c38fac14cdf55e",
+      "first_seen_at": "2026-12-31T01:44:52.691099+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://www.latent.space/podcast",
+      "summary": "Open video on YouTube ↗Commure’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that pl",
+      "published_at": "2026-12-30T22:45:31+00:00",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c8ba-140d-704f-a67c-a9a497a23fd3/01a2c8ba-15f4-7446-83fb-541ba506353a.mp3",
+      "details": "Open video on YouTube ↗Commure’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that plays out in one of the messiest parts of American healthcare. Almost ten years ago, Dhruv helped start Athelas. The team built an FDA-cleared device that lets patients check their blood counts at home. Then they offered to help doctors bill for it. That’s when they realized how hard it was for doctors to get paid for just about anything they did. Athelas merged with Commure in October 2023. Today, they’re building a single platform that uses AI to help run a practice, from the first phone call to the final insurance payment. A few things caught us off guard. An insurer can agree in writing to pay a doctor $20, pay $15, and leave it up to the doctor to notice the missing $5. Even at well-run practices, insurers reject 15 to 20% of claims on the first try. And some insurers explicitly ban bots in their contracts. If they catch your AI agent calling, they can drop you. Dhruv explains why he thinks there’s more money to be made getting a claim right the first time than automating the follow-up call. He also tells us why he wouldn’t start an AI scribe company today. We get into why General Catalyst, the firm that incubated Commure, bought a hospital system and why Dhruv thinks anyone building on top of Epic will eventually have to compete with it. We also talk about how AI has made bad engineering decisions more expensive and why he thinks forward deployed engineering is here to stay. From a home blood test to billing Athelas got started just as convolutional neural networks were getting good at recognizing images. The team built a device that takes a drop of blood, prepares a slide, then counts and classifies the cells much the way a pathologist would under a microscope. The FDA cleared it, and today thousands of cancer patients use it at home. For someone on chemotherapy, waiting days for lab results can be dangerous. Their blood counts can drop so low that even a simple infection puts them at risk. To make it worthwhile for doctors to monitor patients remotely, Athelas offered to help them bill for it. It turned out there was no reliable way to make sure a doctor actually got paid once they’d done the work. So Athelas built a billing system for its own device, then expanded it to handle billing for the whole practice. Doctors also needed help with charting and patient intake. Eventually, Athelas built an electronic health record system, or EHR, to house the patient charts. Jump to the Athelas origin story discussion →Why it’s so hard for doctors to get paid When you go out to dinner, you order, you eat, you pay. As Dhruv points out, the person who sees a doctor usually has someone else picking up most of the bill. Before the visit, the practice has to figure out whether you’re covered, how much your insurer will pay and how much you owe. And they’d better collect your share while you’re still there. Once you walk out the door, it gets a lot harder. Getting the insurer’s share can take months of phone calls. The insurer might decide you weren’t eligible after all. Or it might pay $15 for that $20 service. Even with the rate right there in the contract, someone at the practice has to spot the $5 shortfall and decide whether it’s worth chasing down. To Dhruv, it’s a familiar story in America. A small business has to fight a giant corporation to get paid for work it’s already done. Jump to the getting paid discussion →Why independent practices are disappearing In 2012, about 60% of doctors worked in independent practices. By 2024, that figure was down to 42%. Basil asks Dhruv what happened. For one thing, running a practice has become a job in itself. You’re chasing payments, worrying about legal risks and trying to hire people who know how to bill insurers or get doctors credentialed. Those people are hard to find, and Dhruv says the tools doctors have to manage all this haven’t kept up. A lot of doctors would rather sell the practice and get back to seeing patients. The other half of the story is why hospitals are so eager to buy. They make most of their money on a handful of expensive services like cancer care, heart surgery and knee surgery. If they own the clinics nearby, they can keep those referrals in-house. Hospitals even track how much patients spend elsewhere. They call it “leakage.” As Dhruv puts it, for every $100 you spend on care, they want you spending $99 with them. He thinks it’s gone too far. Doctors feel like cogs in a machine and burn out, and patients say the care feels less personal. Size also matters when it’s time to negotiate rates. Medicare, the biggest payer in the country, publishes what it pays for each service. Private insurers typically use those rates as a starting point. They might pay 1.1 or 1.3 times the",
+      "dedupe_key": "podcast:1e16a808d46564242c0257bad52c4757426c0ee5",
+      "first_seen_at": "2026-12-31T01:44:52.691099+00:00"
+    },
+    {
+      "source": "The Robot Report",
+      "source_type": "rss",
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+      "summary": "Unloading floor-loaded containers is one of the most physically demanding and injury-prone tasks in logistics. | Source: Anyware Robotics Foundation models have given robots capabilities that seemed out of reach just a year ago. But turning those capabilities into reliable indust",
+      "published_at": "2026-12-30T21:19:04+00:00",
+      "first_seen_at": "2026-12-31T01:44:52.691099+00:00"
+    },
+    {
+      "source": "Latent Space YouTube",
+      "source_type": "youtube",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://www.youtube.com/watch?v=RlczppXDDs8",
+      "summary": "AI agents now write and send 70% of Commure’s insurance appeals. The problem is, when they call the insurance company to follow up, there’s a good chance there’s another AI agent on the other end of the line. I sat down with Dhruv Parthasarathy (Co-founder & CTO of Commure) to ta",
+      "published_at": "2026-12-30T18:47:58+00:00",
+      "first_seen_at": "2026-12-31T01:44:52.691099+00:00"
     },
     {
       "source": "GitHub Blog",
@@ -6401,34 +6431,6 @@
       "summary": "AI factories, physical AI, and agents, built with local partners are helping cities improve planning, operations, and public services. Learn how shared infrastructure and city-led governance support safer streets, more responsive operations, and stronger local AI innovation. #SCE",
       "published_at": "2026-11-14T17:48:26+00:00",
       "first_seen_at": "2026-11-15T17:32:16.392024+00:00"
-    },
-    {
-      "source": "The Robot Report",
-      "source_type": "rss",
-      "title": "Food robotics 2.0: why this time could be different",
-      "url": "https://www.therobotreport.com/food-robotics-2-0-why-this-time-could-be-different/",
-      "summary": "There are a range of robots working in the food and retail industries today. | Source: Chef Robotics A few years ago, a robot making lunch was enough to make headlines. We quickly learned a robot can definitely make lunch. But the question remained: could it make a business work?",
-      "published_at": "2026-11-14T13:00:38+00:00",
-      "first_seen_at": "2026-11-16T20:47:15.548112+00:00"
-    },
-    {
-      "source": "Latent Space",
-      "source_type": "rss",
-      "title": "[AINews] The No AI Slop Manifesto",
-      "url": "https://latent.space/p/ainews-the-no-ai-slop-manifesto/",
-      "summary": "Congrats to both llama.ccp and ggml for reaching 1.0 (declaring stability and removing 35 deprecated functions from llama.cpp’s public header) and with SGLang also announcing 1.0 at the recent SGLang Summit. However, today’s title story goes to the No AI Slop manifesto, which aro",
-      "published_at": "2026-11-14T08:31:02+00:00",
-      "details": "Congrats to both llama.ccp and ggml for reaching 1.0 (declaring stability and removing 35 deprecated functions from llama.cpp’s public header) and with SGLang also announcing 1.0 at the recent SGLang Summit. However, today’s title story goes to the No AI Slop manifesto, which arose out of the conference discussions at AIE CODE and which Dex introduced in the closing keynote after cosignatures by many of the speakers at the conference. It seems Hacker News also liked it, voting it up to the front page today. We started this manifesto to offer a useful tool for discussion at work, and hope it gets used that way. Full manifesto, with cosignatures and edits and discussions open at https://www.slopmanifesto.com/Sponsored by DeepgramDeepgram is the voice AI infrastructure behind natural conversation—bringing speech-to-text, text-to-speech, voice-focused LLMs, and agents to teams building with voice AI. For any stack and any tools you already love building with, Deepgram slots in as your foundational voice AI technology. So you have control. And we have the context to listen, understand, and speak like a human. Learn more about the Real-time Context Standard.Sponsored by Backblaze B2Growth shouldn’t make you sweat. Backblaze B2 delivers capacity storage that scales with your business and keeps flash and GPUs fed with terabit-scale throughput. Put B2 to the test! contact business@latent.space for further enquiries. Thank to Deepgram and Backblaze for supporting AINews! AI Twitter RecapLocal inference and agent infrastructurellama.cpp 1.0. Users running mixture-of-experts models larger than their GPU memory can now set aside a cache for frequently used experts. Georgi Gerganov · Daniel Han Chen’s exampleLangChain’s Series C. CapitalG led the round. LangSmith lets teams trace and evaluate production agents across frameworks. The company plans to announce new LangSmith features on November 20. LangChain · CapitalGFrontier and Open Model LaunchesGemini 4 Hydrogen in GitHub Copilot. GitHub made the model generally available in Copilot across its app, CLI and VS Code. GitHubIndependent checks: Roboflow's vision bench shows high effort at 29.3s per image, against 51.4s for Argon and 132.3s for Carbon, though Carbon has better detection accuracy (@skalskip92). One 3D-modeling test found Hydrogen more expensive than Argon because it loops on over-verification (@dzhng). Google's week: Google also shipped two 8th-gen TPUs, Gemini 4 Carbon, Gemini Robotics 2.5, AlphaGenome 2 and a Decisions API (@sundarpichai). MathArena: Gemini 4 Carbon took #1, displacing GPT-6.1 Sol (@j_dekoninck). Claude Fable 5.2 in Agent Arena. Arena published new results for long coding sessions. Pricing: API pricing fell from $10/$50 to $8/$40 per 1M input/output tokens (@arena). Agent Arena: The model ranks #1 at +30.4% net improvement, about 1.6x Opus 5.5. Its lead grows on long tasks, reaching 93% vs 85% no-correction responses at 16+ turns (@arena, turns). Thinking Machines Inkling 2 Small: The model's open weights are now on the Hub (@ariG23498). It is the #1 US open model in Code Arena WebDev at 1647 (@arena). NVFP4 training: It uses a native 4-bit forward pass from the first pretraining step through the final RL rollout (blog). The mixed-precision recipe is detailed by @jackcookjack. NVFP4 is stored in 3.6x fewer bits than BF16 and runs up to 6x faster on GB300 (quote). Inference detail: A width-4 short convolution requires a rolling 3-token cache per layer alongside the KV cache (@andrew_n_carr). ERNIE 5.5 Flash Preview (Baidu): The model has 280B total and 14B active parameters, a 1M-token context and free OpenRouter access. Open weights are promised before Nov 25 (@omarsar0), with Apache 2.0 cited by Arena. Other releases: Ripple-65B Preview: The dense model claims US open-weight SOTA on agentic coding (@RicursiveAI). MiniMax H3-Image: It is the #1 open-weights model on Artificial Analysis image editing and T2I (@ArtificialAnlys). DeepSeek API: DeepSeek exposed its app features via API, including search, files, OCR, ASR and TTS, with separate tool fees and an open-source frontend (@deepseek_ai, pricing). ChatGPT Wallet: The feature lets Dot agents buy items without seeing card numbers, via Amex, Mastercard and Visa (@TheRundownAI). Independent Evals, Benchmarks and Decision ModelsAA Coding Agent Index v2.1: The update moves to FrontierCode 2.0 and Terminal-Bench 4.1 (@ArtificialAnlys). Leaders: Fable 5.2 and Opus 5.5 tie at 58. Average scores fell 5 points; GPT-6.1 Terra in Codex is the only configuration that did not drop. Cost spread: Cost per task among configurations scoring 48+ ranges from $1.51 for Codex with GPT-6.1 Sol to $44.22 for Fable 5.2 at max. Fable at medium, high and xhigh all lie on the Pareto frontier (costs). Cyber and agent benchmarks: Tencent Hy4: The model scores 58% on the AA Cyber Index, ranking #3, and 76% on CWE-Bench-AA, ranking #1. It costs $0.92 per task (@ArtificialAnlys). Agent Initiative Benchmark: GPT-6.1 Sol",
-      "first_seen_at": "2026-11-14T16:49:55.708431+00:00"
-    },
-    {
-      "source": "No Priors YouTube",
-      "source_type": "youtube",
-      "title": "Rethinking Drug Development With Computing",
-      "url": "https://www.youtube.com/shorts/mydXxjJ6ppY",
-      "summary": "Drug development means: -About 15 years -About $1.5 billion -Failures and toxicity problems found late, in clinical trials Isomorphic Labs has an idea to fix this:",
-      "published_at": "2026-11-14T00:48:39+00:00",
-      "first_seen_at": "2026-11-14T16:49:55.708431+00:00"
     },
     {
       "source": "Runway Research",
