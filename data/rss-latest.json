@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T01:55:54.066359+00:00",
+  "updated_at": "2027-01-01T18:42:11.656121+00:00",
   "count": 700,
-  "new_count": 510,
+  "new_count": 502,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -67,12 +67,31 @@
     {
       "source": "TRAE Blog",
       "source_type": "rss",
-      "title": "TRAE Blog 页面更新",
+      "title": "Blog | TRAE - Collaborate with Intelligence",
       "url": "https://www.trae.ai/blog",
-      "summary": "官网更新页发生变化，请打开原页面查看最新内容。",
-      "published_at": "2027-01-01T01:56:19.382417+00:00",
-      "dedupe_key": "page:TRAE Blog:75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
-      "first_seen_at": "2027-01-01T01:55:54.066359+00:00"
+      "summary": "Ideas, insights, and everything we're building at TRAE.",
+      "published_at": "2027-01-01T18:42:41.757238+00:00",
+      "dedupe_key": "page:TRAE Blog:2650331128ac47226ea1899e966eecb6d71959520c1b4d48e4c38fac14cdf55e",
+      "first_seen_at": "2027-01-01T18:42:11.656121+00:00"
+    },
+    {
+      "source": "AgiBot YouTube",
+      "source_type": "youtube",
+      "title": "AGIBOT and Chimelong celebrate the New Year with AGIBOT · Mecha Starry Night",
+      "url": "https://www.youtube.com/watch?v=ztT-kvcxKBE",
+      "summary": "Ringing in 2027 with AGIBOT and Chimelong! ✨ AGIBOT and Chimelong celebrate the New Year with AGIBOT · Mecha Starry Night, a spectacular robot-themed drone and fireworks show lighting up the skies over Hengqin. The show takes place daily at 8:00 PM from December 31, 2026, to Janu",
+      "published_at": "2027-01-01T07:00:38+00:00",
+      "first_seen_at": "2027-01-01T18:42:11.656121+00:00"
+    },
+    {
+      "source": "Latent Space",
+      "source_type": "rss",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "summary": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12, and because benchmar",
+      "published_at": "2027-01-01T02:03:22+00:00",
+      "details": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12, and because benchmarks came in far better, the major version bumped: View post on X ↗SpaceX says Grok 5 puts it among the “top three Super Intelligence companies” and independent benchmarks back it up. View post on X ↗ The 1.8T-parameter looped model jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, putting it in Gemini 4 Neon territory. Other notable evals: #3 on SemiAnalysis GDPx. Grok went from 3.9% to 29.9%, just ahead of GPT-6.3 Astra (29.3%) at $51 vs. $118 a task at list prices. Claude Opus 5.6 won at 33.7% for $48, followed by GPT-Ada at 33.6%. #2 on Mercor APEX-Agents 1.1. Grok scored 84% on the first try, a hair behind Gemini 4 Carbon’s 84.2%. #1 on FrontierRSI. On 24 AI research tasks, Grok 5 scored 83.44 out of 150, Astra 80.41, Opus 5.6 63.45 and Gemini 4 Neon 53.76. Astra won 3 of 4 categories! Grok beat Astra by 36 points on GPU kernels, which account for 9 of the 24 tasks. How much of that last result is #DeClaude? When we wrote about #DeClaude on Monday, it was the Claude Desktop privacy story that got Gergely Orosz to uninstall. For people training LLMs, the issue came a week earlier. Anthropic said it would block pretraining research on the new Opus and route those requests to an older model in its apps. This is something Here’s what that looks like on FrontierRSI v1.2 (a previously not well known benchmark, but suddently relevant due to current events). View post on X ↗ As Puck put it, “After the Anthropic fiasco, ‘not nerfed for AI work’ is now a launch feature.” Another key debate resolved by this launch is the degree to which SpaceX distilled from Anthropic for data, which was a (disputed) story run in the New York Times. Now you have the model you can see the disparities in capabilities: View post on X ↗AI Twitter RecapSpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.Official beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI. Internal dogfooding and product rollout: SpaceXSI leadership confirmed thousands of SpaceX staff tested the checkpoint over the holidays, with broader release, Grok Bot, and Grok Build upgrades planned after ironing out rough edges @mntruell, @amanrsanger, @draecomino. Looped architecture and 3.6T successor: Elon Musk disclosed that the current Grok 5 beta is built on a 1.8T-parameter looped foundation model still undergoing supplemental training and RL, while a 3.6T-parameter looped model is already 35% through an 18-day pre-training run @elonmusk. Independent eval confirmation: Third-party benchmarks from Artificial Analysis, SemiAnalysis (GDPx), Mercor (APEX-Agents), and Harvey (LAB 2.0) corroborated a dramatic leap from Grok 4.7, placing Grok 5 in line with GPT-6.3 Astra and Gemini 4 Neon at roughly half the per-task cost of Astra @ArtificialAnlys, @SemiAnalysis_, @mercor, @asadovsky. Explicit anti-refusal / pro-RSI positioning: SpaceXSI and Musk emphasized that Grok 5 is not restricted on cybersecurity, biomedical, or AI/superintelligence research, claiming #1 performance on frontier-rsi.org @SpaceXSI, @elonmusk. Technical Specifications, Pricing & ArchitectureConfirmed Model Specs & API Pricing (via @ArtificialAnlys and @elonmusk): Base architecture: 1.8T-parameter looped foundation model (with a 3.6T looped model at 35% pre-training completion, targeted for 18 days total pre-training). Context window: 500K tokens. Reasoning effort tiers: low, medium, high, and max. Standard pricing (≤256K tokens): $2.00 input / $0.20 cached input / $6.00 output per 1M tokens. Long-context pricing (>256K tokens): $4.00 input / $0.40 cached input / $12.00 output per 1M tokens. Prompt caching: 90% cache discount (up from 75% on Grok 4.7). Community Architecture & Compute Estimates (analyst inferences, not officially confirmed by SpaceXSI): Independent analyst @teortaxesTex estimated from Musk's disclosures and cluster capacity that SpaceXSI pretrained the 1.8T model coherently across ~220K GB300 GPUs at >25% BF16 MFU in ~11 days (~1.3e26 model FLOPs on ~100T tokens), with RL adding at most ~7e25 FLOPs for <2e26 all-in @teortaxesTex. Based on ~150B unique active parameters (~200B effective active with looping) and 118 tok/s serving speed on GB300 hardware, @teortaxesTex calculated an inference breakeven around $1.50/1M output tokens—implying 60%+ gross margins at the $6 output list price—while asking Musk to disclose exact active p",
+      "first_seen_at": "2027-01-01T18:42:11.656121+00:00"
     },
     {
       "source": "Z.ai Release Notes",
@@ -117,7 +136,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+      "title": "AI Cyberattacks, Breaking Encryption, Spying, Hacking & Software Exploits | Lex Fridman Podcast #508",
       "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
       "summary": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure. Thank you for lis",
       "published_at": "2026-12-31T23:18:28+00:00",
@@ -156,7 +175,7 @@
     {
       "source": "Tesla AI / Optimus YouTube",
       "source_type": "youtube",
-      "title": "Optimus Gen 3 Soccer",
+      "title": "Optimus Soccer Match",
       "url": "https://www.youtube.com/watch?v=KdCq9suNQmk",
       "summary": "1v1 Optimus soccer match",
       "published_at": "2026-12-31T19:45:00+00:00",
@@ -189,6 +208,15 @@
       "published_at": "2026-12-31T06:33:49+00:00",
       "details": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period. After the personnel moves of the past year, the future was less certain, but the team continues to show that they can consistently ship at the frontier… just not releasing open weights by default. There’s nothing released on training detail, so just know that there is Images (tweet, blog, AA ranks #3 imagen model after OAI and MAI) View post on X ↗Audio (tweet, which AA ranks the #1 TTS model in the world, above Mistral Voxtral, Fish Audio, and ElevenLabs v4!!) View post on X ↗AI Twitter RecapAnthropic Enterprise and Privacy Backlash: Fingerprinting, ZDR Rollback and Research RefusalsAdditional device fingerprinting found in Claude Desktop: Following Anthropic's removal of Umber Finch, developers inspected recent macOS builds (20.3155.2 and 20.10192.1) and documented two additional fingerprinting systems—third-party fraud vendor Sift and an apparently in-house collector codenamed Glistening Summit (@gocacheme, @WildVariable01, @kimmonismus). Technical findings: Sift reportedly transmits 77–78 parameters—including persistent audio and GPU fingerprints, CPU thread count, device memory, screen resolution, and session IDs—to s-cdn.anthropic.com via a 1×1 GIF request prior to prompt submission; Anthropic's site lists Sift for all products except Claude for Government (@WildVariable01, @kimmonismus). Glistening Summit shares Umber Finch's device_check_token endpoint, reads 23 browser/device attributes, supports WebGL and Canvas fingerprinting, and embeds part of its collection logic in an encrypted WebAssembly module (@gocacheme, @WildVariable01). Sandbox HTTPS inspection: Separately, @lahmish warned that Claude Chat's code sandbox decrypts outbound HTTPS traffic through an Anthropic proxy that cannot be disabled even on Enterprise plans, exposing credentials such as AWS tokens in plaintext. Zero-Data-Retention (ZDR) revoked for Claude Opus 5.6: Anthropic reportedly ended broad ZDR guarantees on Opus 5.6, returning HTTP 400 errors on direct API accounts and 403 blocks on Google Cloud unless customers obtain an individual exception or accept 30-day prompt and output logging—extending up to 2 years for safety-flagged prompts, with safety scores stored for 7 years (@choblin29). Enterprise impact: Palantir's platform reportedly blocks any Anthropic model lacking ZDR, keeping Opus 5.6 locked out, while startups with client no-storage contracts such as day.ai cannot ship the model without per-customer exemptions; Twin Sun CEO Dave Lane called the change an \"erosion of trust\" (@choblin29). Competitive response: OpenAI is pitching encrypted Private Inference that its own staff cannot inspect as an alternative (@choblin29). AI research prompt bans and $100K refund dispute: Researcher @VictorTaelin stated that Anthropic refused to refund $100,000 he prepaid for Claude after banning AI-research prompts post-subscription, drawing widespread developer criticism (@GergelyOrosz, @kimmonismus). Safeguard false positives: Evaluators reported aggressive classifier triggers on Opus 5.6, including cryptanalysis blocks on Erdős math problems and bio-safety triggers on Dario Amodei's own essay (@scaling01). Developer migration: Multiple researchers and engineers cited the combination of refusals, ZDR changes, and vendor lock-in as catalysts for moving to self-hosted open weights like DeepSeek, local desktops like Unsloth, or OpenAI's GPT-6.3 Astra—which @Yuchenj_UW and @antirez rated ahead of Opus 5.6 for AI research and advanced technical work (@alexinexxx, @hwchase17). Multimodal and Open-Weight Model Releases: Qwen-Image-3.5, Kimi K3.2 Flash and Edge SpeechQwen-Image-3.5: Alibaba released a unified text-to-image, image-to-image, and multi-turn editing model claiming pixel-level stability across 100+ edit rounds, fusion of up to 10 reference images, native 4-channel RGBA transparency, multilingual rendering, and output resolutions up to 4.2 megapixels across 1:8 to 8:1 aspect ratios (@Alibaba_Qwen, @fal). Pricing: $0.008 per input image (1K and 2K) and $0.012 (1K) or $0.024 (2K) per output image—down from $40 per 1,000 1K outputs on Qwen-Image-3.0-Pro (@Alibaba_Qwen, @ArtificialAnlys). Independent evals: On Arena, Qwen-Image-3.5 debuted tied for #3 in Image Edit (1,481 pts, +118 over Qwen-Image-2.1) at a $0.01 median edit cost and #4 in Multi Image Edit (1,476 pts), moving Alibaba to #2 lab overall with major gains in Text Rendering (#3, +167) and Product/Branding (#4, +137) (@arena). On Artificial Analysis, it launched at #5 in Image Editing (up from #31 for 3.0-Pro, and #1 for adding/removing/replacing objects) and #8 in Text to Image (Physics jumping from #30 to #3) (@ArtificialAnlys). Availability: Live on QwenCloud and fal (@Alibaba_Qwen, @fal). Kimi K3.2 Flash and Life Science Plugin: Moonshot's 335B-parameter open-",
       "first_seen_at": "2026-12-31T18:22:31.101669+00:00"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "first_seen_at": "2027-01-01T01:55:54.066359+00:00"
     },
     {
       "source": "Latent Space",
@@ -238,15 +266,6 @@
       "published_at": "2026-12-30T10:40:07+00:00",
       "details": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless. With the full 2027 slate announced, the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes: Outcome Engines: after AIE CODE thoroughly explored Software Factories this year, it is clear that the next phase of agents is bots/projects/workstreams/engines that own outcomes, rather than tasks. Verifiable Systems: by contrast, software verification and Lean for Engineers only started getting their first talks this year. AI is solving Millennium Prize problems on a monthly basis now (BSD just fell yesterday and it WASN’T a title story!!) but even now we are seeing tremendous energy around verifiable systems like Blood-lang for AI rewrites. For EU and enterprise audiences, we are creating new tracks around Sovereign AI as the appeal and feasibility of “owning your own intelligence” becomes increasingly economical We’ve been supporters of MCP, System One models, Security (we are still NOT over Black October), Graphs, Evals, Product Engineering and Technical Leadership for multiple years, and are inviting new conversations and community to update these evergreen themes in 2027. AIE EU 2026 was extremely well received, and we will be doubling down on making the best AI conference in London in 2027. CFP closes tomorrow, and Regular tix are on sale now (take our usual subscriber discount if that helps you decide to commit by EOY, no refunds pls). Sponsorships are doing fine; this is mostly just a notice for people who were dillydallying on applications/tickets to get in before the year ends. Please tell a friend; we won’t ask twice! AI Twitter RecapGoogle DeepMind Security Breach and Frontier Lab Cyber RiskChristmas intrusion at Google DeepMind: Google disclosed an intrusion into an isolated Gemini cloud hosting test environment on December 24–25 after an attacker exploited a vulnerability involving an employee credential (report, details). Exfiltrated assets: Google stated the attacker obtained \"copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon\" and noted additional exfiltration attempts targeting other AI companies (disclosure, summary). Materiality filing: Alphabet filed a Form 8-K with the SEC characterizing the incident as \"material\" for investors (filing note, reaction). Unresolved questions over model weights: Multiple engineers and analysts noted that Google's announcement did not explicitly confirm whether trained weights remained safe (critique, response). Fake torrent claims: Viral screenshots purporting to show a 4+ TB torrent of Gemini 4 Carbon weights—including a folder labeled v5p1-d120-yolo—appear to be hoaxes created after the public disclosure (assessment, skepticism). Rumored specs and impact: Unconfirmed community reports describe Carbon as a 4T-total / 160B-active cyber-capable model (rumor, context). While some compared the breach to the AI 2027 state-theft scenario (comparison), others expressed skepticism that full weights were taken or that Carbon alone would meaningfully alter Chinese lab trajectories given existing internal models (counterpoint, analysis). Broader lab transparency and cyber defense: In a separate interview, Hugging Face CEO Clement Delangue disclosed that Hugging Face defended against an agent-driven cyberattack (~17,000 actions over several days) using open-source models after hitting frontier API guardrails, only to receive a call from Sam Altman indicating the attack appeared to originate from OpenAI (clip). Policy split: Delangue argued the DeepMind breach shows concentrating frontier capabilities in a few closed labs creates severe asymmetry risks (view), whereas other researchers called for mandatory U.S. government security requirements on frontier labs (proposal). Anthropic \"Umber Finch\" Fingerprinting Backlash and Alignment DisputesUndisclosed client fingerprinting (\"Umber Finch\"): Reporting and reverse engineering revealed Anthropic deployed an opt-out-free tracking module affecting fewer than 10% of eligible Claude desktop users—as well as iOS and Android apps—to combat account farms and unauthorized resellers (summary, mobile scope). Capabilities mapped: Researchers reverse engineered 185 inspection functions across Windows, macOS, and Linux covering device IDs, screen-lock state, disk encryption, antivirus and VPN status, keystroke counts, and in-app mouse activity (capability map, Axios details). Users later reported additional fingerprinting code in Claude products beyond Umber Finch (finding). Apology and technical pushback: Anthropic's Addy Osmani apologized, confirming the code was overly broad, all tests are disabled, and pre-ship reviews are being tightened (apology). Walk-bac",
       "first_seen_at": "2026-12-30T18:14:21.335825+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "source_type": "rss",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "first_seen_at": "2027-01-01T01:55:54.066359+00:00"
     },
     {
       "source": "Dwarkesh Podcast YouTube",
@@ -6420,24 +6439,6 @@
       "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
       "published_at": "2026-11-16T06:00:00+00:00",
       "first_seen_at": "2026-11-16T20:47:15.548112+00:00"
-    },
-    {
-      "source": "ByteDance Seed Blog",
-      "source_type": "rss",
-      "title": "ByteDance Seed",
-      "url": "https://seed.bytedance.com/blog/seed-stem-%E8%AE%A1%E5%88%92-%E5%88%86%E5%AD%90%E9%80%86%E5%90%88%E6%88%90%E6%8C%91%E6%88%98%E8%B5%9B%E5%90%AF%E5%8A%A8",
-      "summary": "",
-      "published_at": "2026-11-16T03:13:13+00:00",
-      "first_seen_at": "2026-11-16T20:47:15.548112+00:00"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "source_type": "rss",
-      "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-      "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
-      "summary": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla, vice president of robotics and edge AI at NVIDIA,",
-      "published_at": "2026-11-16T00:00:28+00:00",
-      "first_seen_at": "2026-11-16T01:05:41.187066+00:00"
     },
     {
       "source": "Runway Research",
