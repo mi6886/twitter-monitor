@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T18:42:11.656121+00:00",
+  "updated_at": "2027-01-02T02:00:06.466645+00:00",
   "count": 700,
-  "new_count": 502,
+  "new_count": 501,
   "sources": [
     "OpenAI News",
     "OpenAI Developer Blog",
@@ -65,6 +65,25 @@
   ],
   "items": [
     {
+      "source": "Z.ai Release Notes",
+      "source_type": "rss",
+      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/release-notes/new-released",
+      "summary": "Follow along with updates across Z.AI’s models",
+      "published_at": "2027-01-02T02:00:36.913834+00:00",
+      "dedupe_key": "page:Z.ai Release Notes:7742b7c03492364f1380297d68c6948f5e549e0b7c3044216d87e2aa11d87e6d",
+      "first_seen_at": "2027-01-02T02:00:06.466645+00:00"
+    },
+    {
+      "source": "Dwarkesh Podcast YouTube",
+      "source_type": "youtube",
+      "title": "Do Scientists Actually Read the Papers They Cite? - Terence Tao",
+      "url": "https://www.youtube.com/shorts/kV22Y7K63JY",
+      "summary": "",
+      "published_at": "2027-01-01T18:58:23+00:00",
+      "first_seen_at": "2027-01-02T02:00:06.466645+00:00"
+    },
+    {
       "source": "TRAE Blog",
       "source_type": "rss",
       "title": "Blog | TRAE - Collaborate with Intelligence",
@@ -92,16 +111,6 @@
       "published_at": "2027-01-01T02:03:22+00:00",
       "details": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12, and because benchmarks came in far better, the major version bumped: View post on X ↗SpaceX says Grok 5 puts it among the “top three Super Intelligence companies” and independent benchmarks back it up. View post on X ↗ The 1.8T-parameter looped model jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, putting it in Gemini 4 Neon territory. Other notable evals: #3 on SemiAnalysis GDPx. Grok went from 3.9% to 29.9%, just ahead of GPT-6.3 Astra (29.3%) at $51 vs. $118 a task at list prices. Claude Opus 5.6 won at 33.7% for $48, followed by GPT-Ada at 33.6%. #2 on Mercor APEX-Agents 1.1. Grok scored 84% on the first try, a hair behind Gemini 4 Carbon’s 84.2%. #1 on FrontierRSI. On 24 AI research tasks, Grok 5 scored 83.44 out of 150, Astra 80.41, Opus 5.6 63.45 and Gemini 4 Neon 53.76. Astra won 3 of 4 categories! Grok beat Astra by 36 points on GPU kernels, which account for 9 of the 24 tasks. How much of that last result is #DeClaude? When we wrote about #DeClaude on Monday, it was the Claude Desktop privacy story that got Gergely Orosz to uninstall. For people training LLMs, the issue came a week earlier. Anthropic said it would block pretraining research on the new Opus and route those requests to an older model in its apps. This is something Here’s what that looks like on FrontierRSI v1.2 (a previously not well known benchmark, but suddently relevant due to current events). View post on X ↗ As Puck put it, “After the Anthropic fiasco, ‘not nerfed for AI work’ is now a launch feature.” Another key debate resolved by this launch is the degree to which SpaceX distilled from Anthropic for data, which was a (disputed) story run in the New York Times. Now you have the model you can see the disparities in capabilities: View post on X ↗AI Twitter RecapSpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.Official beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI. Internal dogfooding and product rollout: SpaceXSI leadership confirmed thousands of SpaceX staff tested the checkpoint over the holidays, with broader release, Grok Bot, and Grok Build upgrades planned after ironing out rough edges @mntruell, @amanrsanger, @draecomino. Looped architecture and 3.6T successor: Elon Musk disclosed that the current Grok 5 beta is built on a 1.8T-parameter looped foundation model still undergoing supplemental training and RL, while a 3.6T-parameter looped model is already 35% through an 18-day pre-training run @elonmusk. Independent eval confirmation: Third-party benchmarks from Artificial Analysis, SemiAnalysis (GDPx), Mercor (APEX-Agents), and Harvey (LAB 2.0) corroborated a dramatic leap from Grok 4.7, placing Grok 5 in line with GPT-6.3 Astra and Gemini 4 Neon at roughly half the per-task cost of Astra @ArtificialAnlys, @SemiAnalysis_, @mercor, @asadovsky. Explicit anti-refusal / pro-RSI positioning: SpaceXSI and Musk emphasized that Grok 5 is not restricted on cybersecurity, biomedical, or AI/superintelligence research, claiming #1 performance on frontier-rsi.org @SpaceXSI, @elonmusk. Technical Specifications, Pricing & ArchitectureConfirmed Model Specs & API Pricing (via @ArtificialAnlys and @elonmusk): Base architecture: 1.8T-parameter looped foundation model (with a 3.6T looped model at 35% pre-training completion, targeted for 18 days total pre-training). Context window: 500K tokens. Reasoning effort tiers: low, medium, high, and max. Standard pricing (≤256K tokens): $2.00 input / $0.20 cached input / $6.00 output per 1M tokens. Long-context pricing (>256K tokens): $4.00 input / $0.40 cached input / $12.00 output per 1M tokens. Prompt caching: 90% cache discount (up from 75% on Grok 4.7). Community Architecture & Compute Estimates (analyst inferences, not officially confirmed by SpaceXSI): Independent analyst @teortaxesTex estimated from Musk's disclosures and cluster capacity that SpaceXSI pretrained the 1.8T model coherently across ~220K GB300 GPUs at >25% BF16 MFU in ~11 days (~1.3e26 model FLOPs on ~100T tokens), with RL adding at most ~7e25 FLOPs for <2e26 all-in @teortaxesTex. Based on ~150B unique active parameters (~200B effective active with looping) and 118 tok/s serving speed on GB300 hardware, @teortaxesTex calculated an inference breakeven around $1.50/1M output tokens—implying 60%+ gross margins at the $6 output list price—while asking Musk to disclose exact active p",
       "first_seen_at": "2027-01-01T18:42:11.656121+00:00"
-    },
-    {
-      "source": "Z.ai Release Notes",
-      "source_type": "rss",
-      "title": "New Released - Overview - Z.AI DEVELOPER DOCUMENT",
-      "url": "https://docs.z.ai/release-notes/new-released",
-      "summary": "Follow along with updates across Z.AI’s models",
-      "published_at": "2027-01-01T01:56:19.095948+00:00",
-      "dedupe_key": "page:Z.ai Release Notes:2397293db6e2379a99408fc25c9fe5023beca26748f0fff8064bf4c6cd828f8b",
-      "first_seen_at": "2027-01-01T01:55:54.066359+00:00"
     },
     {
       "source": "AgiBot YouTube",
@@ -5669,7 +5678,7 @@
     {
       "source": "Lex Fridman YouTube",
       "source_type": "youtube",
-      "title": "GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
+      "title": "GTA 6, Money, Gangs, Crime, Prison & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
       "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
       "summary": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, and then he turned his life around to run the Reality Check Program, that helps kee",
       "published_at": "2026-11-19T03:15:09+00:00",
@@ -6428,15 +6437,6 @@
       "title": "Advancing computer-use agents for healthcare teams",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "summary": "",
-      "published_at": "2026-11-16T06:00:00+00:00",
-      "first_seen_at": "2026-11-16T20:47:15.548112+00:00"
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
       "published_at": "2026-11-16T06:00:00+00:00",
       "first_seen_at": "2026-11-16T20:47:15.548112+00:00"
     },
